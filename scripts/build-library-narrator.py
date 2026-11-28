@@ -101,16 +101,31 @@ def photo_image(photo, cache):
     return dest
 
 
-def build(story, photos, out, cache):
+def build(story, photos, out, cache, art=None):
     sid = story['id']; d = out / sid
     if (d / 'done.json').exists():
         return json.loads((d / 'done.json').read_text())
     d.mkdir(parents=True, exist_ok=True)
     segs = [{'text': s['text'].strip(), 'photo': s['photo']} for s in story['scenes'] if s['text'].strip()]
     if story.get('core'):
-        segs.append({'text': 'Bu hikâyenin mesajı: ' + story['core'].strip(), 'photo': 'reflect' if 'reflect' in photos else segs[-1]['photo']})
+        # Ana fikir çoğu hikâyede zaten bir sahnede geçer; kapanışta yalnız ilk cümlesi özet olarak okunur.
+        import re as _re
+        first = _re.split(r'(?<=[.!?])\s+', story['core'].strip())[0]
+        segs.append({'text': 'Bu hikâyenin mesajı: ' + first, 'photo': 'reflect' if 'reflect' in photos else segs[-1]['photo']})
+    style = None
+    if art and (art / sid).is_dir():
+        style = 'animation'
+        for k, sg in enumerate(segs):
+            f = art / sid / f'{k + 1:02d}.jpg'
+            if f.exists():
+                sg['art'] = str(f)
     text = ' '.join(s['text'] for s in segs)
     cachef = d / 'tts.json'
+    if cachef.exists() and story.get('core'):
+        cached_text = json.loads(cachef.read_text()).get('text')
+        full = segs[:-1] + [dict(segs[-1], text='Bu hikâyenin mesajı: ' + story['core'].strip())]
+        if cached_text == ' '.join(x['text'] for x in full):
+            segs, text = full, cached_text  # önceki sürümle üretilmiş ses: yeniden kredi harcanmaz
     if cachef.exists() and json.loads(cachef.read_text())['text'] == text:
         r = json.loads(cachef.read_text())
     else:
@@ -154,7 +169,7 @@ def build(story, photos, out, cache):
             n += 1
         idx = [a0] + [j + 1 for j in picks] + [a1 + 1]
         for k in range(len(cuts) - 1):
-            shots.append((cuts[k], cuts[k + 1], s['photo']))
+            shots.append((cuts[k], cuts[k + 1], s.get('art') or s['photo']))
             cues.append((cuts[k], min(cuts[k + 1], audio_len + .3), text[idx[k]:idx[k + 1]].strip()))
     frames = [round(a * FPS) for a, _, _ in shots] + [round(shots[-1][1] * FPS)]
     assert all(frames[k + 1] - frames[k] <= MAX_SCENE * FPS + 1 for k in range(len(shots))), sid
@@ -165,7 +180,8 @@ def build(story, photos, out, cache):
     enc = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                             '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-an', str(silent)], stdin=subprocess.PIPE)
     for k, (_, _, ph) in enumerate(shots):
-        nar.render_scene(enc.stdin, photo_image(photos[ph] | {'key': ph}, cache), frames[k + 1] - frames[k], zoom_in=bool(k % 2 == 0), zoom=0.05)
+        img = Path(ph) if isinstance(ph, str) and ph.endswith(('.png', '.jpg')) else photo_image(photos[ph] | {'key': ph}, cache)
+        nar.render_scene(enc.stdin, img, frames[k + 1] - frames[k], zoom_in=bool(k % 2 == 0), zoom=0.05)
     enc.stdin.close()
     if enc.wait():
         raise RuntimeError('encode')
@@ -179,9 +195,8 @@ def build(story, photos, out, cache):
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', '1', '-i', str(video), '-frames:v', '1', '-vf', 'scale=640:-2', str(d / 'kapak.jpg')], check=True)
     row = {'id': sid, 'title': story['title'], 'grade': story.get('grade', ''), 'topic': story.get('topic', ''), 'sceneCount': len(shots),
            'duration': round(total, 3), 'bytes': video.stat().st_size, 'sha256': hashlib.sha256(video.read_bytes()).hexdigest(),
-           'voice': 'ElevenLabs George (eleven_v4_turbo)', 'format': 'single-narrator', 'message': story.get('core', '')}
+           'voice': 'ElevenLabs George (eleven_v4_turbo)', 'format': 'single-narrator', 'visualStyle': style or 'photo', 'message': story.get('core', '')}
     (d / 'done.json').write_text(json.dumps(row, ensure_ascii=False, indent=1))
-    (d / 'tts.json').unlink()  # büyük önbellek; ses ve altyazı yeterli
     return row
 
 
@@ -193,6 +208,8 @@ def main():
     ap.add_argument('--shard', default='0/1', help='i/n: yalnız i. parçayı üret')
     ap.add_argument('--budget', type=int, default=70000, help='Bu çalışmalarda harcanabilecek en fazla kredi')
     ap.add_argument('--ledger', type=Path, help='Ortak kredi defteri (varsayılan: OUT/kredi-defteri.json)')
+    ap.add_argument('--exclude', default='', help='Atlanacak hikâye kimlikleri (virgülle)')
+    ap.add_argument('--art', type=Path, help='Animasyon görselleri: ART/<id>/01.jpg, 02.jpg ... (sahne sırasıyla)')
     a = ap.parse_args()
     global LEDGER, BUDGET
     BUDGET = a.budget; LEDGER = a.ledger or (a.out / 'kredi-defteri.json'); a.out.mkdir(parents=True, exist_ok=True)
@@ -201,6 +218,7 @@ def main():
     # Yayında zaten tek anlatıcılı sürümü olanlar yeniden seslendirilmez (kredi harcanmaz).
     published = {k for k, v in json.loads((ROOT / 'videos' / 'manifest.json').read_text())['videos'].items() if v.get('format') == 'single-narrator'}
     stories = [s for s in stories if s['id'] not in published]
+    stories = [s for s in stories if s['id'] not in set(filter(None, a.exclude.split(',')))]
     print(f'Yayında olan {len(published)} video atlandı; üretilecek {len(stories)} video.', flush=True)
     if a.only:
         ids = set(a.only.split(',')); stories = [s for s in stories if s['id'] in ids]
@@ -211,7 +229,7 @@ def main():
     done = 0
     for s in stories:
         try:
-            row = build(s, job['photos'], a.out, cache)
+            row = build(s, job['photos'], a.out, cache, a.art)
             done += 1
             print(f"OK {done}/{len(stories)} {s['id']} {row['duration']:.0f}s {row['bytes'] // 1024}KB", flush=True)
         except Budget as e:
