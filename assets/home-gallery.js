@@ -11,7 +11,7 @@
     ['5', '5. sınıf'], ['6', '6. sınıf'], ['8', '8. sınıf'], ['9', '9. sınıf'], ['10', '10. sınıf'],
     ['11', '11. sınıf'], ['12', '12. sınıf'], ['university', 'Üniversite'],
   ];
-  let filter = 'all', query = '', shown = PAGE, rows = [], current = -1;
+  let filter = 'all', query = '', shown = PAGE, rows = [], current = -1, chosen = false;
 
   const videos = () => (window.MERAK_VIDEO_LIBRARY?.videos || []).filter(v => v.format === 'single-narrator');
   const matches = (v, f) => f === 'all' || (f === 'animation' ? v.visualStyle === 'animation' : v.grade === f);
@@ -36,19 +36,23 @@
       ${rows.length > shown ? `<button type="button" class="hg-more" data-hg-more>Daha fazla video göster (${rows.length - shown})</button>` : ''}`;
   }
 
-  function html() {
+  function html(opts = {}) {
     const all = videos();
     if (!all.length) return '';
     const counts = Object.fromEntries(GROUPS.map(([k]) => [k, all.filter(v => matches(v, k)).length]));
+    // Sınıf ekranında galeri, kullanıcı başka bir süzme seçmediyse kendi sınıfıyla açılır.
+    if (!chosen) filter = opts.grade && counts[opts.grade] ? opts.grade : 'all';
     return `<section class="home-gallery" id="video-galerisi" aria-labelledby="hg-title">
       <div class="hg-head"><div><span class="hg-kicker">VİDEO GALERİSİ</span><h2 id="hg-title">Konunu seç, izlemeye başla</h2>
         <p>${all.length} video hazır · yenileri ekleniyor</p></div>
         <label class="hg-search"><span class="sr-only">Video ara</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 3.9 10.6l4.7 4.7 1.4-1.4-4.7-4.7A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg><input type="search" data-hg-search placeholder="Konu ara: namaz, merhamet, evren…" value="${esc(query)}"></label></div>
       <div class="hg-chips" role="tablist" aria-label="Sınıfa göre süz">${GROUPS.filter(([k]) => counts[k]).map(([k, l]) => `<button type="button" role="tab" class="hg-chip${k === filter ? ' is-active' : ''}" aria-selected="${k === filter}" data-hg-filter="${k}">${esc(l)} <b>${counts[k]}</b></button>`).join('')}</div>
       <div data-hg-grid>${grid()}</div>
-    </section>`;
+    </section>${(centerChip(), '')}`;
   }
 
+  // Seçili sınıf düğmesi yatay şeritte görünür olsun (sayfayı dikeyde kaydırmadan).
+  function centerChip() { setTimeout(() => { const c = document.querySelector('.hg-chips'), a = c?.querySelector('.is-active'); if (c && a) c.scrollLeft = a.offsetLeft - (c.clientWidth - a.offsetWidth) / 2; }, 0); }
   function refresh() { const g = document.querySelector('[data-hg-grid]'); if (g) g.innerHTML = grid(); }
 
   function dialog() {
@@ -81,7 +85,7 @@
   document.addEventListener('click', e => {
     const t = e.target.closest('[data-hg-filter],[data-hg-more],[data-hg-open],[data-hg-close],[data-hg-step]');
     if (!t) return;
-    if (t.dataset.hgFilter) { filter = t.dataset.hgFilter; shown = PAGE; document.querySelectorAll('[data-hg-filter]').forEach(c => { const on = c.dataset.hgFilter === filter; c.classList.toggle('is-active', on); c.setAttribute('aria-selected', on); }); refresh(); }
+    if (t.dataset.hgFilter) { chosen = true; filter = t.dataset.hgFilter; shown = PAGE; document.querySelectorAll('[data-hg-filter]').forEach(c => { const on = c.dataset.hgFilter === filter; c.classList.toggle('is-active', on); c.setAttribute('aria-selected', on); }); refresh(); }
     else if (t.hasAttribute('data-hg-more')) { shown += PAGE; refresh(); }
     else if (t.dataset.hgOpen !== undefined) open(Number(t.dataset.hgOpen));
     else if (t.hasAttribute('data-hg-close')) document.getElementById('hg-player')?.close();
