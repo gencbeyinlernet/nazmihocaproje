@@ -1,0 +1,1125 @@
+{
+ "aciklama": "Uzun konular için ek anlatım sahneleri; son sahneden (düşünme sorusu) önce eklenir. Öğretmen kontrolü bekleyen taslaklardır.",
+ "hikayeler": {
+  "g5-1-1-ornek-1": [
+   {
+    "photo": "sunrise",
+    "text": "Güneş her sabah doğudan doğar; mevsimler belli bir sırayla birbirini izler."
+   },
+   {
+    "photo": "stars",
+    "text": "Dünya, Güneş’in çevresinde bir yılda dolanır; Ay da Dünya’nın çevresinde yaklaşık bir ayda döner."
+   },
+   {
+    "photo": "rain",
+    "text": "Su buharlaşır, bulut olur ve yağmur olarak yeniden toprağa döner. Bu döngü canlıların yaşamını sürdürür."
+   },
+   {
+    "photo": "garden",
+    "text": "Bir ağaç toprağa, suya, havaya ve güneş ışığına birlikte ihtiyaç duyar. Hiçbiri tek başına yetmez."
+   },
+   {
+    "photo": "reflect",
+    "text": "Kur’an-ı Kerim, insanı gökyüzüne, yeryüzüne ve kendi yaratılışına bakıp düşünmeye çağırır."
+   },
+   {
+    "photo": "notes",
+    "text": "Bilim bu düzenin nasıl işlediğini araştırır; inanan insan ise bu düzende Allah’ın ilmini ve kudretini görür."
+   },
+   {
+    "photo": "plant-tree",
+    "text": "Bahçede bir fidan diktiğimizde onu sular ve büyümesini sabırla bekleriz; çünkü doğanın da bir zamanlaması vardır."
+   },
+   {
+    "photo": "clean-stream",
+    "text": "Doğadaki bu düzeni korumak, suyu ve canlıları korumak da bizim sorumluluğumuzdur."
+   },
+   {
+    "photo": "sunrise",
+    "text": "Kısacası evrendeki düzen, dikkatle bakan insana hem bilgi hem de düşünme fırsatı sunar."
+   }
+  ],
+  "g5-1-2-ornek-1": [
+   {
+    "photo": "stars",
+    "text": "İnsanlar çok eski zamanlardan beri evreni ve kendi varlıklarını sorgulamıştır."
+   },
+   {
+    "photo": "reflect",
+    "text": "İslam’a göre evreni yoktan var eden, yöneten ve her an koruyan Allah’tır."
+   },
+   {
+    "photo": "quran",
+    "text": "İhlas suresi, Allah’ın bir olduğunu, hiçbir şeye muhtaç olmadığını ve hiçbir şeyin O’na denk olmadığını bildirir."
+   },
+   {
+    "photo": "mosque-interior",
+    "text": "Kelime-i tevhit, Allah’tan başka ilah olmadığını ifade eder ve İslam inancının temelidir."
+   },
+   {
+    "photo": "discussion",
+    "text": "Tevhit inancı, insanı yalnız Allah’a kulluk etmeye ve hiçbir varlığı O’na ortak koşmamaya çağırır."
+   },
+   {
+    "photo": "classroom",
+    "text": "Bu inanç insanlar arasındaki eşitliği de hatırlatır: Allah katında üstünlük, iyilik ve takva iledir."
+   },
+   {
+    "photo": "family",
+    "text": "Allah’ın birliğine inanan insan, sevgisini, umudunu ve güvenini en başta O’na bağlar."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "Bu inanç, insanlara karşı da adaletli ve iyi davranmayı teşvik eder; çünkü hepimiz aynı yaratıcının kullarıyız."
+   },
+   {
+    "photo": "stars",
+    "text": "Kısacası tevhit; Allah’ı tek, eşsiz ve benzersiz olarak tanımaktır."
+   }
+  ],
+  "g5-2-1-ornek-1": [
+   {
+    "photo": "ablution",
+    "text": "Namaza hazırlık temizlikle başlar. Abdest alınır; beden, elbise ve namaz kılınacak yer temiz olur."
+   },
+   {
+    "photo": "prayer",
+    "text": "Namaz, kıbleye, yani Kâbe’ye yönelerek kılınır."
+   },
+   {
+    "photo": "sunrise",
+    "text": "Günde beş vakit farz namaz vardır: sabah, öğle, ikindi, akşam ve yatsı."
+   },
+   {
+    "photo": "prayer",
+    "text": "Namazda kıyam, rükû, secde ve oturuş gibi bölümler belli bir sırayla yapılır."
+   },
+   {
+    "photo": "mosque-interior",
+    "text": "Namaz camide cemaatle kılınabileceği gibi, temiz olan her yerde tek başına da kılınabilir."
+   },
+   {
+    "photo": "planning",
+    "text": "Düzenli kılınan namaz, insana zamanını planlamayı ve her gün Allah’ı hatırlamayı öğretir."
+   },
+   {
+    "photo": "planning",
+    "text": "Günlük programını namaz vakitlerine göre düzenleyen bir öğrenci, zamanı daha verimli kullanmayı öğrenir."
+   },
+   {
+    "photo": "reconcile",
+    "text": "Namazdan önce temizlenmek ve sakinleşmek, insanın davranışlarına da yansır."
+   },
+   {
+    "photo": "prayer",
+    "text": "Kısacası namaz; temizlik, düzen ve Allah’ı hatırlamayı bir araya getiren bir ibadettir."
+   }
+  ],
+  "g5-3-2-ornek-1": [
+   {
+    "photo": "quran",
+    "text": "Kur’an-ı Kerim, Hz. Muhammed’e yaklaşık yirmi üç yılda, bölüm bölüm indirilmiştir."
+   },
+   {
+    "photo": "books",
+    "text": "Kur’an yüz on dört sureden oluşur. İlk sure Fâtiha, son sure Nâs suresidir."
+   },
+   {
+    "photo": "library-study",
+    "text": "Kur’an ayetleri hem yazılarak hem ezberlenerek korunmuş ve günümüze aynı şekilde ulaşmıştır."
+   },
+   {
+    "photo": "notes",
+    "text": "Kur’an; inanç, ibadet, ahlak ve toplum hayatı konularında insanlara yol gösterir."
+   },
+   {
+    "photo": "reflect",
+    "text": "Kur’an’ı tanımak için onu anlamaya çalışmak, mealini okumak ve üzerinde düşünmek gerekir."
+   },
+   {
+    "photo": "library-study",
+    "text": "Bir ayetin mealini okuyup ne anlattığını düşünmek, Kur’an’ı tanımanın güzel bir başlangıcıdır."
+   },
+   {
+    "photo": "family",
+    "text": "Kur’an’daki öğütler; doğruluk, merhamet, anne babaya iyilik gibi günlük hayatımıza dair mesajlar içerir."
+   },
+   {
+    "photo": "quran",
+    "text": "Kısacası Kur’an, okunmak kadar anlaşılmak ve yaşanmak için de gönderilmiş bir kitaptır."
+   }
+  ],
+  "g5-4-1-ornek-1": [
+   {
+    "photo": "desert-path",
+    "text": "Allah, insanlara doğru yolu göstermek için tarih boyunca peygamberler göndermiştir."
+   },
+   {
+    "photo": "reflect",
+    "text": "Kur’an’da yirmi beş peygamberin adı geçer. İlki Hz. Âdem, sonuncusu Hz. Muhammed’dir."
+   },
+   {
+    "photo": "discussion",
+    "text": "Peygamberler doğru sözlü, güvenilir, akıllı ve günahlardan korunmuş kimselerdir."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "Onlar Allah’ın mesajını eksiksiz iletmiş ve söylediklerini önce kendileri yaşamıştır."
+   },
+   {
+    "photo": "classroom",
+    "text": "Bu yüzden peygamberler, sözleri kadar davranışlarıyla da insanlara örnektir."
+   },
+   {
+    "photo": "share",
+    "text": "Peygamberleri örnek alan biri, sözünü tutar, paylaşır ve çevresine iyilikle davranır."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "Güzel bir davranış, bazen binlerce sözden daha etkili bir öğüt olur."
+   },
+   {
+    "photo": "desert-path",
+    "text": "Kısacası peygamberler, Allah’ın mesajını hem sözleriyle hem de yaşayışlarıyla insanlara ulaştırmıştır."
+   }
+  ],
+  "g6-1-2-ornek-1": [
+   {
+    "photo": "quran",
+    "text": "Vahiy, Allah’ın bildirmek istediklerini peygamberlerine ulaştırmasıdır."
+   },
+   {
+    "photo": "desert-path",
+    "text": "Hz. Muhammed’e ilk vahiy Hira mağarasında, “Oku!” emriyle başlayan ayetlerle geldi."
+   },
+   {
+    "photo": "stars",
+    "text": "Vahiy meleği Cebrail, Allah’ın mesajlarını peygamberlere getiren melektir."
+   },
+   {
+    "photo": "books",
+    "text": "Vahiy yoluyla gelen mesajlar zamanla ilahi kitaplarda bir araya gelmiştir."
+   },
+   {
+    "photo": "reflect",
+    "text": "Vahiy, aklın tek başına ulaşamayacağı konularda insana yol gösterir; akıl da vahyi anlamada önemli bir araçtır."
+   },
+   {
+    "photo": "notes",
+    "text": "Bir mesajın kaynağını bilmek, ona ne kadar güvenebileceğimizi belirler."
+   },
+   {
+    "photo": "library-study",
+    "text": "Vahyin kaynağı Allah olduğu için Müslümanlar onu hayatlarına yön veren en temel bilgi olarak kabul eder."
+   },
+   {
+    "photo": "quran",
+    "text": "Kısacası vahiy, Allah ile insanlar arasındaki ilahi mesaj köprüsüdür."
+   }
+  ],
+  "g6-1-3-ornek-1": [
+   {
+    "photo": "books",
+    "text": "Tevrat Hz. Musa’ya, Zebur Hz. Davud’a, İncil Hz. İsa’ya, Kur’an-ı Kerim ise Hz. Muhammed’e indirilmiştir."
+   },
+   {
+    "photo": "library-study",
+    "text": "Bunların dışında bazı peygamberlere suhuf adı verilen sayfalar da gönderilmiştir."
+   },
+   {
+    "photo": "quran",
+    "text": "İslam inancına göre Kur’an, ilahi kitapların sonuncusudur ve korunmuş olarak günümüze ulaşmıştır."
+   },
+   {
+    "photo": "notes",
+    "text": "Müslümanlar, bütün ilahi kitapların aslının Allah tarafından gönderildiğine inanır."
+   },
+   {
+    "photo": "reflect",
+    "text": "Bu inanç, diğer dinlerin mensuplarına saygıyla yaklaşmayı da öğretir."
+   },
+   {
+    "photo": "books",
+    "text": "Kur’an-ı Kerim, önceki kitaplarda bildirilen tevhit inancını doğrulayan ve tamamlayan bir kitaptır."
+   },
+   {
+    "photo": "discussion",
+    "text": "Farklı dinlerden arkadaşlarımızın kutsal kitaplarına saygı göstermek de bu inancın bir sonucudur."
+   },
+   {
+    "photo": "library-study",
+    "text": "Kısacası ilahi kitaplar, Allah’ın tarih boyunca insanlara gönderdiği rehberlik mesajlarıdır."
+   }
+  ],
+  "g6-2-2-ornek-1": [
+   {
+    "photo": "sunrise",
+    "text": "Oruç, imsak vaktinden güneş batıncaya kadar yemeyi, içmeyi ve orucu bozan davranışları bırakmaktır."
+   },
+   {
+    "photo": "iftar",
+    "text": "Oruca niyetle başlanır. Sahurda yemek yenir; güneş batınca iftarla oruç açılır."
+   },
+   {
+    "photo": "health",
+    "text": "Hastalar, yolcular ve oruç tutmakta zorlananlar için dinimiz kolaylıklar tanımıştır."
+   },
+   {
+    "photo": "share",
+    "text": "Oruç, ihtiyaç sahiplerinin durumunu anlamayı sağlar; paylaşmayı ve yardımlaşmayı güçlendirir."
+   },
+   {
+    "photo": "reflect",
+    "text": "Orucun amacı yalnız aç kalmak değildir; dili, eli ve kalbi de kötülüklerden korumaktır."
+   },
+   {
+    "photo": "iftar",
+    "text": "İftar sofrasına bir komşuyu davet etmek, orucun paylaşma ruhunu yaşatmanın güzel bir yoludur."
+   },
+   {
+    "photo": "reconcile",
+    "text": "Oruçlu bir insan öfkelendiğinde sakin kalmaya ve kırıcı söz söylememeye özen gösterir."
+   },
+   {
+    "photo": "sunrise",
+    "text": "Kısacası oruç, beden kadar dili ve kalbi de terbiye eden bir ibadettir."
+   }
+  ],
+  "g6-3-1-ornek-1": [
+   {
+    "photo": "reflect",
+    "text": "Doğruluk, düşündüğünü dürüstçe söylemek ve söylediğini yerine getirmektir."
+   },
+   {
+    "photo": "quran",
+    "text": "Kur’an-ı Kerim, inananlara Allah’a karşı gelmekten sakınmalarını ve doğrularla birlikte olmalarını öğütler."
+   },
+   {
+    "photo": "discussion",
+    "text": "Hz. Muhammed, peygamberlikten önce de dürüstlüğü nedeniyle güvenilir insan anlamında el-Emin diye anılırdı."
+   },
+   {
+    "photo": "return-notebook",
+    "text": "Yalan küçük görünse bile güveni zedeler. Doğruluk ise aile, arkadaşlık ve toplum için güven ortamı kurar."
+   },
+   {
+    "photo": "classroom",
+    "text": "Doğru sözlü olmak bazen cesaret ister; ama sonunda insana ve çevresine huzur verir."
+   },
+   {
+    "photo": "sport",
+    "text": "Oyunda kuralı çiğnemeyen, hatasını kabul eden bir oyuncu, takımına güven verir."
+   },
+   {
+    "photo": "family",
+    "text": "Evde, okulda ve sosyal medyada doğru sözlü olmak; hem kendimize hem başkalarına duyduğumuz saygının göstergesidir."
+   },
+   {
+    "photo": "reflect",
+    "text": "Kısacası doğruluk, güvenin ve huzurun temelidir."
+   }
+  ],
+  "g6-4-1-ornek-1": [
+   {
+    "photo": "desert-town",
+    "text": "Hz. Muhammed, 571 yılında Arap Yarımadası’ndaki Mekke şehrinde dünyaya geldi."
+   },
+   {
+    "photo": "kaaba",
+    "text": "Mekke, Kâbe’nin bulunduğu ve ticaret yollarının kesiştiği önemli bir şehirdi."
+   },
+   {
+    "photo": "desert-path",
+    "text": "O dönemde kabile bağları güçlüydü; ticaret kervanları Şam ve Yemen’e gidip gelirdi."
+   },
+   {
+    "photo": "discussion",
+    "text": "Toplumda putlara tapma yaygındı; güçsüzler, kadınlar ve yetimler çoğu zaman haksızlığa uğruyordu."
+   },
+   {
+    "photo": "reflect",
+    "text": "Bu çevreyi bilmek, Hz. Muhammed’in getirdiği adalet, merhamet ve tevhit mesajını daha iyi anlamamıza yardım eder."
+   },
+   {
+    "photo": "desert-path",
+    "text": "Hz. Muhammed küçük yaşta yetim kaldı; dedesi ve amcasının yanında büyüdü."
+   },
+   {
+    "photo": "share",
+    "text": "Gençliğinde haksızlığa uğrayanları korumak için kurulan Hilfu’l-Fudûl adlı dayanışmaya katıldı."
+   },
+   {
+    "photo": "reflect",
+    "text": "Kısacası doğduğu çevreyi bilmek, onun getirdiği mesajın neyi değiştirdiğini anlamamızı sağlar."
+   }
+  ],
+  "g8-1-1-ornek-1": [
+   {
+    "photo": "stars",
+    "text": "Kader, Allah’ın olmuş ve olacak her şeyi ezelden bilmesi ve belirli bir ölçüye göre takdir etmesidir."
+   },
+   {
+    "photo": "sunrise",
+    "text": "Kaza ise bu takdirin, zamanı geldiğinde gerçekleşmesidir."
+   },
+   {
+    "photo": "garden",
+    "text": "Evrendeki her şey bir ölçü ve düzen içinde yaratılmıştır; mevsimler, suyun döngüsü ve canlıların gelişimi bunun örnekleridir."
+   },
+   {
+    "photo": "planning",
+    "text": "İnsan ise akıl ve irade sahibidir; seçimlerinden ve davranışlarından sorumludur."
+   },
+   {
+    "photo": "notes",
+    "text": "Bu yüzden kader inancı çalışmayı bırakmak değildir; elinden geleni yapıp sonucu Allah’a bırakmak, yani tevekküldür."
+   },
+   {
+    "photo": "sport",
+    "text": "Sınava çalışan bir öğrenci elinden geleni yapar, sonra sonucu sabırla bekler; işte tevekkül budur."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "Başımıza gelen zorluklar karşısında sabretmek ve çözüm aramak da kader inancının bir parçasıdır."
+   },
+   {
+    "photo": "stars",
+    "text": "Kısacası kader inancı, insana hem sorumluluk hem de iç huzuru kazandırır."
+   }
+  ],
+  "g8-1-2-ornek-1": [
+   {
+    "photo": "planning",
+    "text": "İnsana verilen irade, iyi ile kötü arasında seçim yapabilme gücüdür."
+   },
+   {
+    "photo": "reflect",
+    "text": "Allah insanı seçimlerinde özgür bırakmış ve onu bu seçimlerin sonuçlarından sorumlu tutmuştur."
+   },
+   {
+    "photo": "notes",
+    "text": "İnsan nerede ve ne zaman doğacağını, anne babasını seçemez; ama nasıl davranacağını seçebilir."
+   },
+   {
+    "photo": "sport",
+    "text": "Bir sporcu antrenmana çıkıp çıkmayacağına kendisi karar verir; emeğinin karşılığını da çoğu zaman bu kararlarında görür."
+   },
+   {
+    "photo": "discussion",
+    "text": "Kur’an, insan için çalıştığının karşılığı olduğunu hatırlatır. Kaderi bahane edip sorumluluktan kaçmak doğru değildir."
+   },
+   {
+    "photo": "planning",
+    "text": "Ödevini erteleyen bir öğrenci, sonucunu da kendisi yaşar; irade, sorumlulukla birlikte gelir."
+   },
+   {
+    "photo": "reconcile",
+    "text": "Yanlış bir seçim yaptığımızı fark ettiğimizde hatamızı düzeltebilmek de irademizin bir parçasıdır."
+   },
+   {
+    "photo": "notes",
+    "text": "Kısacası insan özgür iradesiyle seçer ve seçimlerinin sorumluluğunu taşır."
+   }
+  ],
+  "g8-2-2-ornek-1": [
+   {
+    "photo": "share",
+    "text": "Zekât, zengin sayılan Müslümanın malının belirli bir kısmını her yıl ihtiyaç sahiplerine vermesidir."
+   },
+   {
+    "photo": "harvest",
+    "text": "Zekât için temel ihtiyaçların dışında nisap denilen belirli bir miktar mala sahip olmak ve üzerinden bir yıl geçmesi gerekir."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "Kur’an’da zekâtın verileceği yerler bildirilmiştir; yoksullar, borçlular ve yolda kalmışlar bunlar arasındadır."
+   },
+   {
+    "photo": "family",
+    "text": "Sadaka ise zengin ya da yoksul herkesin yapabileceği gönüllü bir iyiliktir."
+   },
+   {
+    "photo": "return-notebook",
+    "text": "Hz. Muhammed, güler yüz göstermenin, yoldan bir taşı kaldırmanın ve güzel bir sözün de sadaka olduğunu bildirmiştir."
+   },
+   {
+    "photo": "share",
+    "text": "Okulda ihtiyaç sahibi bir arkadaşa kırtasiye almak, sadaka ruhunun güzel bir örneğidir."
+   },
+   {
+    "photo": "family",
+    "text": "Zekât ve sadaka, zengin ile yoksul arasındaki mesafeyi azaltır ve toplumda sevgi bağlarını güçlendirir."
+   },
+   {
+    "photo": "harvest",
+    "text": "Kısacası zekât belirli şartları olan bir ibadet, sadaka ise herkesin yapabileceği bir iyiliktir."
+   }
+  ],
+  "g8-3-2-ornek-1": [
+   {
+    "photo": "health",
+    "text": "Canın korunması, insan hayatının değerli olduğunu ve kimsenin hayatına zarar verilmemesi gerektiğini anlatır."
+   },
+   {
+    "photo": "library-study",
+    "text": "Aklın korunması; düşünmeyi, öğrenmeyi ve aklı bulandıran zararlı alışkanlıklardan uzak durmayı içerir."
+   },
+   {
+    "photo": "family",
+    "text": "Neslin korunması, ailenin ve gelecek kuşakların sağlıklı ve güvenli yetişmesini gözetir."
+   },
+   {
+    "photo": "share",
+    "text": "Malın korunması, insanların emeğine ve mülküne saygı göstermeyi ve haksız kazançtan kaçınmayı gerektirir."
+   },
+   {
+    "photo": "mosque-interior",
+    "text": "Dinin korunması ise insanın inancını özgürce yaşayabilmesi ve doğru dinî bilgiye ulaşabilmesidir."
+   },
+   {
+    "photo": "discussion",
+    "text": "Bu beş temel amaç, dinî kuralların insanın iyiliği ve toplumun huzuru için konduğunu gösterir."
+   },
+   {
+    "photo": "health",
+    "text": "Emniyet kemeri takmak, sağlığına dikkat etmek ve zararlı alışkanlıklardan uzak durmak da bu amaçlarla ilgilidir."
+   },
+   {
+    "photo": "return-notebook",
+    "text": "Başkasının eşyasına izinsiz dokunmamak, malın korunması ilkesinin günlük hayattaki karşılığıdır."
+   },
+   {
+    "photo": "discussion",
+    "text": "Kısacası din; canı, aklı, nesli, malı ve inancı koruyarak insanın iyiliğini amaçlar."
+   }
+  ],
+  "g8-5-1-ornek-1": [
+   {
+    "photo": "quran",
+    "text": "Kur’an-ı Kerim, İslam’ın ilk ve temel kaynağıdır; inanç, ibadet ve ahlakın esaslarını bildirir."
+   },
+   {
+    "photo": "books",
+    "text": "Sünnet ise Hz. Muhammed’in sözleri, davranışları ve onayladığı uygulamalardır."
+   },
+   {
+    "photo": "library-study",
+    "text": "Sünnet, Kur’an’ı açıklar ve nasıl yaşanacağını gösterir. Örneğin namazın nasıl kılınacağını Hz. Peygamber göstermiştir."
+   },
+   {
+    "photo": "seminar",
+    "text": "Hadisler, yüzyıllar boyunca güvenilir kişilerce aktarılmış, dikkatle incelenerek kitaplarda toplanmıştır."
+   },
+   {
+    "photo": "notes",
+    "text": "Bu yüzden dinî bir bilgiyi öğrenirken Kur’an’a, sahih sünnete ve alanın uzmanlarına başvurmak gerekir."
+   },
+   {
+    "photo": "seminar",
+    "text": "Duyduğumuz bir sözün hadis olup olmadığını güvenilir kaynaklardan kontrol etmek bir sorumluluktur."
+   },
+   {
+    "photo": "mosque-interior",
+    "text": "Kur’an’ı ve sünneti doğru anlamak için güvenilir hocalardan ve kurumlardan yararlanırız."
+   },
+   {
+    "photo": "quran",
+    "text": "Kısacası İslam’ın iki temel kaynağı Kur’an ve sünnettir; ikisi birlikte okunur ve anlaşılır."
+   }
+  ],
+  "g9-1-1-ornek-1": [
+   {
+    "photo": "reflect",
+    "text": "Kur’an’a göre ilk insan Hz. Âdem’dir ve insan en güzel biçimde yaratılmıştır."
+   },
+   {
+    "photo": "stars",
+    "text": "İnsan, yeryüzünde sorumluluk taşıyan ve emanete sahip çıkması beklenen bir varlıktır."
+   },
+   {
+    "photo": "library-study",
+    "text": "Akıl, insanın doğruyu yanlıştan ayırmasını, öğrenmesini ve düşünmesini sağlar."
+   },
+   {
+    "photo": "planning",
+    "text": "İrade ise insanın seçim yapabilmesidir; bu yüzden insan davranışlarından sorumludur."
+   },
+   {
+    "photo": "family",
+    "text": "İnsan ruh ve bedenden oluşan bir bütündür; hem maddi hem manevi ihtiyaçları vardır."
+   },
+   {
+    "photo": "garden",
+    "text": "Kendini tanıyan insan, hayatının bir amacı olduğunu fark eder ve onu anlamlı kılmaya çalışır."
+   },
+   {
+    "photo": "reflect",
+    "text": "İnsan, yeteneklerini fark edip onları iyilik için kullandığında yaratılışının amacına yaklaşır."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "Başkalarına yardım etmek, doğayı korumak ve bilgi üretmek insanın sorumluluklarındandır."
+   },
+   {
+    "photo": "stars",
+    "text": "Kısacası insan, akıl, irade ve sorumlulukla donatılmış değerli bir varlıktır."
+   }
+  ],
+  "g9-2-2-ornek-1": [
+   {
+    "photo": "reflect",
+    "text": "Allah’a iman, O’nun varlığına, birliğine ve eşsiz sıfatlarına inanmaktır."
+   },
+   {
+    "photo": "stars",
+    "text": "Meleklere iman, Allah’ın emirlerini yerine getiren ve gözle görülmeyen bu varlıkların var olduğuna inanmaktır."
+   },
+   {
+    "photo": "books",
+    "text": "Kitaplara iman, Allah’ın peygamberlerine ilahi kitaplar gönderdiğine inanmaktır."
+   },
+   {
+    "photo": "desert-path",
+    "text": "Peygamberlere iman, Allah’ın insanlara yol göstermek için elçiler gönderdiğine inanmaktır."
+   },
+   {
+    "photo": "cemetery",
+    "text": "Ahirete iman, ölümden sonra yeni bir hayatın başlayacağına ve herkesin yaptıklarının karşılığını göreceğine inanmaktır."
+   },
+   {
+    "photo": "planning",
+    "text": "Kader ve kazaya iman ise her şeyin Allah’ın bilgisi ve takdiri içinde olduğuna inanmaktır."
+   },
+   {
+    "photo": "planning",
+    "text": "Bu altı esas birbirinden ayrı değildir; biri diğerini tamamlar ve inancı bir bütün hâline getirir."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "İman, insanın hayatına anlam katar ve onu iyi davranışlara yönlendirir."
+   },
+   {
+    "photo": "reflect",
+    "text": "Kısacası iman esasları, Müslümanın inancının temel direkleridir."
+   }
+  ],
+  "g9-3-2-ornek-1": [
+   {
+    "photo": "prayer",
+    "text": "Namaz, günde beş vakit kılınan ve insanı her gün Allah’ı anmaya çağıran bedenî bir ibadettir."
+   },
+   {
+    "photo": "iftar",
+    "text": "Oruç Ramazan ayında tutulur; sabrı, iradeyi ve paylaşma bilincini güçlendirir."
+   },
+   {
+    "photo": "share",
+    "text": "Zekât, maddi durumu yeterli olanların malının bir kısmını ihtiyaç sahipleriyle paylaşmasıdır."
+   },
+   {
+    "photo": "kaaba",
+    "text": "Hac ise gücü yetenlerin ömründe bir kez Kâbe’yi ziyaret ederek yerine getirdiği ibadettir."
+   },
+   {
+    "photo": "reflect",
+    "text": "Bu ibadetler bedenle, malla ya da her ikisiyle yapılır; hepsi insanın Allah’la ve diğer insanlarla bağını güçlendirir."
+   },
+   {
+    "photo": "planning",
+    "text": "İbadetler, gün, ay ve yıl içinde düzenli olarak yapılır; bu da hayata bir ritim kazandırır."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "Gerçek ibadet, insanın davranışlarına da yansır; namaz kılan, oruç tutan kişi kötülükten uzak durmaya çalışır."
+   },
+   {
+    "photo": "kaaba",
+    "text": "Kısacası temel ibadetler, kulun Allah’la bağını ve insanlarla dayanışmasını güçlendirir."
+   }
+  ],
+  "g9-4-1-ornek-1": [
+   {
+    "photo": "reflect",
+    "text": "Ahlak, insanın davranışlarını ve bu davranışların kaynağı olan karakteri ve değerleri kapsar."
+   },
+   {
+    "photo": "discussion",
+    "text": "Hz. Muhammed, güzel ahlakı tamamlamak için gönderildiğini bildirmiştir."
+   },
+   {
+    "photo": "return-notebook",
+    "text": "İslam’a göre bir davranışın değeri hem niyetine hem de yapılış biçimine ve sonuçlarına bağlıdır."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "Doğruluk, adalet, merhamet ve başkalarının haklarına saygı İslam ahlakının temel değerleri arasındadır."
+   },
+   {
+    "photo": "classroom",
+    "text": "Güzel ahlak bir anda kazanılmaz; tekrar edilen iyi davranışlarla zamanla alışkanlık hâline gelir."
+   },
+   {
+    "photo": "return-notebook",
+    "text": "Bulduğu bir cüzdanı sahibine ulaştırmak, kimse görmese de doğru davranmanın bir örneğidir."
+   },
+   {
+    "photo": "reconcile",
+    "text": "Kırdığımız birinden özür dilemek de güzel ahlakın bir parçasıdır."
+   },
+   {
+    "photo": "reflect",
+    "text": "Kısacası ahlak, iyi niyeti doğru davranışla buluşturmaktır."
+   }
+  ],
+  "g9-5-2-ornek-1": [
+   {
+    "photo": "reflect",
+    "text": "Kur’an-ı Kerim, Hz. Muhammed’in inananlar için güzel bir örnek olduğunu bildirir."
+   },
+   {
+    "photo": "family",
+    "text": "O, ailesine karşı şefkatli, çocuklara karşı merhametli ve komşularına karşı ilgiliydi."
+   },
+   {
+    "photo": "discussion",
+    "text": "Önemli kararlarda arkadaşlarına danışır, farklı görüşleri dinlerdi."
+   },
+   {
+    "photo": "share",
+    "text": "Ticarette dürüstlüğü, sözünü tutması ve emanete bağlılığı herkesçe bilinirdi."
+   },
+   {
+    "photo": "classroom",
+    "text": "Onu örnek almak, yaşadığı dönemin koşullarını değil; doğruluk, merhamet ve adalet gibi ilkelerini hayata taşımaktır."
+   },
+   {
+    "photo": "family",
+    "text": "Sofrada ailesine yardım eden, büyüklerine saygı gösteren bir genç, onun örnekliğini günümüzde yaşatır."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "Komşusunun hâlini sormak, söz verdiği zamana uymak da bu örnekliğin parçalarıdır."
+   },
+   {
+    "photo": "reflect",
+    "text": "Kısacası Hz. Muhammed’in örnekliği, her çağda yaşanabilecek güzel ilkeler sunar."
+   }
+  ],
+  "g10-1-1-ornek-1": [
+   {
+    "photo": "library-study",
+    "text": "İslam’da bilgi edinmeye büyük önem verilir; Kur’an’ın ilk emri “Oku!” olmuştur."
+   },
+   {
+    "photo": "garden",
+    "text": "İslam düşüncesinde bilginin kaynakları duyular, akıl, doğru haber ve vahiy olarak ele alınır."
+   },
+   {
+    "photo": "notes",
+    "text": "Duyular gözlemle bilgi verir; akıl ise bu bilgileri karşılaştırır ve sonuç çıkarır."
+   },
+   {
+    "photo": "books",
+    "text": "Güvenilir kişilerden aktarılan doğru haber de bilgi kaynağıdır; ama haberin kaynağı mutlaka sorgulanmalıdır."
+   },
+   {
+    "photo": "quran",
+    "text": "Vahiy ise aklın ve duyuların tek başına ulaşamayacağı konularda insana rehberlik eder."
+   },
+   {
+    "photo": "seminar",
+    "text": "Kur’an, kendisine ulaşan bir haberi iyice araştırmadan kabul etmemeyi öğütler."
+   },
+   {
+    "photo": "notes",
+    "text": "Bir haberi paylaşmadan önce kaynağını, tarihini ve başka güvenilir kaynaklarda yer alıp almadığını kontrol edebiliriz."
+   },
+   {
+    "photo": "library-study",
+    "text": "Bilgi, yalnızca bilmek için değil; doğru kullanmak ve insanlara fayda sağlamak için öğrenilir."
+   },
+   {
+    "photo": "books",
+    "text": "Kısacası doğru bilgi; güvenilir kaynak, sağlam gerekçe ve sorumluluk ister."
+   }
+  ],
+  "g10-2-1-ornek-1": [
+   {
+    "photo": "stars",
+    "text": "Kozmolojik delil, var olan her şeyin bir sebebi olduğundan hareketle ilk sebebin Allah olduğunu düşünür."
+   },
+   {
+    "photo": "garden",
+    "text": "Teleolojik delil, evrendeki düzen, uyum ve amaçlılıktan hareketle ilim ve kudret sahibi bir yaratıcıyı düşünür."
+   },
+   {
+    "photo": "reflect",
+    "text": "Ontolojik delil, en mükemmel varlık kavramından hareket eden bir akıl yürütmedir."
+   },
+   {
+    "photo": "mosque-interior",
+    "text": "Dinî tecrübe delili ise insanların Allah’la ilgili yaşadıkları içsel deneyimlere dayanır."
+   },
+   {
+    "photo": "discussion",
+    "text": "Kur’an da insanı göklere, yere ve kendi yaratılışına bakıp düşünmeye çağırır."
+   },
+   {
+    "photo": "library-study",
+    "text": "Bu deliller, inancın akılla da temellendirilebileceğini gösterir ve insanı düşünmeye davet eder."
+   },
+   {
+    "photo": "garden",
+    "text": "Bir saatin düzenli işleyişine bakan kişi, onu yapan bir ustayı düşünür; teleolojik delil de benzer bir düşünce yolunu izler."
+   },
+   {
+    "photo": "reflect",
+    "text": "Bu delillerin her biri aynı soruya farklı bir kapıdan yaklaşır."
+   },
+   {
+    "photo": "stars",
+    "text": "Kısacası Allah’ın varlığı; sebep, düzen, kavram ve tecrübe üzerinden akılla da düşünülebilir."
+   }
+  ],
+  "g10-3-1-ornek-1": [
+   {
+    "photo": "reflect",
+    "text": "Tevhit, Allah’ın zatında, sıfatlarında ve fiillerinde bir ve eşsiz olduğuna inanmaktır."
+   },
+   {
+    "photo": "quran",
+    "text": "İhlas suresi, Allah’ın bir olduğunu, hiçbir şeye muhtaç olmadığını, doğurmadığını ve doğmadığını bildirir."
+   },
+   {
+    "photo": "discussion",
+    "text": "Tevhit, Allah’tan başka hiçbir varlığa ilahlık yetkisi tanımamayı ve yalnız O’na ibadet etmeyi gerektirir."
+   },
+   {
+    "photo": "mosque-interior",
+    "text": "Bu inanç, insanı umut ve güven bakımından da yalnız Allah’a yöneltir; başka varlıklara boyun eğmekten kurtarır."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "Tevhit inancı, bütün insanların aynı yaratıcının kulları olduğunu hatırlatarak eşitliği ve kardeşliği de destekler."
+   },
+   {
+    "photo": "reflect",
+    "text": "Bir insan, başarısını yalnız kendine ya da şansa değil, Allah’ın verdiği imkânlara bağladığında tevhit bilinci hayatına yansır."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "Tevhit inancı, insanı kibirden uzaklaştırır; çünkü her şeyin gerçek sahibi Allah’tır."
+   },
+   {
+    "photo": "mosque-interior",
+    "text": "Kısacası tevhit, İslam inancının merkezi ve bütün ibadetlerin özüdür."
+   }
+  ],
+  "g10-3-2-ornek-1": [
+   {
+    "photo": "reflect",
+    "text": "Kur’an, kendi aleyhine ya da yakınlarının aleyhine bile olsa adaletten ayrılmamayı emreder."
+   },
+   {
+    "photo": "discussion",
+    "text": "Adalet herkese hakkını vermektir; bazen ihtiyacı farklı olanlara farklı destek sağlamayı gerektirir."
+   },
+   {
+    "photo": "classroom",
+    "text": "Eşitlik ise insanların ırk, renk, dil ya da zenginlik yüzünden üstün veya aşağı görülmemesidir."
+   },
+   {
+    "photo": "mosque-interior",
+    "text": "Hz. Muhammed, Veda Hutbesi’nde Arap’ın Arap olmayana, Arap olmayanın da Arap’a üstünlüğü olmadığını bildirmiştir."
+   },
+   {
+    "photo": "share",
+    "text": "İslam’da adalet; ailede, ticarette, yargıda ve günlük ilişkilerde gözetilmesi gereken temel bir değerdir."
+   },
+   {
+    "photo": "classroom",
+    "text": "Sınıfta görme güçlüğü çeken bir arkadaşa ön sırada yer vermek, eşitliği bozmaz; adaleti sağlar."
+   },
+   {
+    "photo": "share",
+    "text": "Bir işte herkese emeğinin karşılığını tam vermek de adaletin günlük hayattaki karşılığıdır."
+   },
+   {
+    "photo": "discussion",
+    "text": "Kısacası eşitlik insanların değerinde, adalet ise hakların verilmesinde ortaya çıkar."
+   }
+  ],
+  "g10-5-1-ornek-1": [
+   {
+    "photo": "books",
+    "text": "Kur’an ve sünnetteki bazı ifadeler birden fazla anlama gelebilir; bu da farklı yorumlara yol açabilir."
+   },
+   {
+    "photo": "desert-town",
+    "text": "İslam’ın farklı bölgelere yayılmasıyla yeni sorular, gelenekler ve kültürel durumlar ortaya çıkmıştır."
+   },
+   {
+    "photo": "seminar",
+    "text": "Âlimler metinleri anlamada farklı yöntemler kullanmış; bu da mezheplerin oluşumuna katkıda bulunmuştur."
+   },
+   {
+    "photo": "discussion",
+    "text": "Bu farklılıklar çoğunlukla İslam’ın temel inanç ve ibadetlerinde değil, ayrıntılarda ortaya çıkar."
+   },
+   {
+    "photo": "reflect",
+    "text": "Farklı yorumları bilgiyle tanımak ve saygıyla karşılamak, toplumda birliği ve hoşgörüyü güçlendirir."
+   },
+   {
+    "photo": "discussion",
+    "text": "Farklı bir görüşü dinlerken önce dayanağını öğrenmek, sonra değerlendirmek gerekir."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "Farklı mezheplerden insanlar aynı camide yan yana namaz kılar; bu, ortak inancın güçlü olduğunu gösterir."
+   },
+   {
+    "photo": "reflect",
+    "text": "Kısacası yorum farklılıkları bir zenginliktir; önemli olan bilgiyle ve saygıyla yaklaşmaktır."
+   }
+  ],
+  "g11-1-1-ornek-1": [
+   {
+    "photo": "stars",
+    "text": "İslam’a göre Allah her şeyi bilir, dilediğini yaratır ve evrendeki her şey O’nun koyduğu ölçüye göre işler."
+   },
+   {
+    "photo": "garden",
+    "text": "Güneşin doğması, mevsimlerin değişmesi ve canlıların gelişmesi bu ölçü ve düzenin örnekleridir."
+   },
+   {
+    "photo": "planning",
+    "text": "İnsan ise bu düzen içinde akıl ve irade sahibi bir varlıktır; neyi seçeceğine kendisi karar verir."
+   },
+   {
+    "photo": "reflect",
+    "text": "Allah’ın her şeyi önceden bilmesi, insanı seçimlerinde zorlamaz; bilmek, zorlamak anlamına gelmez."
+   },
+   {
+    "photo": "sport",
+    "text": "Bu yüzden insan seçimlerinin sorumluluğunu taşır. Doğru kader anlayışı tembelliğe değil, çalışmaya, tevekküle ve sabra yöneltir."
+   },
+   {
+    "photo": "planning",
+    "text": "Hastalandığında tedavi olan, sınava çalışan, trafikte kurallara uyan kişi, hem tedbir alır hem de Allah’a güvenir."
+   },
+   {
+    "photo": "reconcile",
+    "text": "Başarısızlık karşısında umutsuzluğa kapılmamak da doğru kader anlayışının bir sonucudur."
+   },
+   {
+    "photo": "reflect",
+    "text": "Kısacası kader, insanın iradesini ortadan kaldırmaz; onu sorumluluğa ve tevekküle çağırır."
+   }
+  ],
+  "g11-2-2-ornek-1": [
+   {
+    "photo": "notes",
+    "text": "Bilim, gözlem ve deneyle doğadaki olayların nasıl gerçekleştiğini araştırır."
+   },
+   {
+    "photo": "discussion",
+    "text": "Felsefe, akıl yürütmeyle varlık, bilgi ve değer üzerine temel sorular sorar."
+   },
+   {
+    "photo": "reflect",
+    "text": "Din ise hayatın anlamı, ahlak ve ölüm sonrası gibi konularda vahye dayalı bir rehberlik sunar."
+   },
+   {
+    "photo": "stars",
+    "text": "Bilim gökyüzündeki hareketleri ölçer, felsefe evrenin neden var olduğunu sorgular; din ise insana bu evrendeki yerini ve sorumluluğunu hatırlatır."
+   },
+   {
+    "photo": "library-study",
+    "text": "İslam medeniyetinde pek çok âlim, dinî ilimlerle birlikte felsefe ve bilimle de uğraşmıştır."
+   },
+   {
+    "photo": "discussion",
+    "text": "Bir sorunun hangi alana ait olduğunu bilmek, ona doğru yöntemle cevap aramamızı sağlar."
+   },
+   {
+    "photo": "library-study",
+    "text": "Bu üç alan birbirine rakip değil; insanın gerçeği anlama çabasının farklı yollarıdır."
+   },
+   {
+    "photo": "reflect",
+    "text": "Kısacası din, felsefe ve bilim farklı sorular sorar; birlikte düşünüldüklerinde insanın bakışını zenginleştirir."
+   }
+  ],
+  "g11-3-1-ornek-1": [
+   {
+    "photo": "desert-town",
+    "text": "Medeniyet, bir toplumun bilgi, inanç, değer, sanat ve kurumlarıyla oluşturduğu yaşam birikimidir."
+   },
+   {
+    "photo": "madrasa",
+    "text": "Medreseler, kütüphaneler, hastaneler, çarşılar ve vakıflar şehir hayatını düzenleyen önemli kurumlardır."
+   },
+   {
+    "photo": "palace-hall",
+    "text": "İslam medeniyetinde şehir, adalet ve güven içinde birlikte yaşamanın simgesi olmuştur."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "Vakıflar; yoksullara yemek veren, yolculara konaklama sunan ve suyu herkese ulaştıran hizmetler kurmuştur."
+   },
+   {
+    "photo": "library-study",
+    "text": "Bir medeniyeti ayakta tutan yalnız binalar değil; bilgiye, adalete ve yardımlaşmaya değer veren insanlardır."
+   },
+   {
+    "photo": "madrasa",
+    "text": "Selçuklu ve Osmanlı şehirlerinde cami, medrese, hamam, çarşı ve aşevi bir arada yapılırdı."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "Bugün de okullar, kütüphaneler ve gönüllü dayanışma kuruluşları medeniyetin canlı parçalarıdır."
+   },
+   {
+    "photo": "palace-gate",
+    "text": "Kısacası medeniyet; bilgi, değer ve dayanışmayla kuşaktan kuşağa taşınan bir birikimdir."
+   }
+  ],
+  "g11-4-2-ornek-1": [
+   {
+    "photo": "reflect",
+    "text": "Kötülük problemi, Allah her şeyi bilen, gücü yeten ve iyi ise dünyada neden acı ve kötülük olduğu sorusudur."
+   },
+   {
+    "photo": "discussion",
+    "text": "İslam düşünürleri, insana verilen iradenin bazı kötülüklerin kaynağı olduğunu belirtir."
+   },
+   {
+    "photo": "rain",
+    "text": "Doğal afetler gibi acılar ise imtihan, sabır ve dayanışma açısından ele alınmıştır."
+   },
+   {
+    "photo": "cemetery",
+    "text": "İslam inancında dünya hayatı tek hayat değildir; adalet ahirette eksiksiz gerçekleşecektir."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "Bu soruyu tartışırken acı yaşayan insanların yanında olmak ve onlara merhametle yaklaşmak da bir sorumluluktur."
+   },
+   {
+    "photo": "discussion",
+    "text": "Bu konuda düşünürler farklı cevaplar geliştirmiştir; sorunun kolay ve tek bir cevabı olmadığını kabul etmek de dürüstlüktür."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "Afetzedelere yardım etmek, acıyı azaltmak için elimizden geleni yapmanın somut bir yoludur."
+   },
+   {
+    "photo": "reflect",
+    "text": "Kısacası kötülük problemi hem akılla düşünülmesi hem de merhametle yaklaşılması gereken bir sorudur."
+   }
+  ],
+  "g12-2-1-ornek-1": [
+   {
+    "photo": "desert-path",
+    "text": "Türklerle Müslümanlar arasındaki ilk temaslar, yedinci ve sekizinci yüzyıllarda ticaret ve komşuluk yoluyla başladı."
+   },
+   {
+    "photo": "palace-hall",
+    "text": "751 yılındaki Talas Savaşı’nda bazı Türk boylarının Müslümanların yanında yer alması bu ilişkileri güçlendirdi."
+   },
+   {
+    "photo": "palace-gate",
+    "text": "Onuncu yüzyılda Karahanlılar, İslam’ı kabul eden ilk Türk devleti oldu."
+   },
+   {
+    "photo": "madrasa",
+    "text": "Tüccarlar, âlimler ve dervişler İslam’ın Türkler arasında yayılmasında önemli rol oynadı."
+   },
+   {
+    "photo": "reflect",
+    "text": "Türkler, İslam’ı kendi kültürleriyle buluşturarak Selçuklu ve Osmanlı gibi büyük medeniyetler kurdu."
+   },
+   {
+    "photo": "desert-town",
+    "text": "Buhara ve Semerkant gibi şehirler, Türk-İslam kültürünün önemli ilim merkezleri hâline geldi."
+   },
+   {
+    "photo": "library-study",
+    "text": "Kaşgarlı Mahmud ve Yusuf Has Hacib gibi âlimler, Türkçe ile İslam kültürünü buluşturan eserler yazdı."
+   },
+   {
+    "photo": "reflect",
+    "text": "Kısacası Türklerin Müslüman oluşu, yüzyıllara yayılan çok yönlü bir süreçtir."
+   }
+  ],
+  "g12-3-1-ornek-1": [
+   {
+    "photo": "reflect",
+    "text": "Tasavvuf, insanın kalbini arındırmasını, güzel ahlak kazanmasını ve Allah’a yakınlaşmasını amaçlayan bir yoldur."
+   },
+   {
+    "photo": "mosque-interior",
+    "text": "İlk dönemlerde zühd, yani dünyaya aşırı bağlanmadan sade bir hayat yaşama anlayışı öne çıktı."
+   },
+   {
+    "photo": "madrasa",
+    "text": "Zamanla tasavvuf; tekkeler, dergâhlar ve yetişen mutasavvıflarla bir düşünce geleneğine dönüştü."
+   },
+   {
+    "photo": "ney",
+    "text": "Mevlana, Yunus Emre ve Hacı Bektaş-ı Veli gibi şahsiyetler, Anadolu’da sevgi, hoşgörü ve güzel ahlak mesajlarını yaydı."
+   },
+   {
+    "photo": "notes",
+    "text": "Tasavvufi düşünceyi değerlendirirken Kur’an ve sünnetle uyumuna ve tarihî gelişimine birlikte bakmak gerekir."
+   },
+   {
+    "photo": "ney",
+    "text": "Yunus Emre’nin “Yaratılanı severiz Yaratandan ötürü” anlayışı, bu mirasın en bilinen örneklerindendir."
+   },
+   {
+    "photo": "help-neighbour",
+    "text": "Tasavvufi gelenek, insanlara hizmeti ve gönül kırmamayı önemli bir erdem olarak görmüştür."
+   },
+   {
+    "photo": "reflect",
+    "text": "Kısacası tasavvuf, dinin iç dünyaya ve ahlaka yönelen boyutunu öne çıkaran bir gelenektir."
+   }
+  ],
+  "g12-4-1-ornek-1": [
+   {
+    "photo": "quran",
+    "text": "Dinî bir meselenin çözümünde ilk başvurulacak kaynaklar Kur’an-ı Kerim ve Hz. Muhammed’in sünnetidir."
+   },
+   {
+    "photo": "seminar",
+    "text": "Bunların yanında âlimlerin ortak görüşü olan icma ve benzer durumlar arasında yapılan kıyas da kullanılır."
+   },
+   {
+    "photo": "library-study",
+    "text": "İslam’ın kolaylaştırma, zarar vermeme ve kamu yararını gözetme gibi temel ilkeleri de dikkate alınır."
+   },
+   {
+    "photo": "health",
+    "text": "Sağlık, ekonomi veya teknoloji gibi konularda ilgili alanın uzmanlarından bilgi almak da gerekir."
+   },
+   {
+    "photo": "discussion",
+    "text": "Bu yüzden güncel bir soruya, kısa bir internet yorumuyla değil; güvenilir kurumların ve uzmanların görüşüyle cevap aranmalıdır."
+   },
+   {
+    "photo": "notes",
+    "text": "Bir konuda karar vermeden önce sorunun dinî, tıbbi, hukuki veya ekonomik yönlerini ayırmak gerekir."
+   },
+   {
+    "photo": "mosque-interior",
+    "text": "Ülkemizde Diyanet İşleri Başkanlığı gibi kurumlar, bu tür sorulara uzman kurullarla cevap verir."
+   },
+   {
+    "photo": "reflect",
+    "text": "Kısacası dinî meseleler; sağlam kaynak, doğru yöntem ve uzman görüşüyle değerlendirilir."
+   }
+  ]
+ }
+}

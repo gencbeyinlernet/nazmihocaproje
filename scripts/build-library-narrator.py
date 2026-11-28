@@ -26,6 +26,8 @@ _ns = importlib.util.spec_from_file_location('names', ROOT / 'scripts' / 'assign
 NAMER = importlib.util.module_from_spec(_ns); _ns.loader.exec_module(NAMER)
 _nf = ROOT / 'videos' / 'isimler.json'
 NAMES = json.loads(_nf.read_text())['hikayeler'] if _nf.exists() else {}
+_ef = ROOT / 'videos' / 'uzun-anlatim.json'
+EXTEND = json.loads(_ef.read_text())['hikayeler'] if _ef.exists() else {}
 
 
 class Quota(Exception):
@@ -121,6 +123,9 @@ def build(story, photos, out, cache, art=None, filler=(), posters=None):
     segs = [{'text': _n(_clean(s['text'])), 'photo': s['photo']} for s in story['scenes'] if _clean(s['text'])]
     if posters and (posters / f'{sid}.png').exists():
         segs[0]['art'] = str(posters / f'{sid}.png')  # açılış görseli: videoya özel kapak
+    if sid in EXTEND:  # önemli konular: ek açıklama sahneleri, son düşünme sorusundan önce
+        extra = [{'text': _n(x['text']), 'photo': x['photo']} for x in EXTEND[sid]]
+        segs = segs[:-1] + extra + segs[-1:]
     if story.get('core'):
         # Ana fikir çoğu hikâyede zaten bir sahnede geçer; kapanışta yalnız ilk cümlesi özet olarak okunur.
         import re as _re
@@ -209,7 +214,7 @@ def build(story, photos, out, cache, art=None, filler=(), posters=None):
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', '1', '-i', str(video), '-frames:v', '1', '-vf', 'scale=640:-2', str(d / 'kapak.jpg')], check=True)
     row = {'id': sid, 'title': story['title'], 'grade': story.get('grade', ''), 'topic': story.get('topic', ''), 'sceneCount': len(shots),
            'duration': round(total, 3), 'bytes': video.stat().st_size, 'sha256': hashlib.sha256(video.read_bytes()).hexdigest(),
-           'voice': 'ElevenLabs George (eleven_v4_turbo)', 'format': 'single-narrator', 'visualStyle': style or 'photo', 'narration': text, 'characters': list(names.values()) or None, 'message': story.get('core', '')}
+           'voice': 'ElevenLabs George (eleven_v4_turbo)', 'format': 'single-narrator', 'visualStyle': style or 'photo', 'extended': sid in EXTEND, 'narration': text, 'characters': list(names.values()) or None, 'message': story.get('core', '')}
     (d / 'done.json').write_text(json.dumps(row, ensure_ascii=False, indent=1))
     return row
 

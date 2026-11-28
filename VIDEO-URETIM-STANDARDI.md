@@ -59,4 +59,4 @@ Türkçe telaffuz, vurgu, ses seviyesi, senkron, altyazı ve geçişler dinlener
 - Her videonun kapağı farklıdır ve kendi hikâyesini gösterir (`scripts/rebuild-library-posters.py`).
 - Karakter adları Kur'an'da geçen isimlerden seçilir; her videonun isim çifti farklıdır (`scripts/assign-quran-names.py`, `videos/isimler.json`). Bir peygamberi anlatan hikâyede çocuk karaktere o peygamberin adı verilmez.
 - Konuyu anlatmayan kalıp cümleler anlatıma girmez (`videos/anlatim-kalip-cumleler.json`).
-- ElevenLabs harcaması için üst sınır 70.000 kredidir (`scripts/build-library-narrator.py --budget`).
+- ElevenLabs harcaması için üst sınır 100.000 kredidir (`scripts/build-library-narrator.py --budget`).
