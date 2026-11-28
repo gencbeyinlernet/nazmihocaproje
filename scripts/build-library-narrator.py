@@ -26,6 +26,46 @@ class Quota(Exception):
     pass
 
 
+class Budget(Exception):
+    pass
+
+
+# Kredi bütçesi: iki paralel iş ortak bir defter kullanır. Her istekten önce
+# tahmini maliyet (karakter x 0,5) ayrılır; toplam sınırı aşacaksa istek hiç gönderilmez.
+LEDGER = None; BUDGET = 70000; CREDIT_PER_CHAR = 0.5
+
+
+def _ledger(update):
+    import fcntl
+    with open(LEDGER, 'a+') as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        f.seek(0); raw = f.read().strip()
+        data = json.loads(raw) if raw else {'budget': BUDGET, 'used': 0, 'requests': []}
+        result = update(data)
+        f.seek(0); f.truncate(); f.write(json.dumps(data, ensure_ascii=False, indent=1))
+        return result
+
+
+def reserve(sid, text):
+    est = int(-(-len(text) * CREDIT_PER_CHAR // 1))
+    def upd(d):
+        if d['used'] + est > BUDGET:
+            raise Budget(f"{sid}: {d['used']} + {est} > {BUDGET} kredi")
+        d['used'] += est; d['requests'].append({'id': sid, 'chars': len(text), 'credits': est}); return est
+    return _ledger(upd)
+
+
+def settle(sid, est, actual):
+    if actual is None or actual == est:
+        return
+    def upd(d):
+        d['used'] += actual - est
+        for r in reversed(d['requests']):
+            if r['id'] == sid:
+                r['credits'] = actual; break
+    _ledger(upd)
+
+
 def tts(text):
     body = json.dumps({'text': text, 'model_id': nar.MODEL, 'language_code': 'tr',
                        'voice_settings': {'stability': 0.5, 'similarity_boost': 0.75}}).encode()
@@ -33,7 +73,11 @@ def tts(text):
                                  data=body, headers={'Content-Type': 'application/json', 'xi-api-key': os.environ.get('ELEVENLABS_API_KEY', 'proxy-injected')})
     for attempt in range(4):
         try:
-            return json.load(urllib.request.urlopen(req, timeout=600))
+            resp = urllib.request.urlopen(req, timeout=600)
+            data = json.load(resp)
+            cost = resp.headers.get('character-cost')
+            data['_cost'] = int(cost) if cost and cost.isdigit() else None
+            return data
         except urllib.error.HTTPError as e:
             msg = e.read()[:400].decode(errors='replace')
             if e.code in (401, 402) or 'quota' in msg:
@@ -70,7 +114,12 @@ def build(story, photos, out, cache):
     if cachef.exists() and json.loads(cachef.read_text())['text'] == text:
         r = json.loads(cachef.read_text())
     else:
-        r = tts(text); r['text'] = text
+        est = reserve(sid, text)
+        try:
+            r = tts(text)
+        except Exception:
+            settle(sid, est, 0); raise
+        settle(sid, est, r.pop('_cost', None)); r['text'] = text
         cachef.write_text(json.dumps(r))
     (d / 'anlatim.mp3').write_bytes(base64.b64decode(r['audio_base64']))
     al = r['alignment']; chars, st, en = al['characters'], al['character_start_times_seconds'], al['character_end_times_seconds']
@@ -142,9 +191,17 @@ def main():
     ap.add_argument('--limit', type=int)
     ap.add_argument('--only')
     ap.add_argument('--shard', default='0/1', help='i/n: yalnız i. parçayı üret')
+    ap.add_argument('--budget', type=int, default=70000, help='Bu çalışmalarda harcanabilecek en fazla kredi')
+    ap.add_argument('--ledger', type=Path, help='Ortak kredi defteri (varsayılan: OUT/kredi-defteri.json)')
     a = ap.parse_args()
+    global LEDGER, BUDGET
+    BUDGET = a.budget; LEDGER = a.ledger or (a.out / 'kredi-defteri.json'); a.out.mkdir(parents=True, exist_ok=True)
     job = json.loads(subprocess.check_output(['node', 'scripts/export-video-jobs.cjs'], cwd=ROOT))
     stories = sorted(job['stories'], key=lambda s: (ORDER.index(s.get('grade', 'common')) if s.get('grade', 'common') in ORDER else 99, s['id']))
+    # Yayında zaten tek anlatıcılı sürümü olanlar yeniden seslendirilmez (kredi harcanmaz).
+    published = {k for k, v in json.loads((ROOT / 'videos' / 'manifest.json').read_text())['videos'].items() if v.get('format') == 'single-narrator'}
+    stories = [s for s in stories if s['id'] not in published]
+    print(f'Yayında olan {len(published)} video atlandı; üretilecek {len(stories)} video.', flush=True)
     if a.only:
         ids = set(a.only.split(',')); stories = [s for s in stories if s['id'] in ids]
     i, n = map(int, a.shard.split('/')); stories = stories[i::n]
@@ -157,6 +214,8 @@ def main():
             row = build(s, job['photos'], a.out, cache)
             done += 1
             print(f"OK {done}/{len(stories)} {s['id']} {row['duration']:.0f}s {row['bytes'] // 1024}KB", flush=True)
+        except Budget as e:
+            print('BUDGET', e, flush=True); break
         except Quota as e:
             print('QUOTA', s['id'], e, flush=True); break
         except Exception as e:
