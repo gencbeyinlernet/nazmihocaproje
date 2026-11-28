@@ -1,0 +1,882 @@
+{
+ "aciklama": "Karakter adları Kur'an'da geçen isimlerden seçilmiştir; her videonun isim çifti farklıdır.",
+ "kiz": [
+  "Kevser",
+  "Tesnim",
+  "Selsebil",
+  "Firdevs",
+  "Sidre",
+  "Hüda",
+  "Meryem",
+  "Nur",
+  "Şifa",
+  "Tuba",
+  "Ravza",
+  "Saliha",
+  "Kamer",
+  "Sena",
+  "Rüya",
+  "Hilal"
+ ],
+ "erkek": [
+  "Yahya",
+  "Yunus",
+  "Lokman",
+  "Zeyd",
+  "İmran",
+  "İdris",
+  "Harun",
+  "Davut",
+  "Süleyman",
+  "İlyas",
+  "Zekeriya",
+  "Yakup",
+  "İsmail",
+  "İshak",
+  "Salih",
+  "Eyüp",
+  "Yusuf",
+  "Musa",
+  "İbrahim",
+  "Âdem",
+  "Nuh",
+  "Hud",
+  "Şuayp",
+  "Üzeyir",
+  "Ahmed",
+  "Elyesa",
+  "İsa"
+ ],
+ "hikayeler": {
+  "g5-1-1-ornek-1": {
+   "Zehra": "Kevser",
+   "Ömer": "Yahya"
+  },
+  "g5-1-1-ornek-2": {
+   "Zehra": "Tesnim",
+   "Ömer": "Yunus"
+  },
+  "g5-1-1-ornek-3": {
+   "Zehra": "Selsebil",
+   "Ömer": "Lokman"
+  },
+  "g5-1-2-ornek-1": {
+   "Zehra": "Firdevs",
+   "Ömer": "Zeyd"
+  },
+  "g5-1-3-ornek-1": {
+   "Zehra": "Sidre",
+   "Ömer": "İmran"
+  },
+  "g5-1-3-1-ornek-1": {
+   "Zehra": "Hüda",
+   "Ömer": "İdris"
+  },
+  "g5-1-3-2-ornek-1": {
+   "Zehra": "Meryem",
+   "Ömer": "Harun"
+  },
+  "g5-1-3-3-ornek-1": {
+   "Zehra": "Nur",
+   "Ömer": "Davut"
+  },
+  "g5-1-3-4-ornek-1": {
+   "Zehra": "Şifa",
+   "Ömer": "Süleyman"
+  },
+  "g5-1-4-ornek-1": {
+   "Zehra": "Tuba",
+   "Ömer": "İlyas"
+  },
+  "g5-2-1-ornek-1": {
+   "Zehra": "Ravza",
+   "Ömer": "Zekeriya"
+  },
+  "g5-2-1-ornek-2": {
+   "Zehra": "Saliha",
+   "Ömer": "Yakup"
+  },
+  "g5-2-1-1-ornek-1": {
+   "Zehra": "Kamer",
+   "Ömer": "İsmail"
+  },
+  "g5-2-2-ornek-1": {
+   "Zehra": "Sena",
+   "Ömer": "İshak"
+  },
+  "g5-2-2-1-ornek-1": {
+   "Zehra": "Rüya",
+   "Ömer": "Salih"
+  },
+  "g5-2-2-2-ornek-1": {
+   "Zehra": "Hilal",
+   "Ömer": "Eyüp"
+  },
+  "g5-2-3-ornek-1": {
+   "Zehra": "Kevser",
+   "Ömer": "Şuayp"
+  },
+  "g5-2-4-ornek-1": {
+   "Zehra": "Tesnim",
+   "Ömer": "Üzeyir"
+  },
+  "g5-3-1-ornek-1": {
+   "Zehra": "Selsebil",
+   "Ömer": "Ahmed"
+  },
+  "g5-3-1-ornek-2": {
+   "Zehra": "Firdevs",
+   "Ömer": "Elyesa"
+  },
+  "g5-3-2-ornek-1": {
+   "Zehra": "Sidre",
+   "Ömer": "İsa"
+  },
+  "g5-3-3-ornek-1": {
+   "Zehra": "Hüda",
+   "Ömer": "Yahya"
+  },
+  "g5-3-3-1-ornek-1": {
+   "Zehra": "Meryem",
+   "Ömer": "Yunus"
+  },
+  "g5-3-3-2-ornek-1": {
+   "Zehra": "Nur",
+   "Ömer": "Lokman"
+  },
+  "g5-3-3-3-ornek-1": {
+   "Zehra": "Şifa",
+   "Ömer": "Zeyd"
+  },
+  "g5-3-3-4-ornek-1": {
+   "Zehra": "Tuba",
+   "Ömer": "İmran"
+  },
+  "g5-3-3-5-ornek-1": {
+   "Zehra": "Ravza",
+   "Ömer": "İdris"
+  },
+  "g5-3-4-ornek-1": {
+   "Zehra": "Saliha",
+   "Ömer": "Harun"
+  },
+  "g5-4-1-ornek-1": {
+   "Zehra": "Kamer",
+   "Ömer": "Davut"
+  },
+  "g5-4-1-ornek-2": {
+   "Zehra": "Sena",
+   "Ömer": "Süleyman"
+  },
+  "g5-4-2-ornek-1": {
+   "Zehra": "Rüya",
+   "Ömer": "İlyas"
+  },
+  "g5-4-2-1-ornek-1": {
+   "Zehra": "Hilal",
+   "Ömer": "Zekeriya"
+  },
+  "g5-4-2-2-ornek-1": {
+   "Zehra": "Kevser",
+   "Ömer": "Musa"
+  },
+  "g5-4-2-3-ornek-1": {
+   "Zehra": "Tesnim",
+   "Ömer": "İbrahim"
+  },
+  "g5-4-2-4-ornek-1": {
+   "Zehra": "Selsebil",
+   "Ömer": "Âdem"
+  },
+  "g5-4-2-5-ornek-1": {
+   "Zehra": "Firdevs",
+   "Ömer": "Nuh"
+  },
+  "g5-4-3-ornek-1": {
+   "Zehra": "Sidre",
+   "Ömer": "Hud"
+  },
+  "g5-5-1-ornek-1": {
+   "Zehra": "Hüda",
+   "Ömer": "Şuayp"
+  },
+  "g5-5-1-ornek-2": {
+   "Zehra": "Meryem",
+   "Ömer": "Üzeyir"
+  },
+  "g5-5-2-ornek-1": {
+   "Zehra": "Nur",
+   "Ömer": "Ahmed"
+  },
+  "g5-5-3-ornek-1": {
+   "Zehra": "Şifa",
+   "Ömer": "Elyesa"
+  },
+  "g6-1-1-ornek-1": {
+   "Asya": "Tuba",
+   "Kerem": "İsa"
+  },
+  "g6-1-1-ornek-2": {
+   "Asya": "Ravza",
+   "Kerem": "Yahya"
+  },
+  "g6-1-1-ornek-3": {
+   "Asya": "Saliha",
+   "Kerem": "Yunus"
+  },
+  "g6-1-2-ornek-1": {
+   "Asya": "Kamer",
+   "Kerem": "Lokman"
+  },
+  "g6-1-3-ornek-1": {
+   "Asya": "Sena",
+   "Kerem": "Zeyd"
+  },
+  "g6-1-4-ornek-1": {
+   "Asya": "Rüya",
+   "Kerem": "İmran"
+  },
+  "g6-2-1-ornek-1": {
+   "Asya": "Hilal",
+   "Kerem": "İdris"
+  },
+  "g6-2-1-ornek-2": {
+   "Asya": "Kevser",
+   "Kerem": "İsmail"
+  },
+  "g6-2-2-ornek-1": {
+   "Asya": "Tesnim",
+   "Kerem": "İshak"
+  },
+  "g6-2-3-ornek-1": {
+   "Asya": "Selsebil",
+   "Kerem": "Salih"
+  },
+  "g6-2-4-ornek-1": {
+   "Asya": "Firdevs",
+   "Kerem": "Eyüp"
+  },
+  "g6-3-1-ornek-1": {
+   "Asya": "Sidre",
+   "Kerem": "Yusuf"
+  },
+  "g6-3-1-ornek-2": {
+   "Asya": "Hüda",
+   "Kerem": "Musa"
+  },
+  "g6-3-2-ornek-1": {
+   "Asya": "Meryem",
+   "Kerem": "İbrahim"
+  },
+  "g6-3-3-ornek-1": {
+   "Asya": "Nur",
+   "Kerem": "Âdem"
+  },
+  "g6-3-4-ornek-1": {
+   "Asya": "Şifa",
+   "Kerem": "Nuh"
+  },
+  "g6-3-5-ornek-1": {
+   "Asya": "Tuba",
+   "Kerem": "Hud"
+  },
+  "g6-4-1-ornek-1": {
+   "Asya": "Ravza",
+   "Kerem": "Şuayp"
+  },
+  "g6-4-1-ornek-2": {
+   "Asya": "Saliha",
+   "Kerem": "Üzeyir"
+  },
+  "g6-4-2-ornek-1": {
+   "Asya": "Kamer",
+   "Kerem": "Ahmed"
+  },
+  "g6-4-3-ornek-1": {
+   "Asya": "Sena",
+   "Kerem": "Elyesa"
+  },
+  "g6-4-4-ornek-1": {
+   "Asya": "Rüya",
+   "Kerem": "İsa"
+  },
+  "g6-5-1-ornek-1": {
+   "Asya": "Hilal",
+   "Kerem": "Yahya"
+  },
+  "g6-5-1-ornek-2": {
+   "Asya": "Kevser",
+   "Kerem": "Davut"
+  },
+  "g6-5-2-ornek-1": {
+   "Asya": "Tesnim",
+   "Kerem": "Süleyman"
+  },
+  "g6-5-3-ornek-1": {
+   "Asya": "Selsebil",
+   "Kerem": "İlyas"
+  },
+  "g8-1-1-ornek-1": {
+   "Selin": "Firdevs",
+   "Eymen": "Zekeriya"
+  },
+  "g8-1-1-ornek-2": {
+   "Elif": "Sidre",
+   "Deniz": "Yakup"
+  },
+  "g8-1-1-ornek-3": {
+   "Selin": "Hüda",
+   "Eymen": "İsmail"
+  },
+  "g8-1-2-ornek-1": {
+   "Selin": "Meryem",
+   "Eymen": "İshak"
+  },
+  "g8-1-3-ornek-1": {
+   "Elif": "Nur",
+   "Deniz": "Salih"
+  },
+  "g8-1-4-ornek-1": {
+   "Elif": "Şifa",
+   "Deniz": "Eyüp"
+  },
+  "g8-1-5-ornek-1": {
+   "Elif": "Tuba",
+   "Deniz": "Yusuf"
+  },
+  "g8-2-1-ornek-1": {
+   "Elif": "Ravza",
+   "Deniz": "Musa"
+  },
+  "g8-2-1-ornek-2": {
+   "Elif": "Saliha",
+   "Deniz": "İbrahim"
+  },
+  "g8-2-2-ornek-1": {
+   "Elif": "Kamer",
+   "Deniz": "Âdem"
+  },
+  "g8-2-3-ornek-1": {
+   "Elif": "Sena",
+   "Deniz": "Nuh"
+  },
+  "g8-2-4-ornek-1": {
+   "Elif": "Rüya",
+   "Deniz": "Hud"
+  },
+  "g8-2-5-ornek-1": {
+   "Elif": "Hilal",
+   "Deniz": "Şuayp"
+  },
+  "g8-3-1-ornek-1": {
+   "Elif": "Kevser",
+   "Deniz": "Lokman"
+  },
+  "g8-3-1-ornek-2": {
+   "Elif": "Tesnim",
+   "Deniz": "Zeyd"
+  },
+  "g8-3-2-ornek-1": {
+   "Elif": "Selsebil",
+   "Deniz": "İmran"
+  },
+  "g8-3-3-ornek-1": {
+   "Elif": "Firdevs",
+   "Deniz": "İdris"
+  },
+  "g8-3-4-ornek-1": {
+   "Elif": "Sidre",
+   "Deniz": "Harun"
+  },
+  "g8-4-1-ornek-1": {
+   "Elif": "Hüda",
+   "Deniz": "Davut"
+  },
+  "g8-4-1-ornek-2": {
+   "Elif": "Meryem",
+   "Deniz": "Süleyman"
+  },
+  "g8-4-2-ornek-1": {
+   "Elif": "Nur",
+   "Deniz": "İlyas"
+  },
+  "g8-4-3-ornek-1": {
+   "Elif": "Şifa",
+   "Deniz": "Zekeriya"
+  },
+  "g8-4-4-ornek-1": {
+   "Elif": "Tuba",
+   "Deniz": "Yakup"
+  },
+  "g8-4-5-ornek-1": {
+   "Elif": "Ravza",
+   "Deniz": "İsmail"
+  },
+  "g8-4-6-ornek-1": {
+   "Elif": "Saliha",
+   "Deniz": "İshak"
+  },
+  "g8-4-7-ornek-1": {
+   "Elif": "Kamer",
+   "Deniz": "Salih"
+  },
+  "g8-5-1-ornek-1": {
+   "Elif": "Sena",
+   "Deniz": "Eyüp"
+  },
+  "g8-5-1-ornek-2": {
+   "Elif": "Rüya",
+   "Deniz": "Yusuf"
+  },
+  "g8-5-2-ornek-1": {
+   "Elif": "Hilal",
+   "Deniz": "Musa"
+  },
+  "g8-5-3-ornek-1": {
+   "Elif": "Kevser",
+   "Deniz": "Ahmed"
+  },
+  "g8-5-4-ornek-1": {
+   "Elif": "Tesnim",
+   "Deniz": "Elyesa"
+  },
+  "g9-1-1-ornek-1": {
+   "Elif": "Selsebil",
+   "Deniz": "İsa"
+  },
+  "g9-1-1-ornek-2": {
+   "Eylül": "Firdevs",
+   "Mert": "Yahya"
+  },
+  "g9-1-1-ornek-3": {
+   "Elif": "Sidre",
+   "Deniz": "Yunus"
+  },
+  "g9-1-2-ornek-1": {
+   "Elif": "Hüda",
+   "Deniz": "Lokman"
+  },
+  "g9-1-3-ornek-1": {
+   "Elif": "Meryem",
+   "Deniz": "Zeyd"
+  },
+  "g9-1-4-ornek-1": {
+   "Elif": "Nur",
+   "Deniz": "İmran"
+  },
+  "g9-2-1-ornek-1": {
+   "Elif": "Şifa",
+   "Deniz": "İdris"
+  },
+  "g9-2-1-ornek-2": {
+   "Eylül": "Tuba",
+   "Mert": "Harun"
+  },
+  "g9-2-2-ornek-1": {
+   "Elif": "Ravza",
+   "Deniz": "Davut"
+  },
+  "g9-2-3-ornek-1": {
+   "Eylül": "Saliha",
+   "Mert": "Süleyman"
+  },
+  "g9-2-4-ornek-1": {
+   "Eylül": "Kamer",
+   "Mert": "İlyas"
+  },
+  "g9-3-1-ornek-1": {
+   "Eylül": "Sena",
+   "Mert": "Zekeriya"
+  },
+  "g9-3-1-ornek-2": {
+   "Eylül": "Rüya",
+   "Mert": "Yakup"
+  },
+  "g9-3-2-ornek-1": {
+   "Eylül": "Hilal",
+   "Mert": "İsmail"
+  },
+  "g9-3-3-ornek-1": {
+   "Eylül": "Kevser",
+   "Mert": "Âdem"
+  },
+  "g9-3-4-ornek-1": {
+   "Eylül": "Tesnim",
+   "Mert": "Nuh"
+  },
+  "g9-4-1-ornek-1": {
+   "Eylül": "Selsebil",
+   "Mert": "Hud"
+  },
+  "g9-4-1-ornek-2": {
+   "Eylül": "Firdevs",
+   "Mert": "Şuayp"
+  },
+  "g9-4-2-ornek-1": {
+   "Eylül": "Sidre",
+   "Mert": "Üzeyir"
+  },
+  "g9-4-3-ornek-1": {
+   "Eylül": "Hüda",
+   "Mert": "Ahmed"
+  },
+  "g9-4-4-ornek-1": {
+   "Eylül": "Meryem",
+   "Mert": "Elyesa"
+  },
+  "g9-5-1-ornek-1": {
+   "Eylül": "Nur",
+   "Mert": "İsa"
+  },
+  "g9-5-1-ornek-2": {
+   "Eylül": "Şifa",
+   "Mert": "Yahya"
+  },
+  "g9-5-2-ornek-1": {
+   "Eylül": "Tuba",
+   "Mert": "Yunus"
+  },
+  "g9-5-3-ornek-1": {
+   "Eylül": "Ravza",
+   "Mert": "Lokman"
+  },
+  "g9-5-4-ornek-1": {
+   "Eylül": "Saliha",
+   "Mert": "Zeyd"
+  },
+  "g10-1-1-ornek-1": {
+   "Meryem": "Kamer",
+   "Arda": "İmran"
+  },
+  "g10-1-1-ornek-2": {
+   "Defne": "Sena",
+   "Arda": "İdris"
+  },
+  "g10-1-1-ornek-3": {
+   "Meryem": "Rüya",
+   "Arda": "Harun"
+  },
+  "g10-1-1-1-ornek-1": {
+   "Meryem": "Hilal",
+   "Arda": "Davut"
+  },
+  "g10-1-1-2-ornek-1": {
+   "Meryem": "Kevser",
+   "Arda": "Salih"
+  },
+  "g10-1-2-ornek-1": {
+   "Defne": "Tesnim",
+   "Arda": "Eyüp"
+  },
+  "g10-1-3-ornek-1": {
+   "Defne": "Selsebil",
+   "Arda": "Yusuf"
+  },
+  "g10-2-1-ornek-1": {
+   "Meryem": "Firdevs",
+   "Arda": "Musa"
+  },
+  "g10-2-1-ornek-2": {
+   "Defne": "Sidre",
+   "Arda": "İbrahim"
+  },
+  "g10-2-1-1-ornek-1": {
+   "Meryem": "Hüda",
+   "Arda": "Âdem"
+  },
+  "g10-2-1-2-ornek-1": {
+   "Meryem": "Meryem",
+   "Arda": "Nuh"
+  },
+  "g10-2-1-3-ornek-1": {
+   "Defne": "Nur",
+   "Arda": "Hud"
+  },
+  "g10-2-1-4-ornek-1": {
+   "Defne": "Şifa",
+   "Arda": "Şuayp"
+  },
+  "g10-2-2-ornek-1": {
+   "Defne": "Tuba",
+   "Arda": "Üzeyir"
+  },
+  "g10-2-3-ornek-1": {
+   "Defne": "Ravza",
+   "Arda": "Ahmed"
+  },
+  "g10-3-1-ornek-1": {
+   "Defne": "Saliha",
+   "Arda": "Elyesa"
+  },
+  "g10-3-1-ornek-2": {
+   "Defne": "Kamer",
+   "Arda": "İsa"
+  },
+  "g10-3-2-ornek-1": {
+   "Defne": "Sena",
+   "Arda": "Yahya"
+  },
+  "g10-3-3-ornek-1": {
+   "Defne": "Rüya",
+   "Arda": "Yunus"
+  },
+  "g10-3-4-ornek-1": {
+   "Defne": "Hilal",
+   "Arda": "Lokman"
+  },
+  "g10-4-1-ornek-1": {
+   "Defne": "Kevser",
+   "Arda": "İlyas"
+  },
+  "g10-4-1-ornek-2": {
+   "Defne": "Tesnim",
+   "Arda": "Zekeriya"
+  },
+  "g10-4-2-ornek-1": {
+   "Defne": "Selsebil",
+   "Arda": "Yakup"
+  },
+  "g10-4-3-ornek-1": {
+   "Defne": "Firdevs",
+   "Arda": "İsmail"
+  },
+  "g10-4-4-ornek-1": {
+   "Defne": "Sidre",
+   "Arda": "İshak"
+  },
+  "g10-5-1-ornek-1": {
+   "Defne": "Hüda",
+   "Arda": "Salih"
+  },
+  "g10-5-1-ornek-2": {
+   "Defne": "Meryem",
+   "Arda": "Eyüp"
+  },
+  "g10-5-2-ornek-1": {
+   "Defne": "Nur",
+   "Arda": "Yusuf"
+  },
+  "g10-5-2-1-ornek-1": {
+   "Defne": "Şifa",
+   "Arda": "Musa"
+  },
+  "g10-5-2-2-ornek-1": {
+   "Defne": "Tuba",
+   "Arda": "İbrahim"
+  },
+  "g10-5-3-ornek-1": {
+   "Defne": "Ravza",
+   "Arda": "Âdem"
+  },
+  "g11-1-1-ornek-1": {
+   "Zeynep": "Saliha",
+   "Yusuf": "Nuh"
+  },
+  "g11-1-1-ornek-2": {
+   "Selin": "Kamer",
+   "Bora": "Hud"
+  },
+  "g11-1-1-ornek-3": {
+   "Zeynep": "Sena",
+   "Yusuf": "Şuayp"
+  },
+  "g11-1-2-ornek-1": {
+   "Zeynep": "Rüya",
+   "Yusuf": "Üzeyir"
+  },
+  "g11-1-3-ornek-1": {
+   "Selin": "Hilal",
+   "Bora": "Ahmed"
+  },
+  "g11-2-1-ornek-1": {
+   "Selin": "Kevser",
+   "Bora": "İmran"
+  },
+  "g11-2-1-ornek-2": {
+   "Selin": "Tesnim",
+   "Bora": "İdris"
+  },
+  "g11-2-2-ornek-1": {
+   "Selin": "Selsebil",
+   "Bora": "Harun"
+  },
+  "g11-2-3-ornek-1": {
+   "Selin": "Firdevs",
+   "Bora": "Davut"
+  },
+  "g11-2-4-ornek-1": {
+   "Selin": "Sidre",
+   "Bora": "Süleyman"
+  },
+  "g11-3-1-ornek-1": {
+   "Selin": "Hüda",
+   "Bora": "İlyas"
+  },
+  "g11-3-1-ornek-2": {
+   "Selin": "Meryem",
+   "Bora": "Zekeriya"
+  },
+  "g11-3-2-ornek-1": {
+   "Selin": "Nur",
+   "Bora": "Yakup"
+  },
+  "g11-3-3-ornek-1": {
+   "Selin": "Şifa",
+   "Bora": "İsmail"
+  },
+  "g11-3-4-ornek-1": {
+   "Selin": "Tuba",
+   "Bora": "İshak"
+  },
+  "g11-4-1-ornek-1": {
+   "Selin": "Ravza",
+   "Bora": "Salih"
+  },
+  "g11-4-1-ornek-2": {
+   "Selin": "Saliha",
+   "Bora": "Eyüp"
+  },
+  "g11-4-2-ornek-1": {
+   "Selin": "Kamer",
+   "Bora": "Yusuf"
+  },
+  "g11-4-3-ornek-1": {
+   "Selin": "Sena",
+   "Bora": "Musa"
+  },
+  "g11-4-4-ornek-1": {
+   "Selin": "Rüya",
+   "Bora": "İbrahim"
+  },
+  "g11-5-1-ornek-1": {
+   "Selin": "Hilal",
+   "Bora": "Âdem"
+  },
+  "g11-5-1-ornek-2": {
+   "Selin": "Kevser",
+   "Bora": "İsa"
+  },
+  "g11-5-2-ornek-1": {
+   "Selin": "Tesnim",
+   "Bora": "Yahya"
+  },
+  "g12-1-1-ornek-1": {
+   "Duru": "Selsebil",
+   "Emre": "Yunus"
+  },
+  "g12-1-1-ornek-2": {
+   "Duru": "Firdevs",
+   "Can": "Lokman"
+  },
+  "g12-1-1-ornek-3": {
+   "Duru": "Sidre",
+   "Emre": "Zeyd"
+  },
+  "g12-1-2-ornek-1": {
+   "Duru": "Hüda",
+   "Emre": "İmran"
+  },
+  "g12-1-3-ornek-1": {
+   "Duru": "Meryem",
+   "Can": "İdris"
+  },
+  "g12-1-4-ornek-1": {
+   "Duru": "Nur",
+   "Can": "Harun"
+  },
+  "g12-1-5-ornek-1": {
+   "Duru": "Şifa",
+   "Can": "Davut"
+  },
+  "g12-2-1-ornek-1": {
+   "Duru": "Tuba",
+   "Can": "Süleyman"
+  },
+  "g12-2-1-ornek-2": {
+   "Duru": "Ravza",
+   "Can": "İlyas"
+  },
+  "g12-2-2-ornek-1": {
+   "Duru": "Saliha",
+   "Can": "Zekeriya"
+  },
+  "g12-2-3-ornek-1": {
+   "Duru": "Kamer",
+   "Can": "Yakup"
+  },
+  "g12-3-1-ornek-1": {
+   "Duru": "Sena",
+   "Can": "İsmail"
+  },
+  "g12-3-1-ornek-2": {
+   "Duru": "Rüya",
+   "Can": "İshak"
+  },
+  "g12-3-2-ornek-1": {
+   "Duru": "Hilal",
+   "Can": "Salih"
+  },
+  "g12-3-3-ornek-1": {
+   "Duru": "Kevser",
+   "Can": "Hud"
+  },
+  "g12-3-4-ornek-1": {
+   "Duru": "Tesnim",
+   "Can": "Şuayp"
+  },
+  "g12-4-1-ornek-1": {
+   "Duru": "Selsebil",
+   "Can": "Üzeyir"
+  },
+  "g12-4-1-ornek-2": {
+   "Duru": "Firdevs",
+   "Can": "Ahmed"
+  },
+  "g12-4-2-ornek-1": {
+   "Duru": "Sidre",
+   "Can": "Elyesa"
+  },
+  "g12-4-3-ornek-1": {
+   "Duru": "Hüda",
+   "Can": "İsa"
+  },
+  "g12-4-4-ornek-1": {
+   "Duru": "Meryem",
+   "Can": "Yahya"
+  },
+  "g12-4-5-ornek-1": {
+   "Duru": "Nur",
+   "Can": "Yunus"
+  },
+  "g12-5-1-ornek-1": {
+   "Duru": "Şifa",
+   "Can": "Lokman"
+  },
+  "g12-5-1-ornek-2": {
+   "Duru": "Tuba",
+   "Can": "Zeyd"
+  },
+  "g12-5-2-ornek-1": {
+   "Duru": "Ravza",
+   "Can": "İmran"
+  },
+  "g12-5-3-ornek-1": {
+   "Duru": "Saliha",
+   "Can": "İdris"
+  },
+  "g12-5-4-ornek-1": {
+   "Duru": "Kamer",
+   "Can": "Harun"
+  },
+  "ortak-ilk-soru": {
+   "Elif": "Sena",
+   "Deniz": "Davut"
+  },
+  "ortak-saray": {
+   "Elif": "Rüya"
+  },
+  "ortak-robot": {
+   "Deniz": "İlyas"
+  }
+ }
+}

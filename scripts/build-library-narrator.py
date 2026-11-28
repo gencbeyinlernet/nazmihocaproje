@@ -22,6 +22,12 @@ FPS, W, H, MAX_SCENE, MAX_TOTAL, TAIL = 30, 1280, 720, 8.0, 180.0, 1.2
 ORDER = ['5', '6', '7', '8', '9', '10', '11', '12', 'common', 'university']
 
 
+_ns = importlib.util.spec_from_file_location('names', ROOT / 'scripts' / 'assign-quran-names.py')
+NAMER = importlib.util.module_from_spec(_ns); _ns.loader.exec_module(NAMER)
+_nf = ROOT / 'videos' / 'isimler.json'
+NAMES = json.loads(_nf.read_text())['hikayeler'] if _nf.exists() else {}
+
+
 class Quota(Exception):
     pass
 
@@ -110,7 +116,9 @@ def build(story, photos, out, cache, art=None, filler=(), posters=None):
     def _clean(t):
         # Konuyu anlatmayan kalıp cümleler anlatımdan çıkarılır.
         return ' '.join(x for x in _re.split(r'(?<=[.!?])\s+', t.strip()) if x and x not in filler)
-    segs = [{'text': _clean(s['text']), 'photo': s['photo']} for s in story['scenes'] if _clean(s['text'])]
+    names = NAMES.get(sid, {})
+    _n = (lambda t: NAMER.rename(t, names)) if names else (lambda t: t)
+    segs = [{'text': _n(_clean(s['text'])), 'photo': s['photo']} for s in story['scenes'] if _clean(s['text'])]
     if posters and (posters / f'{sid}.png').exists():
         segs[0]['art'] = str(posters / f'{sid}.png')  # açılış görseli: videoya özel kapak
     if story.get('core'):
@@ -201,7 +209,7 @@ def build(story, photos, out, cache, art=None, filler=(), posters=None):
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', '1', '-i', str(video), '-frames:v', '1', '-vf', 'scale=640:-2', str(d / 'kapak.jpg')], check=True)
     row = {'id': sid, 'title': story['title'], 'grade': story.get('grade', ''), 'topic': story.get('topic', ''), 'sceneCount': len(shots),
            'duration': round(total, 3), 'bytes': video.stat().st_size, 'sha256': hashlib.sha256(video.read_bytes()).hexdigest(),
-           'voice': 'ElevenLabs George (eleven_v4_turbo)', 'format': 'single-narrator', 'visualStyle': style or 'photo', 'message': story.get('core', '')}
+           'voice': 'ElevenLabs George (eleven_v4_turbo)', 'format': 'single-narrator', 'visualStyle': style or 'photo', 'narration': text, 'characters': list(names.values()) or None, 'message': story.get('core', '')}
     (d / 'done.json').write_text(json.dumps(row, ensure_ascii=False, indent=1))
     return row
 
