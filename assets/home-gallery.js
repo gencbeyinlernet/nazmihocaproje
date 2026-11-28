@@ -10,14 +10,15 @@
   const PAGE = 12, ROW = 14;
   const GROUPS = [
     ['all', 'Tümü'], ['extended', 'Ayrıntılı anlatımlar'], ['animation', 'Animasyon'], ['common', 'Ortak hikâyeler'],
-    ['5', '5. sınıf'], ['6', '6. sınıf'], ['8', '8. sınıf'], ['9', '9. sınıf'], ['10', '10. sınıf'],
+    ['5', '5. sınıf'], ['6', '6. sınıf'], ['7', '7. sınıf'], ['8', '8. sınıf'], ['9', '9. sınıf'], ['10', '10. sınıf'],
     ['11', '11. sınıf'], ['12', '12. sınıf'], ['university', 'Üniversite'],
   ];
   const ROW_NOTE = { extended: 'Önemli konular, daha geniş anlatım', animation: 'Çizgi film tarzında anlatım', common: 'Herkes için ortak keşifler' };
   let filter = 'all', query = '', shown = PAGE, list = [], current = -1, chosen = false;
 
   const videos = () => (window.MERAK_VIDEO_LIBRARY?.videos || []).filter(v => v.format === 'single-narrator');
-  const matches = (v, f) => f === 'all' || (f === 'animation' ? v.visualStyle === 'animation' : f === 'extended' ? !!v.extended : v.grade === f);
+  // 7. sınıfın kitap sırası henüz doğrulanmadı; sitenin geri kalanında olduğu gibi ortak hikâyeler gösterilir.
+  const matches = (v, f) => f === 'all' || (f === 'animation' ? v.visualStyle === 'animation' : f === 'extended' ? !!v.extended : f === '7' ? v.grade === 'common' : v.grade === f);
   const gradeLabel = g => g === 'common' ? 'Ortak hikâye' : g === 'university' ? 'Üniversite' : g + '. sınıf';
   const mmss = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
   const media = p => new URL(p, base).href;
@@ -36,7 +37,7 @@
   }
 
   function rowsView() {
-    return GROUPS.filter(([k]) => k !== 'all').map(([k, label]) => {
+    return GROUPS.filter(([k]) => k !== 'all' && k !== '7').map(([k, label]) => {
       const items = listFor(k);
       if (!items.length) return '';
       return `<section class="hg-row" aria-label="${esc(label)}">
@@ -51,6 +52,7 @@
     list = listFor('grid');
     const page = list.slice(0, shown);
     return `${!rowsMode() ? `<button type="button" class="hg-back" data-hg-filter="all"><span aria-hidden="true">←</span> Bütün konular</button>` : ''}
+      ${filter === '7' && !query ? '<p class="hg-note">7. sınıfın kitap sırası hazırlanıyor. Bu sınıf için şimdilik ortak hikâyeler gösteriliyor.</p>' : ''}
       ${page.length ? `<div class="hg-grid">${page.map(v => card(v, 'grid')).join('')}</div>` : '<p class="hg-empty">Bu aramayla video bulunamadı. Başka bir konu deneyebilirsiniz.</p>'}
       ${list.length > shown ? `<button type="button" class="hg-more" data-hg-more>Daha fazla video göster (${list.length - shown})</button>` : ''}`;
   }
