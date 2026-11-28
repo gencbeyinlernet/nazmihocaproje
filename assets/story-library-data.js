@@ -299,7 +299,7 @@ window.MERAK_STORY_LIBRARY = {
         }
       ],
       "external": "",
-      "core": "Öğretmenleri, bazı bitkilerin tohumlarının rüzgârla taşınabildiğini söyledi. Her bitkinin aynı yolla yayılmadığını da ekledi."
+      "core": "Evrende canlılar ve çevreleri arasında çeşitli ilişkiler, ölçü ve düzen gözlemlenir. İslam inancı bu gözlemler üzerinde düşünmeyi, Allah’ın yaratmasıyla ilişki kurmayı öğütler."
     },
     {
       "grade": "5",
@@ -3116,7 +3116,7 @@ window.MERAK_STORY_LIBRARY = {
         }
       ],
       "external": "",
-      "core": "Derslerinde peygamberlerin insanlara rehber oluşunu konuşuyorlardı. Öğretmenleri, onların Allah’ın mesajlarını ilettiğini ve davranışlarıyla örnek olduğunu anlattı."
+      "core": "İslam inancına göre peygamberler Allah’ın mesajlarını insanlara iletir ve yaşayışlarıyla örnek olurlar. Peygamberlik, sıradan bir yol göstericilik örneğiyle bütünüyle aynı değildir."
     },
     {
       "grade": "6",
@@ -4746,7 +4746,7 @@ window.MERAK_STORY_LIBRARY = {
         }
       ],
       "external": "",
-      "core": "Öğretmenleri, kaderin Allah’ın bilgisi ve takdiriyle, kazanın ise olayların gerçekleşmesiyle ilgili kavramlar olduğunu açıkladı."
+      "core": "Kader ve kaza, Allah’ın ilmi, iradesi ve yaratmasıyla ilgili kavramlardır. Konu, evrendeki ölçü ve düzen ile insanın sorumluluğu birlikte düşünülerek ele alınır."
     },
     {
       "grade": "8",
@@ -6696,7 +6696,7 @@ window.MERAK_STORY_LIBRARY = {
         }
       ],
       "external": "",
-      "core": "Din kültürü dersinde insanın yaratılışını konuşmuşlardı. İslam’a göre insan, akıl ve irade sahibi, davranışlarından sorumlu bir varlıktır."
+      "core": "İslam’a göre insan Allah tarafından yaratılmış; akıl, irade ve sorumlulukla donatılmıştır. Kendini ve çevresini tanıma çabası, insanın yaratılışını ve hayatının anlamını düşünmesine yardımcı olur."
     },
     {
       "grade": "9",
@@ -11578,7 +11578,7 @@ window.MERAK_STORY_LIBRARY = {
         }
       ],
       "external": "",
-      "core": "Duru başka bir soru sordu: Doğaya karşı niçin sorumluyuz? Bu soru onları anlam, değer ve insanın tutumları üzerine düşünmeye yöneltti."
+      "core": "Din ve bilim, insanın varlığı ve evreni anlamaya yönelik arayışlarında ele alınır. Bilimin yöntem ve inceleme alanı ile dinin anlam, değer ve rehberlik boyutları dikkatle ayırt edilir."
     },
     {
       "grade": "12",

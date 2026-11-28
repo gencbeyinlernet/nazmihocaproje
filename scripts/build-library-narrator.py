@@ -129,7 +129,8 @@ def build(story, photos, out, cache, art=None, filler=(), posters=None):
     if story.get('core'):
         # Ana fikir çoğu hikâyede zaten bir sahnede geçer; kapanışta yalnız ilk cümlesi özet olarak okunur.
         import re as _re
-        first = _re.split(r'(?<=[.!?])\s+', story['core'].strip())[0]
+        # "Hz." kısaltması ve "17–27. ayetler" gibi sayılardaki nokta cümle sonu sayılmaz.
+        first = _re.split(r'(?<=[.!?])(?<!Hz\.)(?<!\d\.)\s+', story['core'].strip())[0]
         segs.append({'text': 'Bu hikâyenin mesajı: ' + first, 'photo': 'reflect' if 'reflect' in photos else segs[-1]['photo']})
     style = None
     if art and (art / sid).is_dir():
