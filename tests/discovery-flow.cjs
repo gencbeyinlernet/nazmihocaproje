@@ -58,7 +58,7 @@ const server = http.createServer((req, res) => {
     await p.locator('.library-example a[href*="birligin-anlami"]').click();
     assert(await p.locator('#start-story').isVisible());
     await p.goto(base + 'siniflar/6-sinif/');
-    assert((await p.locator('.library-result-summary').innerText()).includes('25 hikâye'));
+    assert((await p.locator('.library-result-summary').innerText()).includes('26 hikâye'));
     await p.locator('[data-library-play]').first().click();assert(await p.locator('#learning-dialog').isVisible());
     await p.goto(base + 'siniflar/7-sinif/');assert((await p.locator('.empty').innerText()).includes('doğrulanıyor'));
     await p.goto(base + 'siniflar/9-sinif/');

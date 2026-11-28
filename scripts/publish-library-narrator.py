@@ -9,7 +9,7 @@
 
   python3 scripts/publish-library-narrator.py --out DIR [--no-push]
 """
-import argparse, json, os, shutil, subprocess, tempfile
+import argparse, json, os, re, shutil, subprocess, tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -62,8 +62,10 @@ def main():
         oldsrc = old.get('src', '')
         if oldsrc.startswith('videos/files/') and (ROOT / oldsrc).exists():
             git('rm', '-q', oldsrc)
+        # Videoya özel kapak (kutuphane/kapak*/) varsa korunur; altyazılı video karesi kapak olmaz.
+        keep = old.get('poster', '') if re.search(r'/kutuphane/kapak[^/]*/', old.get('poster', '')) else ''
         m['videos'][sid] = {**{k: v for k, v in old.items() if k in ('title', 'grade', 'topic')}, **row,
-                            'src': RAW.format(sha=sha, name=f'{sid}.mp4'), 'poster': RAW.format(sha=sha, name=f'{sid}.jpg'),
+                            'src': RAW.format(sha=sha, name=f'{sid}.mp4'), 'poster': keep or RAW.format(sha=sha, name=f'{sid}.jpg'),
                             'captions': f'videos/captions/{sid}.vtt'}
     m['version'] = '2026-11-06-tek-anlatici'
     m['method'] = 'single-narrator-elevenlabs'
