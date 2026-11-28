@@ -51,3 +51,12 @@
 Son çıktı ölçülür: H.264 kodlamalı MP4, en az HD çözünürlük, 6 dakikayı ve 300 MB'ı aşmayan dosya. Full HD 16:9 ana çıktı bu projenin tercihidir. Dikey paylaşım sürümünün kadrajı ayrıca düzenlenir; ana videonun yerine gelişigüzel kırpılmış görüntü geçirilmez.
 
 Türkçe telaffuz, vurgu, ses seviyesi, senkron, altyazı ve geçişler dinlenerek kontrol edilir. Dosya özellikleri tek başına eğitsel kalite onayı sayılmaz. Telefon, bilgisayar ve tam ekran oynatma ayrıca denenir. EBA'ya yerleştirme ve kabul ancak ilgili sistemde kontrol edildiğinde tamamlandı olarak belirtilir.
+
+## Görsel ve karakter kuralları (Kasım 2026)
+
+- Sahnelerdeki kız öğrenciler başörtülü ve İslami usule göre örtülü giyinir (uzun kollu, bol ve uzun kıyafet); her kapak ve sahnede en az bir başörtülü kız öğrenci bulunur.
+- Peygamber, sahabe veya kutsal kişi tasvir edilmez; görsellerde ayet, yazı ve logo bulunmaz.
+- Her videonun kapağı farklıdır ve kendi hikâyesini gösterir (`scripts/rebuild-library-posters.py`).
+- Karakter adları Kur'an'da geçen isimlerden seçilir; her videonun isim çifti farklıdır (`scripts/assign-quran-names.py`, `videos/isimler.json`). Bir peygamberi anlatan hikâyede çocuk karaktere o peygamberin adı verilmez.
+- Konuyu anlatmayan kalıp cümleler anlatıma girmez (`videos/anlatim-kalip-cumleler.json`).
+- ElevenLabs harcaması için üst sınır 70.000 kredidir (`scripts/build-library-narrator.py --budget`).
