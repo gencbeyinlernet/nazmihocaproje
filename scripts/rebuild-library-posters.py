@@ -15,7 +15,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('lib', ROOT / 'scripts' / 'build-library-narrator.py')
 lib = importlib.util.module_from_spec(spec); spec.loader.exec_module(lib)
-RAW = 'https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/{sha}/kutuphane/kapak/{id}.jpg'
+RAW = 'https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/{sha}/kutuphane/{folder}/{id}.jpg'
 
 
 def git(*a, env=None):
@@ -23,19 +23,29 @@ def git(*a, env=None):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--no-push', action='store_true'); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument('--no-push', action='store_true')
+    ap.add_argument('--generated', type=Path, help='Videoya özel üretilmiş kapaklar: DIR/<id>.png (öncelikli)')
+    a = ap.parse_args()
+    gen = {p.stem: p for p in a.generated.glob('*.png')} if a.generated else {}
     mpath = ROOT / 'videos' / 'manifest.json'; m = json.loads(mpath.read_text())
     job = json.loads(subprocess.check_output(['node', 'scripts/export-video-jobs.cjs'], cwd=ROOT))
     stories = {s['id']: s for s in job['stories']}
-    todo = [v for v in m['videos'].values() if v.get('format') == 'single-narrator' and '/kutuphane/kapak/' not in v.get('poster', '')]
+    todo = [v for v in m['videos'].values() if v.get('format') == 'single-narrator' and (
+        ('/kutuphane/kapak/' not in v.get('poster', '') and '/kutuphane/kapak2/' not in v.get('poster', '')) or
+        (v['id'] in gen and '/kutuphane/kapak2/' not in v.get('poster', '')))]
     if not todo:
         print('Yenilenecek kapak yok'); return
     with tempfile.TemporaryDirectory() as td:
         cache = Path(td) / 'foto'; cache.mkdir()
         out = Path(td) / 'kutuphane' / 'kapak'; out.mkdir(parents=True)
+        out2 = Path(td) / 'kutuphane' / 'kapak2'; out2.mkdir(parents=True)
         for v in todo:
             art = ROOT / 'flow-hazirlik' / 'animasyon' / v['id'] / '01.jpg'
-            if art.exists():
+            folder = 'kapak2' if v['id'] in gen else 'kapak'
+            v['_folder'] = folder
+            if v['id'] in gen:
+                src = gen[v['id']]
+            elif art.exists():
                 src = art
             else:
                 first = next(s for s in stories[v['id']]['scenes'] if s['text'].strip())
@@ -44,16 +54,16 @@ def main():
             w, h = im.size; th = round(w * 9 / 16)
             if th <= h:
                 im = im.crop((0, (h - th) // 2, w, (h - th) // 2 + th))
-            im.resize((640, 360), Image.Resampling.LANCZOS).save(out / f"{v['id']}.jpg", quality=84, optimize=True)
+            im.resize((640, 360), Image.Resampling.LANCZOS).save((out2 if folder == 'kapak2' else out) / f"{v['id']}.jpg", quality=84, optimize=True)
         git('fetch', '-q', 'origin', 'video-medya'); parent = git('rev-parse', 'origin/video-medya')
         env = dict(os.environ, GIT_INDEX_FILE=str(Path(td) / 'index'))
-        git('read-tree', parent, env=env); git('--work-tree', td, 'add', '-f', 'kutuphane/kapak', env=env)
+        git('read-tree', parent, env=env); git('--work-tree', td, 'add', '-f', 'kutuphane/kapak', 'kutuphane/kapak2', env=env)
         tree = git('write-tree', env=env)
     sha = git('commit-tree', tree, '-p', parent, '-m', f'Add {len(todo)} subtitle-free library video posters\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01GwQsQamrKgY1snz75JvFhF')
     if not a.no_push:
         git('push', 'origin', f'{sha}:refs/heads/video-medya')
     for v in todo:
-        m['videos'][v['id']]['poster'] = RAW.format(sha=sha, id=v['id'])
+        m['videos'][v['id']]['poster'] = RAW.format(sha=sha, folder=v.pop('_folder'), id=v['id'])
     mpath.write_text(json.dumps(m, ensure_ascii=False, indent=2) + '\n')
     order = {s['id']: i for i, s in enumerate(job['stories'])}
     vids = sorted(m['videos'].values(), key=lambda v: order.get(v['id'], 9999))

@@ -101,12 +101,18 @@ def photo_image(photo, cache):
     return dest
 
 
-def build(story, photos, out, cache, art=None):
+def build(story, photos, out, cache, art=None, filler=(), posters=None):
     sid = story['id']; d = out / sid
     if (d / 'done.json').exists():
         return json.loads((d / 'done.json').read_text())
     d.mkdir(parents=True, exist_ok=True)
-    segs = [{'text': s['text'].strip(), 'photo': s['photo']} for s in story['scenes'] if s['text'].strip()]
+    import re as _re
+    def _clean(t):
+        # Konuyu anlatmayan kalıp cümleler anlatımdan çıkarılır.
+        return ' '.join(x for x in _re.split(r'(?<=[.!?])\s+', t.strip()) if x and x not in filler)
+    segs = [{'text': _clean(s['text']), 'photo': s['photo']} for s in story['scenes'] if _clean(s['text'])]
+    if posters and (posters / f'{sid}.png').exists():
+        segs[0]['art'] = str(posters / f'{sid}.png')  # açılış görseli: videoya özel kapak
     if story.get('core'):
         # Ana fikir çoğu hikâyede zaten bir sahnede geçer; kapanışta yalnız ilk cümlesi özet olarak okunur.
         import re as _re
@@ -209,6 +215,9 @@ def main():
     ap.add_argument('--budget', type=int, default=70000, help='Bu çalışmalarda harcanabilecek en fazla kredi')
     ap.add_argument('--ledger', type=Path, help='Ortak kredi defteri (varsayılan: OUT/kredi-defteri.json)')
     ap.add_argument('--exclude', default='', help='Atlanacak hikâye kimlikleri (virgülle)')
+    ap.add_argument('--filler', type=Path, help='Anlatımdan çıkarılacak kalıp cümleler (JSON listesi)')
+    ap.add_argument('--posters', type=Path, help='Videoya özel kapaklar: DIR/<id>.png; açılış görseli olur')
+    ap.add_argument('--redo', action='store_true', help='Yayında olan videoları da yeniden üret (yalnız --only ile)')
     ap.add_argument('--art', type=Path, help='Animasyon görselleri: ART/<id>/01.jpg, 02.jpg ... (sahne sırasıyla)')
     a = ap.parse_args()
     global LEDGER, BUDGET
@@ -217,7 +226,8 @@ def main():
     stories = sorted(job['stories'], key=lambda s: (ORDER.index(s.get('grade', 'common')) if s.get('grade', 'common') in ORDER else 99, s['id']))
     # Yayında zaten tek anlatıcılı sürümü olanlar yeniden seslendirilmez (kredi harcanmaz).
     published = {k for k, v in json.loads((ROOT / 'videos' / 'manifest.json').read_text())['videos'].items() if v.get('format') == 'single-narrator'}
-    stories = [s for s in stories if s['id'] not in published]
+    if not a.redo:
+        stories = [s for s in stories if s['id'] not in published]
     stories = [s for s in stories if s['id'] not in set(filter(None, a.exclude.split(',')))]
     print(f'Yayında olan {len(published)} video atlandı; üretilecek {len(stories)} video.', flush=True)
     if a.only:
@@ -229,7 +239,7 @@ def main():
     done = 0
     for s in stories:
         try:
-            row = build(s, job['photos'], a.out, cache, a.art)
+            row = build(s, job['photos'], a.out, cache, a.art, tuple(json.loads(a.filler.read_text())) if a.filler else (), a.posters)
             done += 1
             print(f"OK {done}/{len(stories)} {s['id']} {row['duration']:.0f}s {row['bytes'] // 1024}KB", flush=True)
         except Budget as e:
