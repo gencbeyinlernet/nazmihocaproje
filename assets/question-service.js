@@ -18,3 +18,6 @@ window.MerakQuestions=(()=>{
  async function answer(id,text){return rpc('merak_question_answer',{p_id:id,p_answer:text},true);}
  return {configured,isAdmin,newCode,submit,lookup,login,logout,list,answer};
 })();
+// Hizmet bağlanana kadar soru alanı ve ona giden bağlantılar gösterilmez (çalışmayan düğme kafa karıştırmasın).
+// Bağlantı ayarları doldurulunca kendiliğinden görünür olur.
+if(!window.MerakQuestions.configured()){document.documentElement.classList.add('soru-kapali');const st=document.createElement('style');st.textContent='.soru-kapali #merak,.soru-kapali a[href$="#merak"],.soru-kapali .question-invite,.soru-kapali #journey-question-shortcut,.soru-kapali #journey-help-open,.soru-kapali #journey-help,.soru-kapali #open-question-area{display:none!important}';document.head.append(st);}

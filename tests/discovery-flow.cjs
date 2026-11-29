@@ -18,6 +18,8 @@ const server = http.createServer((req, res) => {
   const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH, args: ['--no-sandbox'] });
   try {
     const context = await browser.newContext({ viewport: { width: 1440, height: 1000 }, reducedMotion: 'no-preference' });
+    // Soru alanı yalnız hizmet bağlıyken görünür; pencere davranışı yerel fikstürle sınanır (ağa istek gitmez).
+    await context.route('**/assets/question-service.js*',route=>route.fulfill({contentType:'text/javascript',body:require('fs').readFileSync(require('path').join(__dirname,'../assets/question-service.js'),'utf8').replace("supabaseUrl:'',publicKey:''","supabaseUrl:'https://qa.example.test',publicKey:'fixture-public-key'")}));
     const p = await context.newPage(), errors = [], missing = [];
     p.on('pageerror', e => errors.push(e.message));
     p.on('response', r => { if (r.status() >= 400) missing.push(r.url()); });
@@ -43,7 +45,7 @@ const server = http.createServer((req, res) => {
     await p.mouse.move(0, 0); await p.clock.runFor(7100); assert.equal(await current(), '3 / 5');
     await p.click('#open-question-area');
     assert(await p.locator('#question-dialog').isVisible()); assert(await p.locator('#ask-form').isVisible());
-    assert(await p.locator('#ask-form [type=submit]').isDisabled());
+    assert(await p.locator('#ask-form [type=submit]').isEnabled());
     await p.clock.runFor(15000); assert.equal(await current(), '3 / 5', 'Modal pauses the slideshow');
     await p.keyboard.press('Escape');
     await p.waitForFunction(() => document.activeElement.id === 'open-question-area');
@@ -56,7 +58,7 @@ const server = http.createServer((req, res) => {
     assert.equal(await p.locator('.library-topic').count(), 12);
     assert(/\d+ hikâye/.test(await p.locator('.library-result-summary').innerText()));
     await p.locator('.library-example a[href*="birligin-anlami"]').click();
-    assert(await p.locator('#start-story').isVisible());
+    await p.waitForSelector('#start-story', { state: 'visible' });
     await p.goto(base + 'siniflar/6-sinif/');
     assert((await p.locator('.library-result-summary').innerText()).includes('26 hikâye'));
     await p.locator('[data-library-play]').first().click();assert(await p.locator('#learning-dialog').isVisible());
