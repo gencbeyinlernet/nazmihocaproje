@@ -1,52 +1,72 @@
 'use strict';
 // Ana sayfa video galerisi.
-// Varsayılan görünüm: konu/sınıf satırları (telefonda yana kaydırılır). Arama yapılınca veya bir
-// satır/sınıf seçilince ızgara görünümü açılır. Videoya dokununca sayfadan çıkmadan açılan oynatıcıda
-// oynar; indirme ve paylaşım düğmeleri oradadır.
+// - Konu/sınıf satırları (telefonda yana kaydırılır); arama veya süzme ızgaraya geçer.
+// - Oynatıcı sayfadan çıkmadan açılır; video bitince sıradaki video geri sayımla kendiliğinden başlar,
+//   liste bitse de izlenmemiş videolarla devam eder ("Sıradaki videolar" şeridi).
+// - İzleme ilerlemesi bu tarayıcıda saklanır: "İzlemeye devam et" satırı, kartlarda ilerleme çubuğu ve "İzlendi".
 (() => {
   const base = new URL('../', document.currentScript.src);
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const norm = s => String(s).toLocaleLowerCase('tr-TR').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ı/g, 'i');
-  const PAGE = 12, ROW = 14;
+  const PAGE = 12, ROW = 14, NEXT_SECONDS = 6, KEY = 'merak-izleme-v1', AUTO_KEY = 'merak-otomatik-sonraki';
   const GROUPS = [
-    ['all', 'Tümü'], ['extended', 'Ayrıntılı anlatımlar'], ['animation', 'Animasyon'], ['common', 'Ortak hikâyeler'],
+    ['all', 'Tümü'], ['extended', 'Ayrıntılı anlatımlar'], ['short', '1 dakikada izle'], ['animation', 'Animasyon'], ['common', 'Ortak hikâyeler'],
     ['5', '5. sınıf'], ['6', '6. sınıf'], ['7', '7. sınıf'], ['8', '8. sınıf'], ['9', '9. sınıf'], ['10', '10. sınıf'],
     ['11', '11. sınıf'], ['12', '12. sınıf'], ['university', 'Üniversite'],
   ];
-  const ROW_NOTE = { extended: 'Önemli konular, daha geniş anlatım', animation: 'Çizgi film tarzında anlatım', common: 'Herkes için ortak keşifler' };
-  let filter = 'all', query = '', shown = PAGE, list = [], current = -1, chosen = false;
+  const ROW_NOTE = { continue: 'Kaldığın yerden sürdür', extended: 'Önemli konular, daha geniş anlatım', short: 'Bir dakikadan kısa videolar', animation: 'Çizgi film tarzında anlatım', common: 'Herkes için ortak keşifler' };
+  let filter = 'all', query = '', shown = PAGE, list = [], current = -1, chosen = false, playList = [], timer = null, saveAt = 0;
+
+  // --- İzleme kaydı (yalnız bu tarayıcıda; kapalıysa sessizce çalışmaz) ---
+  const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+  const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* özel pencere vb. */ } };
+  let seen = load(KEY, {});
+  const isDone = id => !!seen[id]?.done;
+  const inProgress = id => !!seen[id] && !seen[id].done && seen[id].t > 5;
+  const pct = id => seen[id] ? (seen[id].done ? 100 : Math.min(98, Math.round(seen[id].t / (seen[id].d || 1) * 100))) : 0;
+  const autoNext = () => load(AUTO_KEY, true);
 
   const videos = () => (window.MERAK_VIDEO_LIBRARY?.videos || []).filter(v => v.format === 'single-narrator');
   // 7. sınıfın kitap sırası henüz doğrulanmadı; sitenin geri kalanında olduğu gibi ortak hikâyeler gösterilir.
-  const matches = (v, f) => f === 'all' || (f === 'animation' ? v.visualStyle === 'animation' : f === 'extended' ? !!v.extended : f === '7' ? v.grade === 'common' : v.grade === f);
+  const matches = (v, f) => f === 'all' || (f === 'animation' ? v.visualStyle === 'animation' : f === 'extended' ? !!v.extended : f === 'short' ? v.duration < 60 : f === '7' ? v.grade === 'common' : v.grade === f);
   const gradeLabel = g => g === 'common' ? 'Ortak hikâye' : g === 'university' ? 'Üniversite' : g + '. sınıf';
   const mmss = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
   const media = p => new URL(p, base).href;
   const rowsMode = () => filter === 'all' && !query;
+  const continueList = () => videos().filter(v => inProgress(v.id)).sort((a, b) => (seen[b.id].at || 0) - (seen[a.id].at || 0));
   const listFor = ctx => ctx === 'grid'
     ? videos().filter(v => matches(v, filter) && (!query || norm(v.title + ' ' + v.topic).includes(norm(query))))
-    : videos().filter(v => matches(v, ctx));
+    : ctx === 'continue' ? continueList() : videos().filter(v => matches(v, ctx));
+  // Liste bitince izlenmemiş diğer videolarla sürer; en sona izlenmiş olanlar gelir.
+  const endless = first => {
+    const ids = new Set(first.map(v => v.id)), rest = videos().filter(v => !ids.has(v.id));
+    return [...first, ...rest.filter(v => !isDone(v.id)), ...rest.filter(v => isDone(v.id))];
+  };
+  const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
   function card(v, ctx) {
-    return `<button type="button" class="hg-card" data-hg-open="${esc(ctx)}|${esc(v.id)}" aria-label="${esc(v.title)} videosunu oynat">
+    const p = pct(v.id);
+    return `<button type="button" class="hg-card${isDone(v.id) ? ' is-done' : ''}" data-hg-open="${esc(ctx)}|${esc(v.id)}" aria-label="${esc(v.title)} videosunu oynat${isDone(v.id) ? ' (izlendi)' : ''}">
       <span class="hg-thumb"><img src="${esc(media(v.poster))}" alt="" loading="lazy" width="640" height="360">
         <span class="hg-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-        <span class="hg-time">${mmss(v.duration)}</span>${v.visualStyle === 'animation' ? '<span class="hg-badge">Animasyon</span>' : v.extended ? '<span class="hg-badge is-long">Ayrıntılı</span>' : ''}</span>
+        <span class="hg-time">${mmss(v.duration)}</span>${v.visualStyle === 'animation' ? '<span class="hg-badge">Animasyon</span>' : v.extended ? '<span class="hg-badge is-long">Ayrıntılı</span>' : ''}
+        ${isDone(v.id) ? '<span class="hg-seen">✓ İzlendi</span>' : ''}${p && !isDone(v.id) ? `<span class="hg-progress" aria-hidden="true"><i style="width:${p}%"></i></span>` : ''}</span>
       <span class="hg-meta"><small>${esc(gradeLabel(v.grade))}</small><strong>${esc(v.title)}</strong><span>${esc(v.topic)}</span></span>
     </button>`;
   }
 
-  function rowsView() {
-    return GROUPS.filter(([k]) => k !== 'all' && k !== '7').map(([k, label]) => {
-      const items = listFor(k);
-      if (!items.length) return '';
-      return `<section class="hg-row" aria-label="${esc(label)}">
-        <div class="hg-row-head"><h3>${esc(label)} <small>${items.length} video${ROW_NOTE[k] ? ' · ' + ROW_NOTE[k] : ''}</small></h3>
-          <button type="button" class="hg-row-all" data-hg-filter="${k}">Tümünü gör <span aria-hidden="true">→</span></button></div>
-        <div class="hg-row-track">${items.slice(0, ROW).map(v => card(v, k)).join('')}${items.length > ROW ? `<button type="button" class="hg-card hg-more-tile" data-hg-filter="${k}"><span>+${items.length - ROW}</span>Tümünü gör</button>` : ''}</div>
-      </section>`;
-    }).join('');
+  function row(k, label, items) {
+    if (!items.length) return '';
+    const all = k !== 'continue';
+    return `<section class="hg-row${k === 'continue' ? ' is-continue' : ''}" aria-label="${esc(label)}">
+      <div class="hg-row-head"><h3>${esc(label)} <small>${items.length} video${ROW_NOTE[k] ? ' · ' + ROW_NOTE[k] : ''}</small></h3>
+        ${all ? `<button type="button" class="hg-row-all" data-hg-filter="${k}">Tümünü gör <span aria-hidden="true">→</span></button>` : ''}</div>
+      <div class="hg-row-track">${items.slice(0, ROW).map(v => card(v, k)).join('')}${all && items.length > ROW ? `<button type="button" class="hg-card hg-more-tile" data-hg-filter="${k}"><span>+${items.length - ROW}</span>Tümünü gör</button>` : ''}</div>
+    </section>`;
   }
+
+  const rowsView = () => row('continue', 'İzlemeye devam et', continueList())
+    + GROUPS.filter(([k]) => k !== 'all' && k !== '7').map(([k, label]) => row(k, label, listFor(k))).join('');
 
   function gridView() {
     list = listFor('grid');
@@ -58,6 +78,7 @@
   }
 
   const body = () => rowsMode() ? rowsView() : gridView();
+  const watchedLine = all => { const n = all.filter(v => isDone(v.id)).length; return n ? `${all.length} videonun <b>${n}</b> tanesini izledin` : `${all.length} video · her biri kısa, anlaşılır ve tek anlatıcılı`; };
 
   function html(opts = {}) {
     const all = videos();
@@ -67,8 +88,9 @@
     if (!chosen) filter = opts.grade && counts[opts.grade] ? opts.grade : 'all';
     return `<section class="home-gallery" id="video-galerisi" aria-labelledby="hg-title">
       <div class="hg-head"><div><span class="hg-kicker">VİDEO GALERİSİ</span><h2 id="hg-title">Konunu seç, izlemeye başla</h2>
-        <p>${all.length} video · her biri kısa, anlaşılır ve tek anlatıcılı</p></div>
-        <label class="hg-search"><span class="sr-only">Video ara</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 3.9 10.6l4.7 4.7 1.4-1.4-4.7-4.7A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg><input type="search" data-hg-search placeholder="Konu ara: namaz, merhamet, evren…" value="${esc(query)}"></label></div>
+        <p data-hg-watched>${watchedLine(all)}</p></div>
+        <div class="hg-tools"><button type="button" class="hg-random" data-hg-random><span aria-hidden="true">🎲</span> Rastgele video</button>
+        <label class="hg-search"><span class="sr-only">Video ara</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 3.9 10.6l4.7 4.7 1.4-1.4-4.7-4.7A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg><input type="search" data-hg-search placeholder="Konu ara: namaz, merhamet, evren…" value="${esc(query)}"></label></div></div>
       <div class="hg-chips" role="tablist" aria-label="Konuya ve sınıfa göre süz">${GROUPS.filter(([k]) => counts[k]).map(([k, l]) => `<button type="button" role="tab" class="hg-chip${k === filter ? ' is-active' : ''}" aria-selected="${k === filter}" data-hg-filter="${k}">${esc(l)} <b>${counts[k]}</b></button>`).join('')}</div>
       <div data-hg-grid>${body()}</div>
     </section>${(centerChip(), '')}`;
@@ -76,34 +98,87 @@
 
   // Seçili düğme yatay şeritte görünür olsun (sayfayı dikeyde kaydırmadan).
   function centerChip() { setTimeout(() => { const c = document.querySelector('.hg-chips'), a = c?.querySelector('.is-active'); if (c && a) c.scrollLeft = a.offsetLeft - (c.clientWidth - a.offsetWidth) / 2; }, 0); }
-  function refresh() { const g = document.querySelector('[data-hg-grid]'); if (g) g.innerHTML = body(); }
+  function refresh() {
+    const g = document.querySelector('[data-hg-grid]'); if (g) g.innerHTML = body();
+    const w = document.querySelector('[data-hg-watched]'); if (w) w.innerHTML = watchedLine(videos());
+  }
 
   function dialog() {
     let d = document.getElementById('hg-player');
     if (d) return d;
     d = document.createElement('dialog'); d.id = 'hg-player'; d.className = 'hg-player'; d.setAttribute('aria-labelledby', 'hg-player-title');
     d.innerHTML = `<div class="hg-player-top"><h2 id="hg-player-title"></h2><button type="button" class="hg-close" data-hg-close aria-label="Videoyu kapat">×</button></div>
-      <div class="hg-screen"></div><p class="hg-topic"></p>
-      <div class="hg-nav"><button type="button" data-hg-step="-1">← Önceki</button><button type="button" data-hg-step="1">Sonraki →</button></div>
+      <div class="hg-screen"><div class="hg-video"></div><div class="hg-upnext" hidden aria-live="polite"></div></div><p class="hg-topic"></p>
+      <div class="hg-nav"><button type="button" data-hg-step="-1">← Önceki</button>
+        <label class="hg-auto"><input type="checkbox" data-hg-auto> Sıradakini otomatik oynat</label>
+        <button type="button" data-hg-step="1">Sonraki →</button></div>
+      <div class="hg-queue-wrap"><h3>Sıradaki videolar</h3><div class="hg-queue"></div></div>
       <div class="hg-share"></div>`;
     document.body.append(d);
-    d.addEventListener('close', () => { const v = d.querySelector('video'); if (v) v.pause(); d.querySelector('.hg-screen').innerHTML = ''; document.body.style.overflow = ''; });
+    d.addEventListener('close', () => { stopTimer(); const v = d.querySelector('video'); if (v) { record(v, true); v.pause(); } d.querySelector('.hg-video').innerHTML = ''; document.body.style.overflow = ''; refresh(); });
     d.addEventListener('click', e => { if (e.target === d) d.close(); });
     return d;
   }
 
-  let playList = [];
+  function record(v, force) {
+    const id = v.dataset.id; if (!id || !v.duration) return;
+    const now = Date.now(); if (!force && now - saveAt < 4000) return; saveAt = now;
+    const old = seen[id] || {};
+    seen[id] = { t: Math.round(v.currentTime), d: Math.round(v.duration), done: old.done || v.currentTime / v.duration > 0.92, at: now };
+    store(KEY, seen);
+  }
+
+  const stopTimer = () => { clearInterval(timer); timer = null; const u = document.querySelector('#hg-player .hg-upnext'); if (u) u.hidden = true; };
+
+  function showUpNext() {
+    const d = dialog(), nxt = playList[current + 1], u = d.querySelector('.hg-upnext');
+    if (!nxt) return;
+    let left = NEXT_SECONDS;
+    u.innerHTML = `<div class="hg-upnext-card"><img src="${esc(media(nxt.poster))}" alt="" width="320" height="180"><div><small>SIRADAKİ VİDEO</small><strong>${esc(nxt.title)}</strong>
+      <span class="hg-count"><b data-hg-left>${left}</b> saniye içinde başlıyor</span>
+      <div class="hg-upnext-actions"><button type="button" class="hg-now" data-hg-step="1">▶ Şimdi izle</button><button type="button" class="hg-cancel" data-hg-cancel>İptal</button></div></div></div>`;
+    u.hidden = false;
+    timer = setInterval(() => { left -= 1; const b = u.querySelector('[data-hg-left]'); if (b) b.textContent = left; if (left <= 0) { stopTimer(); open(current + 1); } }, 1000);
+  }
+
   function open(i) {
     const v = playList[i]; if (!v) return;
-    current = i; const d = dialog();
+    stopTimer(); current = i; const d = dialog();
+    const old = d.querySelector('video'); if (old) record(old, true);
     d.querySelector('#hg-player-title').textContent = v.title;
     d.querySelector('.hg-topic').textContent = gradeLabel(v.grade) + ' · ' + v.topic;
-    d.querySelector('.hg-screen').innerHTML = `<video controls playsinline autoplay preload="metadata" crossorigin="anonymous" poster="${esc(media(v.poster))}" width="1280" height="720"><source src="${esc(media(v.src))}" type="video/mp4"></video>`;
+    const start = inProgress(v.id) ? seen[v.id].t : 0;
+    d.querySelector('.hg-video').innerHTML = `<video controls playsinline autoplay preload="metadata" crossorigin="anonymous" poster="${esc(media(v.poster))}" width="1280" height="720" data-id="${esc(v.id)}"><source src="${esc(media(v.src))}${start ? '#t=' + start : ''}" type="video/mp4"></video>`;
     d.querySelector('.hg-share').innerHTML = window.MerakVideoShare?.html({ title: v.title, videoUrl: media(v.src), fileName: v.id + '.mp4', pageUrl: window.MerakVideos?.link(v.id) || location.href, compact: true }) || '';
     d.querySelector('[data-hg-step="-1"]').disabled = i <= 0;
     d.querySelector('[data-hg-step="1"]').disabled = i >= playList.length - 1;
+    d.querySelector('[data-hg-auto]').checked = autoNext();
+    d.querySelector('.hg-queue').innerHTML = playList.slice(i + 1, i + 7).map((q, k) => `<button type="button" class="hg-q" data-hg-jump="${i + 1 + k}"><img src="${esc(media(q.poster))}" alt="" loading="lazy" width="320" height="180"><span><strong>${esc(q.title)}</strong><small>${mmss(q.duration)}${isDone(q.id) ? ' · ✓ İzlendi' : ''}</small></span></button>`).join('');
+    const video = d.querySelector('video');
+    video.addEventListener('timeupdate', () => record(video));
+    video.addEventListener('pause', () => record(video, true));
+    video.addEventListener('ended', () => { record(video, true); seen[v.id] = { ...(seen[v.id] || { t: 0, d: 0 }), done: true, at: Date.now() }; store(KEY, seen); if (autoNext()) showUpNext(); });
     if (!d.open) { d.showModal(); document.body.style.overflow = 'hidden'; }
-    d.querySelector('video').play().catch(() => {});
+    d.querySelector('.hg-screen').scrollIntoView?.({ block: 'nearest' });
+    video.play().catch(() => {});
+  }
+
+  function play(ctx, id) {
+    playList = endless(listFor(ctx));
+    open(Math.max(0, playList.findIndex(v => v.id === id)));
+  }
+
+  // Ana sayfadaki "Hemen izle": yarım kalan video varsa ondan, yoksa izlenmemiş ilk önemli konudan başlar.
+  function start() {
+    const cont = continueList();
+    if (cont.length) return play('continue', cont[0].id);
+    playList = endless(listFor('extended').filter(v => !isDone(v.id)));
+    open(0);
+  }
+  function random() {
+    const fresh = videos().filter(v => !isDone(v.id));
+    playList = [...shuffle(fresh.length ? fresh : videos()), ...videos().filter(v => isDone(v.id) && fresh.length)];
+    open(0);
   }
 
   function setFilter(f) {
@@ -113,18 +188,23 @@
   }
 
   document.addEventListener('click', e => {
-    const t = e.target.closest('[data-hg-filter],[data-hg-more],[data-hg-open],[data-hg-close],[data-hg-step]');
+    const t = e.target.closest('[data-hg-filter],[data-hg-more],[data-hg-open],[data-hg-close],[data-hg-step],[data-hg-jump],[data-hg-cancel],[data-hg-start],[data-hg-random]');
     if (!t) return;
     if (t.dataset.hgFilter) {
       setFilter(t.dataset.hgFilter);
       if (!t.classList.contains('hg-chip')) document.getElementById('video-galerisi')?.scrollIntoView({ block: 'start' });
     }
     else if (t.hasAttribute('data-hg-more')) { shown += PAGE; refresh(); }
-    else if (t.dataset.hgOpen) { const [ctx, id] = t.dataset.hgOpen.split('|'); playList = listFor(ctx); open(playList.findIndex(v => v.id === id)); }
+    else if (t.dataset.hgOpen) { const [ctx, id] = t.dataset.hgOpen.split('|'); play(ctx, id); }
     else if (t.hasAttribute('data-hg-close')) document.getElementById('hg-player')?.close();
     else if (t.dataset.hgStep) open(current + Number(t.dataset.hgStep));
+    else if (t.dataset.hgJump) open(Number(t.dataset.hgJump));
+    else if (t.hasAttribute('data-hg-cancel')) stopTimer();
+    else if (t.hasAttribute('data-hg-start')) { e.preventDefault(); start(); }
+    else if (t.hasAttribute('data-hg-random')) random();
   });
   document.addEventListener('input', e => { if (e.target.matches('[data-hg-search]')) { query = e.target.value; shown = PAGE; refresh(); } });
+  document.addEventListener('change', e => { if (e.target.matches('[data-hg-auto]')) { store(AUTO_KEY, e.target.checked); if (!e.target.checked) stopTimer(); } });
 
-  window.MerakHomeGallery = { html };
+  window.MerakHomeGallery = { html, start, random };
 })();

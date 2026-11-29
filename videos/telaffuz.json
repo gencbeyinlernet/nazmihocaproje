@@ -1,0 +1,7 @@
+{
+ "aciklama": "Seslendirmede yanlış okunan kelimeler için aynı uzunlukta okunuş yazımı. Altyazıda asıl yazım görünür.",
+ "kurallar": [
+  {"kelime": "can, canı, canın, canına, canını, canım", "neden": "İngilizce 'can' gibi 'ken' okunuyordu",
+   "desen": "(?<![\\wçğıöşüâîûÇĞİÖŞÜÂÎÛ])([Cc])an(?=(ı|ın|ına|ını|ım|ımız)?(?![\\wçğıöşüâîûÇĞİÖŞÜÂÎÛ]))", "yerine": "\\1ân"}
+ ]
+}

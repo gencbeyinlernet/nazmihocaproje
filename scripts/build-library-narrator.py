@@ -18,7 +18,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('nar', ROOT / 'scripts' / 'build-narrator-video.py')
 nar = importlib.util.module_from_spec(spec); spec.loader.exec_module(nar)
-FPS, W, H, MAX_SCENE, MAX_TOTAL, TAIL = 30, 1280, 720, 8.0, 180.0, 1.2
+FPS, W, H, MAX_SCENE, MAX_TOTAL, TAIL = 30, 1280, 720, 8.0, 178.0, 1.2  # Instagram Reels: en çok 3 dk
 ORDER = ['5', '6', '7', '8', '9', '10', '11', '12', 'common', 'university']
 
 
@@ -28,6 +28,8 @@ _nf = ROOT / 'videos' / 'isimler.json'
 NAMES = json.loads(_nf.read_text())['hikayeler'] if _nf.exists() else {}
 _ef = ROOT / 'videos' / 'uzun-anlatim.json'
 EXTEND = json.loads(_ef.read_text())['hikayeler'] if _ef.exists() else {}
+_tf = importlib.util.spec_from_file_location('telaffuz', ROOT / 'scripts' / 'telaffuz.py')
+TELAFFUZ = importlib.util.module_from_spec(_tf); _tf.loader.exec_module(TELAFFUZ)
 
 
 class Quota(Exception):
@@ -151,10 +153,12 @@ def build(story, photos, out, cache, art=None, filler=(), posters=None):
     else:
         est = reserve(sid, text)
         try:
-            r = tts(text)
+            r = tts(TELAFFUZ.for_tts(text))  # telaffuz ipucu (aynı harf sayısı); altyazı asıl metinden
         except Exception:
             settle(sid, est, 0); raise
         settle(sid, est, r.pop('_cost', None)); r['text'] = text
+        assert len(r['alignment']['characters']) == len(text), sid
+        r['alignment']['characters'] = list(text)
         cachef.write_text(json.dumps(r))
     (d / 'anlatim.mp3').write_bytes(base64.b64decode(r['audio_base64']))
     al = r['alignment']; chars, st, en = al['characters'], al['character_start_times_seconds'], al['character_end_times_seconds']

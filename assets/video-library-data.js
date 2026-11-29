@@ -1837,9 +1837,9 @@ window.MERAK_VIDEO_LIBRARY = {
       "topic": "Dinin Temel Gayesi",
       "id": "g8-3-2-ornek-1",
       "sceneCount": 23,
-      "duration": 101.333,
-      "bytes": 6110814,
-      "sha256": "6f05c2b8385c21698c953c6c269d2a359f254610323944d8a69316d26634f1f5",
+      "duration": 102.1,
+      "bytes": 6170676,
+      "sha256": "e2196f2716bdde65101beba58da31e0dee112964a2cd8a63ec9b5c5e1bd06d8f",
       "voice": "ElevenLabs George (eleven_v4_turbo)",
       "format": "single-narrator",
       "visualStyle": "photo",
@@ -1850,7 +1850,7 @@ window.MERAK_VIDEO_LIBRARY = {
         "İmran"
       ],
       "message": "İslam’da canın, aklın, neslin, malın ve dinin korunması temel amaçlar arasında ele alınır.",
-      "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g8-3-2-ornek-1.mp4",
+      "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/0312de8c18bed50f10fa6db6d8b096ff158d4451/kutuphane/g8-3-2-ornek-1.mp4",
       "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/0c2dfe529a4e5846d993fe8b84ed519414bb624b/kutuphane/kapak2/g8-3-2-ornek-1.jpg",
       "captions": "videos/captions/g8-3-2-ornek-1.vtt"
     },

@@ -60,3 +60,8 @@ Türkçe telaffuz, vurgu, ses seviyesi, senkron, altyazı ve geçişler dinlener
 - Karakter adları Kur'an'da geçen isimlerden seçilir; her videonun isim çifti farklıdır (`scripts/assign-quran-names.py`, `videos/isimler.json`). Bir peygamberi anlatan hikâyede çocuk karaktere o peygamberin adı verilmez.
 - Konuyu anlatmayan kalıp cümleler anlatıma girmez (`videos/anlatim-kalip-cumleler.json`).
 - ElevenLabs harcaması için üst sınır 100.000 kredidir (`scripts/build-library-narrator.py --budget`).
+
+## Süre ve telaffuz
+
+- **En uzun süre 3 dakika (Instagram Reels).** İndirilen video sosyal medyada paylaşılabilsin diye hiçbir video 2:58'i geçmez (`MAX_TOTAL = 178`). Instagram'da 3 dakikadan uzun Reels, takip etmeyenlere önerilmez.
+- **Telaffuz.** ElevenLabs'in İngilizce bir kelimeye benzetip yanlış okuduğu Türkçe kelimeler (`can` → "ken") `videos/telaffuz.json` dosyasındaki kurallarla seslendirmeye aynı uzunlukta bir yazımla (`cân`) gönderilir; altyazıda doğru yazım kalır. Yeni bir yanlış okuma fark edilirse kural bu dosyaya eklenir ve yalnız o videolar yeniden seslendirilir.

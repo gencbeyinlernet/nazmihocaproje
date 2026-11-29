@@ -19,6 +19,8 @@ tanımlıysa o kullanılır.
 from PIL import Image
 import argparse, base64, csv, hashlib, json, os, shutil, subprocess, sys, urllib.error, urllib.request, zipfile
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import telaffuz as TELAFFUZ  # noqa: E402  seslendirme telaffuz ipuçları
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / 'flow-hazirlik' / 'gunes-scuti'
@@ -57,7 +59,7 @@ def render_scene(pipe, img_path, count, zoom_in, zoom=0.06):
 
 
 def tts(text, out):
-    body = json.dumps({'text': text, 'model_id': MODEL, 'language_code': 'tr',
+    body = json.dumps({'text': TELAFFUZ.for_tts(text), 'model_id': MODEL, 'language_code': 'tr',
                        'voice_settings': {'stability': 0.5, 'similarity_boost': 0.75}}).encode()
     req = urllib.request.Request(
         f'https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}/with-timestamps?output_format=mp3_44100_128',
@@ -67,7 +69,8 @@ def tts(text, out):
     except urllib.error.HTTPError as e:
         sys.exit(f'ElevenLabs hatası {e.code}: {e.read()[:600].decode(errors="replace")}')
     (out / 'anlatim.mp3').write_bytes(base64.b64decode(r['audio_base64']))
-    (out / '.alignment.json').write_text(json.dumps({'text': text, 'alignment': r['alignment']}, ensure_ascii=False))
+    al = r['alignment']; assert len(al['characters']) == len(text); al['characters'] = list(text)  # altyazı asıl yazımla
+    (out / '.alignment.json').write_text(json.dumps({'text': text, 'alignment': al}, ensure_ascii=False))
 
 
 def main():
