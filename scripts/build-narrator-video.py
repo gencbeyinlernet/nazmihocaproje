@@ -79,9 +79,14 @@ def main():
     ap.add_argument('--images', required=True, type=Path)
     ap.add_argument('--out', required=True, type=Path)
     ap.add_argument('--tts', action='store_true')
+    ap.add_argument('--voice', default=None, help='videos/sesler.json içindeki ses anahtarı (george, matilda ...)')
     ap.add_argument('--site', type=Path, default=SITE, help='Sitedeki video klasörü (anlatim-sahneleri.json burada)')
     a = ap.parse_args()
     SITE = a.site
+    global VOICE_ID, VOICE_NAME
+    if a.voice:
+        v = json.loads((Path(__file__).resolve().parents[1] / 'videos' / 'sesler.json').read_text())['sesler'][a.voice]
+        VOICE_ID, VOICE_NAME = v['id'], v['ad']
     raw = json.loads((SITE / 'anlatim-sahneleri.json').read_text())
     meta = raw.get('meta', {}) if isinstance(raw, dict) else {}
     segs = raw['segments'] if isinstance(raw, dict) else raw

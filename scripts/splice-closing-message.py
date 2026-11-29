@@ -18,12 +18,12 @@ HEAD = 'Bu hikâyenin mesajı: '
 SPLIT = r'(?<=[.!?])(?<!Hz\.)(?<!\d\.)\s+'
 
 
-def tts(text, previous):
+def tts(text, previous, voice_id):
     """Son cümleyi önceki metni bağlam vererek seslendirir (ses tonu kesintisiz kalsın)."""
     for body in ({'previous_text': previous}, {}):
         data = dict({'text': text, 'model_id': lib.nar.MODEL, 'language_code': 'tr',
                      'voice_settings': {'stability': 0.5, 'similarity_boost': 0.75}}, **body)
-        req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{lib.nar.VOICE_ID}/with-timestamps?output_format=mp3_44100_128',
+        req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps?output_format=mp3_44100_128',
                                      data=json.dumps(data).encode(), headers={'Content-Type': 'application/json', 'xi-api-key': 'proxy-injected'})
         try:
             resp = urllib.request.urlopen(req, timeout=300)
@@ -67,12 +67,13 @@ def main():
         cut = (en[k - 2] + st[k]) / 2
         est = lib.reserve(sid + ':mesaj', new_msg)
         try:
-            n = tts(new_msg, text[max(0, k - 600):k].strip())
+            n = tts(lib.TELAFFUZ.for_tts(new_msg), text[max(0, k - 600):k].strip(), lib.VOICES[r.get('voice', lib.VOICE_DEFAULT)]['id'])
         except Exception:
             lib.settle(sid + ':mesaj', est, 0); raise
         lib.settle(sid + ':mesaj', est, n.pop('_cost', None))
         nal = n['alignment']
-        assert ''.join(nal['characters']) == new_msg, sid
+        assert len(nal['characters']) == len(new_msg), sid
+        nal['characters'] = list(new_msg)
         with tempfile.TemporaryDirectory() as td:
             td = Path(td)
             wav(base64.b64decode(r['audio_base64']), td / 'a.wav', cut)
@@ -82,7 +83,7 @@ def main():
                             '-c:a', 'libmp3lame', '-b:a', '128k', '-ar', '44100', str(td / 'c.mp3')], check=True)
             audio = (td / 'c.mp3').read_bytes()
         (d / 'tts.onceki.json').write_text((d / 'tts.json').read_text())
-        new = {'audio_base64': base64.b64encode(audio).decode(), 'text': text[:k] + new_msg,
+        new = {'audio_base64': base64.b64encode(audio).decode(), 'text': text[:k] + new_msg, 'voice': r.get('voice', lib.VOICE_DEFAULT),
                'alignment': {'characters': chars[:k] + nal['characters'],
                              'character_start_times_seconds': st[:k] + [t + cut for t in nal['character_start_times_seconds']],
                              'character_end_times_seconds': en[:k] + [t + cut for t in nal['character_end_times_seconds']]}}

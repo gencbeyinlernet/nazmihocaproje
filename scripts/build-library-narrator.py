@@ -28,6 +28,9 @@ _nf = ROOT / 'videos' / 'isimler.json'
 NAMES = json.loads(_nf.read_text())['hikayeler'] if _nf.exists() else {}
 _ef = ROOT / 'videos' / 'uzun-anlatim.json'
 EXTEND = json.loads(_ef.read_text())['hikayeler'] if _ef.exists() else {}
+_sf = json.loads((ROOT / 'videos' / 'sesler.json').read_text())
+VOICES, VOICE_DEFAULT, VOICE_OF = _sf['sesler'], _sf['varsayilan'], _sf['videolar']
+voice_key = lambda sid: VOICE_OF.get(sid, VOICE_DEFAULT)  # videoya özel ses (videos/sesler.json)
 _tf = importlib.util.spec_from_file_location('telaffuz', ROOT / 'scripts' / 'telaffuz.py')
 TELAFFUZ = importlib.util.module_from_spec(_tf); _tf.loader.exec_module(TELAFFUZ)
 
@@ -76,10 +79,11 @@ def settle(sid, est, actual):
     _ledger(upd)
 
 
-def tts(text):
+def tts(text, voice=None):
+    vid = VOICES[voice or VOICE_DEFAULT]['id']
     body = json.dumps({'text': text, 'model_id': nar.MODEL, 'language_code': 'tr',
                        'voice_settings': {'stability': 0.5, 'similarity_boost': 0.75}}).encode()
-    req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{nar.VOICE_ID}/with-timestamps?output_format=mp3_44100_128',
+    req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{vid}/with-timestamps?output_format=mp3_44100_128',
                                  data=body, headers={'Content-Type': 'application/json', 'xi-api-key': os.environ.get('ELEVENLABS_API_KEY', 'proxy-injected')})
     for attempt in range(4):
         try:
@@ -148,15 +152,16 @@ def build(story, photos, out, cache, art=None, filler=(), posters=None):
         full = segs[:-1] + [dict(segs[-1], text='Bu hikâyenin mesajı: ' + story['core'].strip())]
         if cached_text == ' '.join(x['text'] for x in full):
             segs, text = full, cached_text  # önceki sürümle üretilmiş ses: yeniden kredi harcanmaz
-    if cachef.exists() and json.loads(cachef.read_text())['text'] == text:
+    voice = voice_key(sid)
+    if cachef.exists() and json.loads(cachef.read_text())['text'] == text and json.loads(cachef.read_text()).get('voice', VOICE_DEFAULT) == voice:
         r = json.loads(cachef.read_text())
     else:
         est = reserve(sid, text)
         try:
-            r = tts(TELAFFUZ.for_tts(text))  # telaffuz ipucu (aynı harf sayısı); altyazı asıl metinden
+            r = tts(TELAFFUZ.for_tts(text), voice)  # telaffuz ipucu (aynı harf sayısı); altyazı asıl metinden
         except Exception:
             settle(sid, est, 0); raise
-        settle(sid, est, r.pop('_cost', None)); r['text'] = text
+        settle(sid, est, r.pop('_cost', None)); r['text'] = text; r['voice'] = voice
         assert len(r['alignment']['characters']) == len(text), sid
         r['alignment']['characters'] = list(text)
         cachef.write_text(json.dumps(r))
@@ -219,7 +224,7 @@ def build(story, photos, out, cache, art=None, filler=(), posters=None):
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', '1', '-i', str(video), '-frames:v', '1', '-vf', 'scale=640:-2', str(d / 'kapak.jpg')], check=True)
     row = {'id': sid, 'title': story['title'], 'grade': story.get('grade', ''), 'topic': story.get('topic', ''), 'sceneCount': len(shots),
            'duration': round(total, 3), 'bytes': video.stat().st_size, 'sha256': hashlib.sha256(video.read_bytes()).hexdigest(),
-           'voice': 'ElevenLabs George (eleven_v4_turbo)', 'format': 'single-narrator', 'visualStyle': style or 'photo', 'extended': sid in EXTEND, 'narration': text, 'characters': list(names.values()) or None, 'message': story.get('core', '')}
+           'voice': f"ElevenLabs {VOICES[voice]['ad']} (eleven_v4_turbo)", 'voiceGender': VOICES[voice]['cinsiyet'], 'format': 'single-narrator', 'visualStyle': style or 'photo', 'extended': sid in EXTEND, 'narration': text, 'characters': list(names.values()) or None, 'message': story.get('core', '')}
     (d / 'done.json').write_text(json.dumps(row, ensure_ascii=False, indent=1))
     return row
 
