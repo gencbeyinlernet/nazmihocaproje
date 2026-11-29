@@ -25,17 +25,22 @@ def git(*a, env=None):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--no-push', action='store_true')
     ap.add_argument('--generated', type=Path, help='Videoya özel üretilmiş kapaklar: DIR/<id>.png (öncelikli)')
-    ap.add_argument('--folder', default='kapak2', help='Medya dalındaki klasör (fotoğraf kapaklar: kapak2, geçici tasarım kapaklar: kapak-tasarim)')
+    ap.add_argument('--folder', default='kapak2', help='Medya dalındaki klasör (fotoğraf: kapak2; yeniden üretilen fotoğraf: kapak3; geçici tasarım: kapak-tasarim)')
+    ap.add_argument('--ids', type=Path, help='Yalnız bu dosyadaki video kimlikleri (satır başına bir)')
     a = ap.parse_args()
+    only = set(a.ids.read_text().split()) if a.ids else None
     gen = {p.stem: p for p in a.generated.glob('*.png')} if a.generated else {}
     mpath = ROOT / 'videos' / 'manifest.json'; m = json.loads(mpath.read_text())
     job = json.loads(subprocess.check_output(['node', 'scripts/export-video-jobs.cjs'], cwd=ROOT))
     stories = {s['id']: s for s in job['stories']}
     marker = f'/kutuphane/{a.folder}/'
     # Fotoğraf kapak (kapak2) her şeyin yerini alır; tasarım kapak fotoğraf kapağın yerini almaz.
-    has_photo = lambda v: '/kutuphane/kapak2/' in v.get('poster', '')
+    # Sıra: tasarım < fotoğraf (kapak2) < yeniden üretilmiş fotoğraf (kapak3); alt sıradaki üsttekinin yerini almaz.
+    rank = {'kapak-tasarim': 0, 'kapak2': 1, 'kapak3': 2}
+    cur = lambda v: max([r for f, r in rank.items() if f'/kutuphane/{f}/' in v.get('poster', '')] or [-1])
     todo = [v for v in m['videos'].values() if v.get('format') == 'single-narrator' and v['id'] in gen
-            and marker not in v.get('poster', '') and not (a.folder != 'kapak2' and has_photo(v))]
+            and (only is None or v['id'] in only)
+            and marker not in v.get('poster', '') and rank.get(a.folder, 1) >= cur(v)]
     if not todo:
         print('Yenilenecek kapak yok'); return
     with tempfile.TemporaryDirectory() as td:
