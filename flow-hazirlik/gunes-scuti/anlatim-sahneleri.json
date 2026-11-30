@@ -15,6 +15,11 @@
   "text": "Yani Güneş, Dünya'daki yaşamın temel enerji kaynaklarından biridir."
  },
  {
+  "image": "yeni-g1.png",
+  "chapter": "Güneş ve yaşam",
+  "text": "Bu konuyu akıl, vicdan ve bilimsel verilerle birlikte inceleyelim."
+ },
+ {
   "sourceScene": 11,
   "chapter": "Güneş'in büyüklüğü",
   "text": "Güneş'in hacmine, yaklaşık bir milyon üç yüz bin Dünya sığar."
@@ -95,6 +100,11 @@
   "text": "Güneş ışığı ise aynı yolu yaklaşık sekiz dakika yirmi saniyede alır."
  },
  {
+  "image": "yeni-g2.png",
+  "chapter": "Bir uzaklık düşünelim",
+  "text": "Bu ışık atmosferden süzülerek bize ulaşır; ısıtır, aydınlatır ve canlılara hayat verir."
+ },
+ {
   "sourceScene": 43,
   "chapter": "Soba benzetmesi",
   "text": "Bir sobaya yaklaştıkça ısınırız; çok yaklaşırsak yanarız."
@@ -120,6 +130,11 @@
   "text": "Çünkü içe çeken kütleçekimi, dışa iten basınçla dengededir."
  },
  {
+  "image": "yeni-g3.png",
+  "chapter": "Güneş neden dengede",
+  "text": "Bu dev ateş topu dağılmadan, sönmeden milyarlarca yıldır canlıların hizmetindedir."
+ },
+ {
   "sourceScene": 54,
   "chapter": "Yaratılış üzerine düşünme",
   "text": "İnanan insan, bu dengede ve yaşamı taşıyan ışıkta Allah'ın yaratışını görür, şükreder."
@@ -140,8 +155,8 @@
   "text": "Bunlar yaklaşık hacim oranlarıdır; kütle değildir ve ölçümler değişebilir."
  },
  {
-  "sourceScene": 74,
   "chapter": "Keşfin sonunda",
-  "text": "İslam inancında bu düzen, Allah'ın ilmini ve kudretini düşündürür. Merak etmeye devam et."
+  "text": "İslam inancında bu düzen, Allah'ın ilmini ve kudretini düşündürür. Merak etmeye devam et.",
+  "image": "yeni-g29.png"
  }
 ]

@@ -14,7 +14,7 @@
    "text": "Cansız elementler, tesadüfen bir araya gelip bir aspirin yapabilir mi?"
   },
   {
-   "image": "02.png",
+   "image": "yeni-a02.png",
    "chapter": "Düşünce deneyi",
    "text": "Bir öğretmen, öğrencilerine ilginç bir hikâye anlatır."
   },
@@ -34,7 +34,7 @@
    "text": "Ve dökülen maddeler, kendiliğinden aspirine dönüşür. Öyle mi?"
   },
   {
-   "image": "06.png",
+   "image": "yeni-a06.png",
    "chapter": "Öğrencilerin itirazı",
    "text": "Öğrenciler gülerek itiraz eder: Hocam, böyle bir şey olur mu?"
   },
@@ -54,6 +54,11 @@
    "text": "Gözlem yapılır, deneyler tekrarlanır, sonuçlar dikkatle incelenir."
   },
   {
+   "image": "yeni-a1.png",
+   "chapter": "İlaç nasıl yapılır?",
+   "text": "Bilim insanları sonuçlarını paylaşır ve birbirlerinin çalışmalarını dikkatle kontrol eder."
+  },
+  {
    "image": "09.png",
    "chapter": "Aspirinin hikâyesi",
    "text": "İnsanlar binlerce yıl önce söğüt kabuğunu ağrıya karşı kullandı."
@@ -62,6 +67,11 @@
    "image": "18.png",
    "chapter": "Aspirinin hikâyesi",
    "text": "On dokuzuncu yüzyılın sonunda kimyagerler, bu maddeyi daha güvenli hâle getirmek için çalıştı."
+  },
+  {
+   "image": "yeni-a2.png",
+   "chapter": "Aspirinin hikâyesi",
+   "text": "Bin sekiz yüz doksan yedide aspirinin etken maddesi, asetilsalisilik asit, saf biçimde elde edildi."
   },
   {
    "image": "17.png",
@@ -79,7 +89,12 @@
    "text": "Doğru maddeler; doğru oranda, doğru sıcaklıkta ve doğru sürede bir araya getirilir."
   },
   {
-   "image": "11.png",
+   "image": "yeni-a3.png",
+   "chapter": "Aspirinin hikâyesi",
+   "text": "Her adım ölçülür ve kaydedilir; deney tekrarlandığında aynı sonuç alınmalıdır."
+  },
+  {
+   "image": "yeni-a15.png",
    "chapter": "Sorgulayan öğrenciler",
    "text": "Öğretmen gülümser: Aferin! Sizi sorgulayan insanlar olarak görmek istedim."
   },
@@ -94,9 +109,19 @@
    "text": "Yeni bir ilaç, insanlara sunulmadan önce yıllar süren testlerden geçer."
   },
   {
+   "image": "yeni-a4.png",
+   "chapter": "Bilgi ve emek",
+   "text": "Gönüllülerle yapılan çalışmalarda fayda ve yan etkiler ölçülür; süreç çoğu zaman on yıldan uzun sürer."
+  },
+  {
    "image": "23.png",
    "chapter": "Bilgi ve emek",
    "text": "Aspirin de her ilaç gibi, doktor ya da eczacı önerisiyle kullanılmalıdır."
+  },
+  {
+   "image": "yeni-a5.png",
+   "chapter": "Bilgi ve emek",
+   "text": "Bir dahaki sefere bir ilaç aldığınızda, arkasındaki bilgiyi ve emeği düşünün."
   },
   {
    "image": "13.png",
@@ -122,6 +147,11 @@
    "image": "21.png",
    "chapter": "Ya insan?",
    "text": "Kalbimiz, biz farkında olmadan, günde yaklaşık yüz bin kez atar."
+  },
+  {
+   "image": "yeni-a6.png",
+   "chapter": "Ya insan?",
+   "text": "Akciğerlerimiz günde on bin litreden fazla hava solur; böbreklerimiz kanımızı günde defalarca süzer."
   },
   {
    "image": "15.png",
