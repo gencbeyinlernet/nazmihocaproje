@@ -22,7 +22,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Evrende canlılar ve çevreleri arasında çeşitli ilişkiler, ölçü ve düzen gözlemlenir. İslam inancı bu gözlemler üzerinde düşünmeyi, Allah’ın yaratmasıyla ilişki kurmayı öğütler.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/81574eb0e5f4093b661378ab834618e92f5d1e2f/kutuphane/g5-1-1-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/91ba267ceb712b058a497f86f6d2a944af7bdad7/kutuphane/kapak2/g5-1-1-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-1-1-ornek-1.jpg",
       "captions": "videos/captions/g5-1-1-ornek-1.vtt"
     },
     {
@@ -44,7 +44,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Evrende canlılar ve çevreleri arasında çeşitli ilişkiler, ölçü ve düzen gözlemlenir. İslam inancı bu gözlemler üzerinde düşünmeyi, Allah’ın yaratmasıyla ilişki kurmayı öğütler.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-1-1-ornek-2.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-1-1-ornek-2.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-1-1-ornek-2.jpg",
       "captions": "videos/captions/g5-1-1-ornek-2.vtt"
     },
     {
@@ -67,7 +67,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Evrende canlılar ve çevreleri arasında çeşitli ilişkiler, ölçü ve düzen gözlemlenir. İslam inancı bu gözlemler üzerinde düşünmeyi, Allah’ın yaratmasıyla ilişki kurmayı öğütler.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/2f8a83ad532cacd5c38838e505e692df5343bc54/kutuphane/g5-1-1-ornek-3.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-1-1-ornek-3.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-1-1-ornek-3.jpg",
       "captions": "videos/captions/g5-1-1-ornek-3.vtt"
     },
     {
@@ -90,7 +90,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "İslam inancında Allah vardır ve birdir. Allah’ın birliğine inanmak tevhit kavramıyla ifade edilir. Evrendeki varlıklar ve düzen üzerine düşünmek, bu konuya ilişkin sorular sormaya yardımcı olur.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/81574eb0e5f4093b661378ab834618e92f5d1e2f/kutuphane/g5-1-2-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/91ba267ceb712b058a497f86f6d2a944af7bdad7/kutuphane/kapak2/g5-1-2-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-1-2-ornek-1.jpg",
       "captions": "videos/captions/g5-1-2-ornek-1.vtt"
     },
     {
@@ -134,7 +134,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Rahman ve Rahîm, Allah’ın merhametini anlatan güzel isimlerindendir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-1-3-1-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-1-3-1-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-1-3-1-ornek-1.jpg",
       "captions": "videos/captions/g5-1-3-1-ornek-1.vtt"
     },
     {
@@ -156,7 +156,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Alîm, Allah’ın her şeyi bildiğini ifade eder.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-1-3-2-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-1-3-2-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-1-3-2-ornek-1.jpg",
       "captions": "videos/captions/g5-1-3-2-ornek-1.vtt"
     },
     {
@@ -178,7 +178,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Semi, Allah’ın her şeyi işitmesini; Basir ise her şeyi görmesini anlatır.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-1-3-3-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-1-3-3-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-1-3-3-ornek-1.jpg",
       "captions": "videos/captions/g5-1-3-3-ornek-1.vtt"
     },
     {
@@ -200,7 +200,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Kadir, Allah’ın her şeye gücünün yettiğini ifade eden isimlerindendir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-1-3-4-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-1-3-4-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-1-3-4-ornek-1.jpg",
       "captions": "videos/captions/g5-1-3-4-ornek-1.vtt"
     },
     {
@@ -267,7 +267,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Namaz, İslam’da Allah’a yönelmeyi ve kulluk bilincini canlı tutmayı sağlayan bir ibadettir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-2-1-ornek-2.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-2-1-ornek-2.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-2-1-ornek-2.jpg",
       "captions": "videos/captions/g5-2-1-ornek-2.vtt"
     },
     {
@@ -289,7 +289,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Farz, vacip ve nafile namazlar, ders kitabında ele alınan namaz çeşitleridir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-2-1-1-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-2-1-1-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-2-1-1-ornek-1.jpg",
       "captions": "videos/captions/g5-2-1-1-ornek-1.vtt"
     },
     {
@@ -311,7 +311,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Namazın belirli şartları ve birbiriyle bağlantılı uygulama sırası vardır.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-2-2-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-2-2-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-2-2-ornek-1.jpg",
       "captions": "videos/captions/g5-2-2-ornek-1.vtt"
     },
     {
@@ -355,7 +355,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "İftitah tekbiri, kıyam, kıraat, rükû, secde ve son oturuş namazın kılınışındaki temel unsurlardandır.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-2-2-2-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-2-2-2-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-2-2-2-ornek-1.jpg",
       "captions": "videos/captions/g5-2-2-2-ornek-1.vtt"
     },
     {
@@ -377,7 +377,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Namaz, düzenli zaman bilinci ve sorumluluk geliştirmeye katkıda bulunabilir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-2-3-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-2-3-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-2-3-ornek-1.jpg",
       "captions": "videos/captions/g5-2-3-ornek-1.vtt"
     },
     {
@@ -399,7 +399,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Tahiyyat duasında Allah’a yöneliş, esenlik dileği ve iman ifadesi yer alır.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-2-4-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-2-4-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-2-4-ornek-1.jpg",
       "captions": "videos/captions/g5-2-4-ornek-1.vtt"
     },
     {
@@ -421,7 +421,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Kur’an-ı Kerim surelerden, sureler de ayetlerden oluşur; cüzler okumayı bölümlendirmeye yardımcı olur.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-3-1-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-3-1-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-3-1-ornek-1.jpg",
       "captions": "videos/captions/g5-3-1-ornek-1.vtt"
     },
     {
@@ -443,7 +443,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Kur’an-ı Kerim surelerden, sureler de ayetlerden oluşur; cüzler okumayı bölümlendirmeye yardımcı olur.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-3-1-ornek-2.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-3-1-ornek-2.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-3-1-ornek-2.jpg",
       "captions": "videos/captions/g5-3-1-ornek-2.vtt"
     },
     {
@@ -466,7 +466,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Kur’an, İslam inancında Allah’ın vahyi ve insanlara yol gösteren kitaptır.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/81574eb0e5f4093b661378ab834618e92f5d1e2f/kutuphane/g5-3-2-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/91ba267ceb712b058a497f86f6d2a944af7bdad7/kutuphane/kapak2/g5-3-2-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-3-2-ornek-1.jpg",
       "captions": "videos/captions/g5-3-2-ornek-1.vtt"
     },
     {
@@ -488,7 +488,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "İnanç, ibadet, ahlak, sosyal hayat ve kıssalar Kur’an’ın temel konu alanları arasında ele alınır.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-3-3-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-3-3-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-3-3-ornek-1.jpg",
       "captions": "videos/captions/g5-3-3-ornek-1.vtt"
     },
     {
@@ -510,7 +510,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Kur’an’ın inançla ilgili mesajları Allah’a iman ve insanın hayatına anlam vermesiyle ilişkilidir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-3-3-1-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-3-3-1-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-3-3-1-ornek-1.jpg",
       "captions": "videos/captions/g5-3-3-1-ornek-1.vtt"
     },
     {
@@ -532,7 +532,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Kur’an’da ibadet, Allah’a yöneliş ve sorumluluk bilinciyle birlikte ele alınır.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-3-3-2-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-3-3-2-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-3-3-2-ornek-1.jpg",
       "captions": "videos/captions/g5-3-3-2-ornek-1.vtt"
     },
     {
@@ -554,7 +554,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Kur’an’ın ahlakla ilgili mesajları doğruluk, adalet ve iyi davranışları önemser.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-3-3-3-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-3-3-3-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-3-3-3-ornek-1.jpg",
       "captions": "videos/captions/g5-3-3-3-ornek-1.vtt"
     },
     {
@@ -576,7 +576,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Sosyal hayatla ilgili dinî öğütler, haklara saygı ve yardımlaşma gibi konuları kapsar.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-3-3-4-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-3-3-4-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-3-3-4-ornek-1.jpg",
       "captions": "videos/captions/g5-3-3-4-ornek-1.vtt"
     },
     {
@@ -598,7 +598,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Kur’an’daki kıssalar geçmişten örneklerle insanlara öğüt ve düşünme imkânı sunar.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-3-3-5-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-3-3-5-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-3-3-5-ornek-1.jpg",
       "captions": "videos/captions/g5-3-3-5-ornek-1.vtt"
     },
     {
@@ -620,7 +620,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Kevser suresi, Allah’ın lütfu karşısında şükür ve ibadet bilincini hatırlatır.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-3-4-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-3-4-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-3-4-ornek-1.jpg",
       "captions": "videos/captions/g5-3-4-ornek-1.vtt"
     },
     {
@@ -643,7 +643,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Peygamberler Allah’ın mesajlarını iletir ve yaşayışlarıyla insanlara örnek olurlar.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/81574eb0e5f4093b661378ab834618e92f5d1e2f/kutuphane/g5-4-1-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/91ba267ceb712b058a497f86f6d2a944af7bdad7/kutuphane/kapak2/g5-4-1-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-4-1-ornek-1.jpg",
       "captions": "videos/captions/g5-4-1-ornek-1.vtt"
     },
     {
@@ -665,7 +665,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Peygamberler Allah’ın mesajlarını iletir ve yaşayışlarıyla insanlara örnek olurlar.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-4-1-ornek-2.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-4-1-ornek-2.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-4-1-ornek-2.jpg",
       "captions": "videos/captions/g5-4-1-ornek-2.vtt"
     },
     {
@@ -687,7 +687,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Peygamber kıssalarını öğrenirken güvenilir kaynağa bağlı kalmak önemlidir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-4-2-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-4-2-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-4-2-ornek-1.jpg",
       "captions": "videos/captions/g5-4-2-ornek-1.vtt"
     },
     {
@@ -710,7 +710,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Hz. Nuh kıssasında sabır, Allah’a güven ve çağrısını kararlılıkla sürdürme gibi mesajlar bulunur.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/e3dfbe7a8ea453cde4e72d4bdaa1e76e0bb947af/kutuphane/g5-4-2-1-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-4-2-1-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-4-2-1-ornek-1.jpg",
       "captions": "videos/captions/g5-4-2-1-ornek-1.vtt"
     },
     {
@@ -733,7 +733,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Hz. İbrahim kıssaları Allah’ın birliği ve inanç üzerine düşünmeyle ilgili mesajlar içerir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/e3dfbe7a8ea453cde4e72d4bdaa1e76e0bb947af/kutuphane/g5-4-2-2-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-4-2-2-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-4-2-2-ornek-1.jpg",
       "captions": "videos/captions/g5-4-2-2-ornek-1.vtt"
     },
     {
@@ -756,7 +756,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Hz. Musa kıssasında haksızlık karşısında mücadele ve Allah’a güven gibi mesajlar yer alır.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/e3dfbe7a8ea453cde4e72d4bdaa1e76e0bb947af/kutuphane/g5-4-2-3-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-4-2-3-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-4-2-3-ornek-1.jpg",
       "captions": "videos/captions/g5-4-2-3-ornek-1.vtt"
     },
     {
@@ -779,7 +779,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "İslam inancında Hz. İsa Allah’ın peygamberlerinden biridir; kıssaları önemli öğütler taşır.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/e3dfbe7a8ea453cde4e72d4bdaa1e76e0bb947af/kutuphane/g5-4-2-4-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-4-2-4-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-4-2-4-ornek-1.jpg",
       "captions": "videos/captions/g5-4-2-4-ornek-1.vtt"
     },
     {
@@ -801,7 +801,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Peygamber kıssalarında tevhit, doğruluk, sabır ve sorumluluk gibi ortak mesajlar bulunabilir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-4-2-5-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-4-2-5-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-4-2-5-ornek-1.jpg",
       "captions": "videos/captions/g5-4-2-5-ornek-1.vtt"
     },
     {
@@ -823,7 +823,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Kureyş suresi, verilen imkânları fark etmeyi ve Allah’a kulluğu hatırlatan mesajlar taşır.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-4-3-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-4-3-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-4-3-ornek-1.jpg",
       "captions": "videos/captions/g5-4-3-ornek-1.vtt"
     },
     {
@@ -845,7 +845,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Dinî ihtiyaçlar ve değerler, cami, çeşme ve benzeri mimari eserlerin oluşumunu etkileyebilir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-5-1-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-5-1-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-5-1-ornek-1.jpg",
       "captions": "videos/captions/g5-5-1-ornek-1.vtt"
     },
     {
@@ -867,7 +867,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Dinî ihtiyaçlar ve değerler, cami, çeşme ve benzeri mimari eserlerin oluşumunu etkileyebilir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-5-1-ornek-2.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-5-1-ornek-2.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-5-1-ornek-2.jpg",
       "captions": "videos/captions/g5-5-1-ornek-2.vtt"
     },
     {
@@ -889,7 +889,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Camilerin bölümleri farklı işlevler taşır; bu bölümler doğru adları ve kullanımlarıyla öğrenilir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-5-2-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-5-2-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-5-2-ornek-1.jpg",
       "captions": "videos/captions/g5-5-2-ornek-1.vtt"
     },
     {
@@ -911,7 +911,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Kültürümüzdeki camiler farklı dönemlerin, çevrelerin ve mimari anlayışların izlerini taşıyabilir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/d0ad37827f37d20efa1c72513f6c39f2368a7551/kutuphane/g5-5-3-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7d8711bc8508f77d4b0f010951a80e3058854da1/kutuphane/kapak2/g5-5-3-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/028ec6fdbfcf51585500687e227ec07a3b733a51/kutuphane/kapak3/g5-5-3-ornek-1.jpg",
       "captions": "videos/captions/g5-5-3-ornek-1.vtt"
     },
     {
