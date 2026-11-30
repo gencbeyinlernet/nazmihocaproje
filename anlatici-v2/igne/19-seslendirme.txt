@@ -1,1 +1,1 @@
-Dağlar, denizler, bitkiler, hayvanlar ve insanlar elementlerden oluşur.
+Su ise element değildir; hidrojen ve oksijenin birleşmesiyle oluşur.

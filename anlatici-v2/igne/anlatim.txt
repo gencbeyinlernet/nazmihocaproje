@@ -32,7 +32,11 @@ Duvar, bilgisi ve emeği olan bir ustanın eseridir.
 
 Bilinen yüz on sekiz element vardır. Demir, altın ve gümüş bunlardan bazılarıdır.
 
+Element, aynı cins atomlardan oluşan ve daha basit maddelere ayrılamayan saf maddedir.
+
 Su ise element değildir; hidrojen ve oksijenin birleşmesiyle oluşur.
+
+Su elektrikle ayrıştırılınca, yani elektrolizle, yeniden hidrojen ve oksijen elde edilir.
 
 Dağlar, denizler, bitkiler, hayvanlar ve insanlar elementlerden oluşur.
 
