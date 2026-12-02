@@ -4345,7 +4345,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Tasavvufi yorumlar tarihî çevreleri, kavramları ve uygulamalarıyla çeşitlilik gösterebilir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/81574eb0e5f4093b661378ab834618e92f5d1e2f/kutuphane/g12-3-3-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/g12-3-3-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/g12-3-3-ornek-1.jpg",
       "captions": "videos/captions/g12-3-3-ornek-1.vtt"
     },
     {
@@ -4367,7 +4367,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Hucurat suresinin ilgili ayeti, kardeşlik ve ilişkileri düzeltme sorumluluğu bağlamında ele alınır.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/81574eb0e5f4093b661378ab834618e92f5d1e2f/kutuphane/g12-3-4-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/g12-3-4-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/g12-3-4-ornek-1.jpg",
       "captions": "videos/captions/g12-3-4-ornek-1.vtt"
     },
     {
@@ -4390,7 +4390,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Güncel dinî meseleler güvenilir kaynak, uzmanlık, bağlam ve temel ilkeler gözetilerek değerlendirilmelidir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/a383a5545224df23795dc2302b0ec8bce6041156/kutuphane/g12-4-1-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/g12-4-1-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/g12-4-1-ornek-1.jpg",
       "captions": "videos/captions/g12-4-1-ornek-1.vtt"
     },
     {
@@ -4412,7 +4412,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Güncel dinî meseleler güvenilir kaynak, uzmanlık, bağlam ve temel ilkeler gözetilerek değerlendirilmelidir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/81574eb0e5f4093b661378ab834618e92f5d1e2f/kutuphane/g12-4-1-ornek-2.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/g12-4-1-ornek-2.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/g12-4-1-ornek-2.jpg",
       "captions": "videos/captions/g12-4-1-ornek-2.vtt"
     },
     {
@@ -4434,7 +4434,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "İktisadi ilişkilerde dürüstlük, rıza, hakların korunması ve haksız kazançtan kaçınma önemlidir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/81574eb0e5f4093b661378ab834618e92f5d1e2f/kutuphane/g12-4-2-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/g12-4-2-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/g12-4-2-ornek-1.jpg",
       "captions": "videos/captions/g12-4-2-ornek-1.vtt"
     },
     {
@@ -4456,7 +4456,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Gıda ve bağımlılıkla ilgili meselelerde sağlığın korunması, güvenilir bilgi ve uzman desteği önemlidir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/81574eb0e5f4093b661378ab834618e92f5d1e2f/kutuphane/g12-4-3-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/g12-4-3-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/g12-4-3-ornek-1.jpg",
       "captions": "videos/captions/g12-4-3-ornek-1.vtt"
     },
     {
@@ -4478,7 +4478,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Sağlık ve tıpla ilgili dinî meselelerde hayatın korunması, uzmanlık ve durumun özellikleri dikkate alınır.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/81574eb0e5f4093b661378ab834618e92f5d1e2f/kutuphane/g12-4-4-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/g12-4-4-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/g12-4-4-ornek-1.jpg",
       "captions": "videos/captions/g12-4-4-ornek-1.vtt"
     },
     {
@@ -4500,7 +4500,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Enam suresinin ilgili ayetleri sorumluluk, haklar ve temel ahlaki ilkeler bağlamında ele alınır.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/81574eb0e5f4093b661378ab834618e92f5d1e2f/kutuphane/g12-4-5-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/g12-4-5-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/g12-4-5-ornek-1.jpg",
       "captions": "videos/captions/g12-4-5-ornek-1.vtt"
     },
     {
@@ -4522,7 +4522,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Hinduizm, tarihî gelişimi ve inanç ile uygulama çeşitliliğiyle birlikte incelenmesi gereken bir gelenektir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/81574eb0e5f4093b661378ab834618e92f5d1e2f/kutuphane/g12-5-1-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/g12-5-1-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/g12-5-1-ornek-1.jpg",
       "captions": "videos/captions/g12-5-1-ornek-1.vtt"
     },
     {
@@ -4544,7 +4544,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Hinduizm, tarihî gelişimi ve inanç ile uygulama çeşitliliğiyle birlikte incelenmesi gereken bir gelenektir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/81574eb0e5f4093b661378ab834618e92f5d1e2f/kutuphane/g12-5-1-ornek-2.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/g12-5-1-ornek-2.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/g12-5-1-ornek-2.jpg",
       "captions": "videos/captions/g12-5-1-ornek-2.vtt"
     },
     {
@@ -4566,7 +4566,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Budizm tarihî kökenleri, temel kavramları ve farklı yorumlarıyla incelenir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/81574eb0e5f4093b661378ab834618e92f5d1e2f/kutuphane/g12-5-2-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/g12-5-2-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/g12-5-2-ornek-1.jpg",
       "captions": "videos/captions/g12-5-2-ornek-1.vtt"
     },
     {
@@ -4588,7 +4588,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Konfüçyanizm, insan ilişkileri, ahlaki gelişim ve toplumsal düzenle ilgili öğretileriyle ele alınır.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/81574eb0e5f4093b661378ab834618e92f5d1e2f/kutuphane/g12-5-3-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/g12-5-3-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/g12-5-3-ornek-1.jpg",
       "captions": "videos/captions/g12-5-3-ornek-1.vtt"
     },
     {
@@ -4610,7 +4610,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "Taoizm, tarihî bağlamı ve Tao gibi temel kavramlarıyla incelenen bir düşünce ve din geleneğidir.",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/81574eb0e5f4093b661378ab834618e92f5d1e2f/kutuphane/g12-5-4-ornek-1.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/g12-5-4-ornek-1.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/g12-5-4-ornek-1.jpg",
       "captions": "videos/captions/g12-5-4-ornek-1.vtt"
     },
     {
@@ -4632,7 +4632,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7f24055a10d3a3324a8973e4c4a7ab646e363a47/kutuphane/ortak-ilk-soru.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/ortak-ilk-soru.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/ortak-ilk-soru.jpg",
       "captions": "videos/captions/ortak-ilk-soru.vtt"
     },
     {
@@ -4653,7 +4653,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7f24055a10d3a3324a8973e4c4a7ab646e363a47/kutuphane/ortak-saray.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/ortak-saray.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/ortak-saray.jpg",
       "captions": "videos/captions/ortak-saray.vtt"
     },
     {
@@ -4670,7 +4670,7 @@ window.MERAK_VIDEO_LIBRARY = {
       "visualStyle": "photo",
       "message": "",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/8581d90a19bf8e67ced04262f0ebc25b96d0f56b/kutuphane/ortak-amac.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/ortak-amac.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/ortak-amac.jpg",
       "captions": "videos/captions/ortak-amac.vtt"
     },
     {
@@ -4687,7 +4687,7 @@ window.MERAK_VIDEO_LIBRARY = {
       "visualStyle": "photo",
       "message": "",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/8581d90a19bf8e67ced04262f0ebc25b96d0f56b/kutuphane/ortak-mesaj.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/ortak-mesaj.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/ortak-mesaj.jpg",
       "captions": "videos/captions/ortak-mesaj.vtt"
     },
     {
@@ -4704,7 +4704,7 @@ window.MERAK_VIDEO_LIBRARY = {
       "visualStyle": "photo",
       "message": "",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/8581d90a19bf8e67ced04262f0ebc25b96d0f56b/kutuphane/ortak-dunya.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/ortak-dunya.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/ortak-dunya.jpg",
       "captions": "videos/captions/ortak-dunya.vtt"
     },
     {
@@ -4721,7 +4721,7 @@ window.MERAK_VIDEO_LIBRARY = {
       "visualStyle": "photo",
       "message": "",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/8581d90a19bf8e67ced04262f0ebc25b96d0f56b/kutuphane/ortak-duzen.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/ortak-duzen.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/ortak-duzen.jpg",
       "captions": "videos/captions/ortak-duzen.vtt"
     },
     {
@@ -4742,7 +4742,7 @@ window.MERAK_VIDEO_LIBRARY = {
       ],
       "message": "",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/7f24055a10d3a3324a8973e4c4a7ab646e363a47/kutuphane/ortak-robot.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/ortak-robot.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/ortak-robot.jpg",
       "captions": "videos/captions/ortak-robot.vtt"
     },
     {
@@ -4759,7 +4759,7 @@ window.MERAK_VIDEO_LIBRARY = {
       "visualStyle": "photo",
       "message": "",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/8581d90a19bf8e67ced04262f0ebc25b96d0f56b/kutuphane/ortak-baglanti.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/ortak-baglanti.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/ortak-baglanti.jpg",
       "captions": "videos/captions/ortak-baglanti.vtt"
     },
     {
@@ -4776,7 +4776,7 @@ window.MERAK_VIDEO_LIBRARY = {
       "visualStyle": "photo",
       "message": "",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/8581d90a19bf8e67ced04262f0ebc25b96d0f56b/kutuphane/ikinci-igne.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/ikinci-igne.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/ikinci-igne.jpg",
       "captions": "videos/captions/ikinci-igne.vtt"
     },
     {
@@ -4793,7 +4793,7 @@ window.MERAK_VIDEO_LIBRARY = {
       "visualStyle": "photo",
       "message": "",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/8581d90a19bf8e67ced04262f0ebc25b96d0f56b/kutuphane/ikinci-tren.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/ikinci-tren.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/ikinci-tren.jpg",
       "captions": "videos/captions/ikinci-tren.vtt"
     },
     {
@@ -4810,7 +4810,7 @@ window.MERAK_VIDEO_LIBRARY = {
       "visualStyle": "photo",
       "message": "",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/8581d90a19bf8e67ced04262f0ebc25b96d0f56b/kutuphane/ikinci-nar.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/ikinci-nar.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/ikinci-nar.jpg",
       "captions": "videos/captions/ikinci-nar.vtt"
     },
     {
@@ -4827,7 +4827,7 @@ window.MERAK_VIDEO_LIBRARY = {
       "visualStyle": "photo",
       "message": "",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/8581d90a19bf8e67ced04262f0ebc25b96d0f56b/kutuphane/ikinci-yaratilis.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/ikinci-yaratilis.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/ikinci-yaratilis.jpg",
       "captions": "videos/captions/ikinci-yaratilis.vtt"
     },
     {
@@ -4844,7 +4844,7 @@ window.MERAK_VIDEO_LIBRARY = {
       "visualStyle": "photo",
       "message": "",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/8581d90a19bf8e67ced04262f0ebc25b96d0f56b/kutuphane/universite-akil-ve-inanc.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/universite-akil-ve-inanc.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/universite-akil-ve-inanc.jpg",
       "captions": "videos/captions/universite-akil-ve-inanc.vtt"
     },
     {
@@ -4861,7 +4861,7 @@ window.MERAK_VIDEO_LIBRARY = {
       "visualStyle": "photo",
       "message": "",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/8581d90a19bf8e67ced04262f0ebc25b96d0f56b/kutuphane/universite-ahlaki-karar.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/universite-ahlaki-karar.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/universite-ahlaki-karar.jpg",
       "captions": "videos/captions/universite-ahlaki-karar.vtt"
     },
     {
@@ -4878,7 +4878,7 @@ window.MERAK_VIDEO_LIBRARY = {
       "visualStyle": "photo",
       "message": "",
       "src": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/8581d90a19bf8e67ced04262f0ebc25b96d0f56b/kutuphane/universite-metin-ve-yorum.mp4",
-      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/60571741cc37a9bf96a2662aa16c8ad3a6faf295/kutuphane/kapak-tasarim/universite-metin-ve-yorum.jpg",
+      "poster": "https://raw.githubusercontent.com/gencbeyinlernet/nazmihocaproje/9a710f9664c44a7e4a297460818dbf9305d8d7b7/kutuphane/kapak2/universite-metin-ve-yorum.jpg",
       "captions": "videos/captions/universite-metin-ve-yorum.vtt"
     }
   ]
