@@ -24,7 +24,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--out', type=Path, required=True)
     ap.add_argument('--no-push', action='store_true')
+    ap.add_argument('--only', default='', help='virgülle ayrılmış kimlikler; klasördeki diğer (eski) videolar yayınlanmaz')
     a = ap.parse_args()
+    only = {x for x in a.only.split(',') if x}
     manifest_path = ROOT / 'videos' / 'manifest.json'
     m = json.loads(manifest_path.read_text())
     done = {}
@@ -32,6 +34,8 @@ def main():
         f = d / 'done.json'
         if f.exists():
             row = json.loads(f.read_text())
+            if only and row['id'] not in only:
+                continue
             cur = m['videos'].get(row['id'])
             if cur and cur.get('sha256') == row['sha256']:
                 continue  # zaten yayında
