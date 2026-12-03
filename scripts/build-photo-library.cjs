@@ -17,6 +17,8 @@ const atlases={
  daily:[1672,941,836,444,['planning','health','family','sport'],['Masa başında zamanını planlayan bir öğrenci','Doktoruyla görüşen bir genç ve ebeveyni','Büyüklerini dinleyen aile üyeleri','Okul bahçesinde birlikte basketbol oynayan öğrenciler']]
 };
 const photos={};for(const [name,[w,h,sx,sy,keys,alts]]of Object.entries(atlases))keys.forEach((key,i)=>{const x=i%2?sx:0,y=i>1?sy:0;photos[key]={src:`assets/photos/${name}.webp`,width:w,height:h,rect:[x+2,y+2,(i%2?w-sx:sx)-4,(i>1?h-sy:sy)-4],alt:alts[i]};});
+// Öğrenci görünen kareler: en az bir başörtülü kız öğrenciyle yeniden üretilen tek kare dosyalar (assets/photos/ogrenci/).
+for(const key of Object.keys(photos))if(fs.existsSync(`assets/photos/ogrenci/${key}.webp`))Object.assign(photos[key],{src:`assets/photos/ogrenci/${key}.webp`,width:1536,height:864,rect:[0,0,1536,864]});
 const themes=[
  [/yahud/,'synagogue books discussion'],[/hristiyan/,'church books discussion'],[/hindu/,'hindu-temple books discussion'],[/budiz/,'stupa books discussion'],[/konfuc|taoizm/,'books discussion seminar'],
  [/dogdugu cevre|cocuklugu|genclik yillari/,'desert-town desert-path books'],[/peygamber|hz\.|kissa|vahiy|elcileri/,'quran books desert-path'],

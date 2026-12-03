@@ -4,6 +4,10 @@ Aktif hikâyelerin simge veya çizim gösteren sahneleri, fotoğraf gerçekliği
 
 Görseller OpenAI görsel üretim aracıyla bu çalışma için üretilmiştir. **Gerçek çekim veya tarihî olay belgesi değildir.** Kişiler kurgusaldır; benzer konularda aynı kare yeniden kullanılır. Her hikâye için ayrı bir oyuncu kadrosu veya her repliğe özel çekim yapıldığı iddia edilmez. Allah veya peygamber tasviri kullanılmaz. İbadet mekânları temsilidir; gerçek bir binanın mimari belgesi olarak değerlendirilmemelidir. Eski çizim dosyaları önceki üretim taslağı olarak korunur; aktif öğrenci oynatıcısı yeni görselleri gösterir.
 
+## Başörtülü öğrenci güncellemesi · 3 Aralık 2026
+
+Öğrenci görünen 16 kare (garden, classroom, library-study, reconcile, help-neighbour, return-notebook, plant-tree, clean-stream, palace-guide, robot, reflect, discussion, health, family, sport, iftar) yeniden üretildi. Her karede en az bir kız öğrenci başörtülü ve İslami usule uygun giyimlidir; görsellerde yazı yoktur. Bu kareler `assets/photos/ogrenci/` altında tek dosya olarak durur (1536×864). Kapanış mesajı sahnesi `reflect` karesini kullandığı için her videonun son karesi de bu kurala uyar.
+
 ## Eşleştirme ve doğrulama
 
 - `assets/photo-data.js`: her görselin açıklaması, dosyası, görüntülenecek alanı ve sahne eşleştirmesi.

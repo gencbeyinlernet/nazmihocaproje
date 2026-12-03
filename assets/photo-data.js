@@ -1,18 +1,18 @@
 'use strict';
 // Photorealistic illustrations, not documentary photographs. See PHOTOREAL-GORSELLER.md.
 window.MERAK_PHOTOS = {
-  "version": "2026-10-28-photos",
+  "version": "2026-12-03-ogrenci",
   "kind": "AI-generated-photorealistic-illustrations",
   "photos": {
     "garden": {
-      "src": "assets/photos/observation.webp",
+      "src": "assets/photos/ogrenci/garden.webp",
       "width": 1536,
-      "height": 1024,
+      "height": 864,
       "rect": [
-        2,
-        2,
-        764,
-        508
+        0,
+        0,
+        1536,
+        864
       ],
       "alt": "Bahçede bitkileri gözlemleyen öğrenciler ve öğretmen"
     },
@@ -53,26 +53,26 @@ window.MERAK_PHOTOS = {
       "alt": "Dağların üzerinde yıldızlı gece gökyüzü"
     },
     "classroom": {
-      "src": "assets/photos/school.webp",
+      "src": "assets/photos/ogrenci/classroom.webp",
       "width": 1536,
-      "height": 1024,
+      "height": 864,
       "rect": [
-        2,
-        2,
-        764,
-        482
+        0,
+        0,
+        1536,
+        864
       ],
       "alt": "Sınıfta öğretmenleriyle konuşan öğrenciler"
     },
     "library-study": {
-      "src": "assets/photos/school.webp",
+      "src": "assets/photos/ogrenci/library-study.webp",
       "width": 1536,
-      "height": 1024,
+      "height": 864,
       "rect": [
-        770,
-        2,
-        764,
-        482
+        0,
+        0,
+        1536,
+        864
       ],
       "alt": "Kütüphanede kaynak araştıran öğrenciler"
     },
@@ -125,14 +125,14 @@ window.MERAK_PHOTOS = {
       "alt": "Abdest hazırlığında ellerini yıkayan kişi"
     },
     "iftar": {
-      "src": "assets/photos/worship.webp",
-      "width": 1672,
-      "height": 941,
+      "src": "assets/photos/ogrenci/iftar.webp",
+      "width": 1536,
+      "height": 864,
       "rect": [
-        2,
-        472,
-        832,
-        467
+        0,
+        0,
+        1536,
+        864
       ],
       "alt": "İftar sofrasında bir araya gelen aile"
     },
@@ -149,26 +149,26 @@ window.MERAK_PHOTOS = {
       "alt": "Dua için açılmış eller"
     },
     "help-neighbour": {
-      "src": "assets/photos/values.webp",
-      "width": 1448,
-      "height": 1086,
+      "src": "assets/photos/ogrenci/help-neighbour.webp",
+      "width": 1536,
+      "height": 864,
       "rect": [
-        2,
-        2,
-        720,
-        539
+        0,
+        0,
+        1536,
+        864
       ],
       "alt": "Yaşlı komşusuna alışveriş poşetleri taşıyan gençler"
     },
     "reconcile": {
-      "src": "assets/photos/values.webp",
-      "width": 1448,
-      "height": 1086,
+      "src": "assets/photos/ogrenci/reconcile.webp",
+      "width": 1536,
+      "height": 864,
       "rect": [
-        726,
-        2,
-        720,
-        539
+        0,
+        0,
+        1536,
+        864
       ],
       "alt": "Anlaşmazlığını konuşarak çözen öğrenciler"
     },
@@ -185,14 +185,14 @@ window.MERAK_PHOTOS = {
       "alt": "Elma dilimlerini eşit paylaşan eller"
     },
     "return-notebook": {
-      "src": "assets/photos/values.webp",
-      "width": 1448,
-      "height": 1086,
+      "src": "assets/photos/ogrenci/return-notebook.webp",
+      "width": 1536,
+      "height": 864,
       "rect": [
-        726,
-        545,
-        720,
-        539
+        0,
+        0,
+        1536,
+        864
       ],
       "alt": "Bulduğu defteri öğretmenine teslim eden öğrenci"
     },
@@ -269,26 +269,26 @@ window.MERAK_PHOTOS = {
       "alt": "Tarlada meyve ve sebzelerle dolu bir sepet"
     },
     "plant-tree": {
-      "src": "assets/photos/nature.webp",
-      "width": 1448,
-      "height": 1086,
+      "src": "assets/photos/ogrenci/plant-tree.webp",
+      "width": 1536,
+      "height": 864,
       "rect": [
-        2,
-        545,
-        720,
-        539
+        0,
+        0,
+        1536,
+        864
       ],
       "alt": "Öğretmenleriyle birlikte fidan diken öğrenciler"
     },
     "clean-stream": {
-      "src": "assets/photos/nature.webp",
-      "width": 1448,
-      "height": 1086,
+      "src": "assets/photos/ogrenci/clean-stream.webp",
+      "width": 1536,
+      "height": 864,
       "rect": [
-        726,
-        545,
-        720,
-        539
+        0,
+        0,
+        1536,
+        864
       ],
       "alt": "Dere kenarında çöpleri toplayan gençler"
     },
@@ -329,14 +329,14 @@ window.MERAK_PHOTOS = {
       "alt": "Sarayda yiyeceklerle hazırlanmış bir sofra"
     },
     "palace-guide": {
-      "src": "assets/photos/palace.webp",
-      "width": 1672,
-      "height": 941,
+      "src": "assets/photos/ogrenci/palace-guide.webp",
+      "width": 1536,
+      "height": 864,
       "rect": [
-        838,
-        472,
-        832,
-        467
+        0,
+        0,
+        1536,
+        864
       ],
       "alt": "Saray avlusunda rehberini dinleyen öğrenciler"
     },
@@ -377,14 +377,14 @@ window.MERAK_PHOTOS = {
       "alt": "Vagonları çeken bir lokomotif"
     },
     "robot": {
-      "src": "assets/photos/reason.webp",
-      "width": 1672,
-      "height": 941,
+      "src": "assets/photos/ogrenci/robot.webp",
+      "width": 1536,
+      "height": 864,
       "rect": [
-        838,
-        472,
-        832,
-        467
+        0,
+        0,
+        1536,
+        864
       ],
       "alt": "Masanın üzerinde tekerlekli robot yapan öğrenciler"
     },
@@ -461,26 +461,26 @@ window.MERAK_PHOTOS = {
       "alt": "Ağaçlar arasındaki sakin bir mezarlık"
     },
     "reflect": {
-      "src": "assets/photos/reflection.webp",
-      "width": 1672,
-      "height": 941,
+      "src": "assets/photos/ogrenci/reflect.webp",
+      "width": 1536,
+      "height": 864,
       "rect": [
-        2,
-        472,
-        832,
-        467
+        0,
+        0,
+        1536,
+        864
       ],
       "alt": "Yağmurlu pencerenin yanında düşünen bir genç"
     },
     "discussion": {
-      "src": "assets/photos/reflection.webp",
-      "width": 1672,
-      "height": 941,
+      "src": "assets/photos/ogrenci/discussion.webp",
+      "width": 1536,
+      "height": 864,
       "rect": [
-        838,
-        472,
-        832,
-        467
+        0,
+        0,
+        1536,
+        864
       ],
       "alt": "Kütüphanede saygıyla görüş alışverişi yapan yetişkinler"
     },
@@ -545,38 +545,38 @@ window.MERAK_PHOTOS = {
       "alt": "Masa başında zamanını planlayan bir öğrenci"
     },
     "health": {
-      "src": "assets/photos/daily.webp",
-      "width": 1672,
-      "height": 941,
+      "src": "assets/photos/ogrenci/health.webp",
+      "width": 1536,
+      "height": 864,
       "rect": [
-        838,
-        2,
-        832,
-        440
+        0,
+        0,
+        1536,
+        864
       ],
       "alt": "Doktoruyla görüşen bir genç ve ebeveyni"
     },
     "family": {
-      "src": "assets/photos/daily.webp",
-      "width": 1672,
-      "height": 941,
+      "src": "assets/photos/ogrenci/family.webp",
+      "width": 1536,
+      "height": 864,
       "rect": [
-        2,
-        446,
-        832,
-        493
+        0,
+        0,
+        1536,
+        864
       ],
       "alt": "Büyüklerini dinleyen aile üyeleri"
     },
     "sport": {
-      "src": "assets/photos/daily.webp",
-      "width": 1672,
-      "height": 941,
+      "src": "assets/photos/ogrenci/sport.webp",
+      "width": 1536,
+      "height": 864,
       "rect": [
-        838,
-        446,
-        832,
-        493
+        0,
+        0,
+        1536,
+        864
       ],
       "alt": "Okul bahçesinde birlikte basketbol oynayan öğrenciler"
     }
