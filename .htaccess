@@ -1,0 +1,8 @@
+# gencbeyinler.net/merakbahcesi için Apache ayarları
+AddDefaultCharset UTF-8
+DirectoryIndex index.html
+AddType text/vtt .vtt
+AddType image/webp .webp
+AddType application/json .json
+AddType video/mp4 .mp4
+Options -Indexes
