@@ -1,0 +1,18 @@
+{
+  "_aciklama": "Kaynak verisinde ana fikir (core) bulunmayan videoların kapanış mesajı. scripts/export-video-jobs.cjs bunu core olarak ekler; baslik verilmezse 'Bu hikâyenin mesajı: ' okunur. Her mesaj tek cümledir.",
+  "ortak-ilk-soru": {"mesaj": "Hayatımızın anlamını sormak değerlidir; İslam inancına göre Allah insanı amaçsız bırakmaz, ona yol gösterir."},
+  "ortak-saray": {"mesaj": "Bize sunulan nimetlerden yararlanırken onları ölçülü kullanmak ve başkalarının payını gözetmek bizim sorumluluğumuzdur."},
+  "ortak-amac": {"mesaj": "Bir şeyi yapabiliyor olmamız onu doğru yapmaz; özgür seçimlerimizde başkalarının hakkını gözetmek sorumluluğumuzdur."},
+  "ortak-mesaj": {"mesaj": "Allah, peygamberler ve vahiy yoluyla insanlara yol gösterir; bu mesajı dinlemek, anlamak ve hayatımıza yansıtmak bize düşer."},
+  "ortak-dunya": {"mesaj": "Dünya bize verilmiş bir emanettir; nimetleri fark edip şükretmek, paylaşmak ve israftan kaçınmak bu emanete sahip çıkmaktır."},
+  "ortak-duzen": {"mesaj": "Doğadaki düzeni araştırırız ama ahlaki seçimler bize aittir; akıl ve irade verilen insan, seçimlerinden sorumludur."},
+  "ortak-robot": {"mesaj": "Benzetmeler düşünmemize yardım eder ama sınırları vardır; Allah’ı hiçbir insana veya makineye benzetmeyiz."},
+  "ortak-baglanti": {"mesaj": "İnsan amaçsız ve rehbersiz bırakılmamıştır; öğrendiklerimizi suyu korumak, paylaşmak ve saygıyla konuşmak gibi davranışlarla yaşarız."},
+  "ikinci-igne": {"mesaj": "Bir iddiayı anlamak için iddiayı, örneği ve sonucu ayrı ayrı düşünürüz; farklı görüşleri de insanları küçümsemeden konuşuruz."},
+  "ikinci-tren": {"mesaj": "İslam inancında Allah yaratandır, yaratılmış değildir; tren gibi benzetmeler bu ayrımı düşündürür ama Allah’ı hiçbir şeye benzetmeyiz."},
+  "ikinci-nar": {"mesaj": "Nar ağacından kâinata uzanan bağlantıları araştırmak bizi hem bilgiye hem de yaratılış üzerine derin bir düşünceye götürür."},
+  "ikinci-yaratilis": {"mesaj": "İslam inancında Allah yaratan fakat yaratılmayandır; O’nu yaratılmışlara benzetmeden kâinatı merakla araştırırız."},
+  "universite-akil-ve-inanc": {"baslik": "Bu dersin mesajı: ", "mesaj": "Bir görüşü değerlendirirken iddiayı, gerekçeyi ve yorumu birbirinden ayırmak tartışmayı daha adil ve anlaşılır kılar."},
+  "universite-ahlaki-karar": {"baslik": "Bu dersin mesajı: ", "mesaj": "İyi bir niyet başkalarının hakkını ortadan kaldırmaz; doğru karar niyeti, yöntemi ve sonuçları birlikte gözetir."},
+  "universite-metin-ve-yorum": {"baslik": "Bu dersin mesajı: ", "mesaj": "Bir metni doğru anlamak için onu bağlamıyla okur, metnin söylediğini kendi yorumumuzdan ayırırız."}
+}

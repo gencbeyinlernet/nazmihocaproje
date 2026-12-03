@@ -137,7 +137,7 @@ def build(story, photos, out, cache, art=None, filler=(), posters=None):
         import re as _re
         # "Hz." kısaltması ve "17–27. ayetler" gibi sayılardaki nokta cümle sonu sayılmaz.
         first = _re.split(r'(?<=[.!?])(?<!Hz\.)(?<!\d\.)\s+', story['core'].strip())[0]
-        segs.append({'text': 'Bu hikâyenin mesajı: ' + first, 'photo': 'reflect' if 'reflect' in photos else segs[-1]['photo']})
+        segs.append({'text': story.get('coreHead', 'Bu hikâyenin mesajı: ') + first, 'photo': 'reflect' if 'reflect' in photos else segs[-1]['photo']})
     style = None
     if art and (art / sid).is_dir():
         style = 'animation'
@@ -149,7 +149,7 @@ def build(story, photos, out, cache, art=None, filler=(), posters=None):
     cachef = d / 'tts.json'
     if cachef.exists() and story.get('core'):
         cached_text = json.loads(cachef.read_text()).get('text')
-        full = segs[:-1] + [dict(segs[-1], text='Bu hikâyenin mesajı: ' + story['core'].strip())]
+        full = segs[:-1] + [dict(segs[-1], text=story.get('coreHead', 'Bu hikâyenin mesajı: ') + story['core'].strip())]
         if cached_text == ' '.join(x['text'] for x in full):
             segs, text = full, cached_text  # önceki sürümle üretilmiş ses: yeniden kredi harcanmaz
     voice = voice_key(sid)
