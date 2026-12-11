@@ -1,4 +1,4 @@
-# gencbeyinler.net alt klasörü (otonom) için Apache ayarları
+# gencbeyinler.net/merakbahcesi için Apache ayarları
 AddDefaultCharset UTF-8
 DirectoryIndex index.html
 AddType text/vtt .vtt

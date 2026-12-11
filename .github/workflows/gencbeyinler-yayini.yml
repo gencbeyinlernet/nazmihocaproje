@@ -1,7 +1,7 @@
-# Siteyi gencbeyinler.net/otonom adresine FTP ile yükler.
+# Siteyi gencbeyinler.net/merakbahcesi adresine FTP ile yükler.
 # Gerekli depo gizli değerleri (Settings > Secrets and variables > Actions):
-#   FTP_SERVER   gencbeyinler.net
-#   FTP_USERNAME DirectAdmin ana hesabı (ev klasörü /home/<kullanıcı>)
+#   FTP_SERVER   örn. ftp.gencbeyinler.net
+#   FTP_USERNAME cPanel'de klasörü public_html/merakbahcesi olan FTP hesabı
 #   FTP_PASSWORD o hesabın parolası
 # Gizli değerler girilmemişse iş yükleme yapmadan biter.
 name: gencbeyinler.net yayını
@@ -28,7 +28,7 @@ jobs:
       - uses: actions/checkout@v4
         if: env.FTP_HAZIR == 'true'
 
-      - name: Dosyaları gencbeyinler.net/otonom klasörüne yükle
+      - name: Dosyaları gencbeyinler.net/merakbahcesi klasörüne yükle
         if: env.FTP_HAZIR == 'true'
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
@@ -37,7 +37,7 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
           security: loose
-          server-dir: domains/gencbeyinler.net/public_html/otonom/
+          server-dir: ./
           exclude: |
             **/.git*
             **/.git*/**
