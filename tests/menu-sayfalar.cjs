@@ -12,7 +12,7 @@ require('./helpers/audio-harness.cjs')(async({page:p,base,errors,missing})=>{
  await p.click('.mb-dd-btn');await p.click('#mb-dd-menu a[href="#k=ders-fen"]');await p.waitForSelector('.mb-ders-head');assert(await p.locator('#mb-dd-menu').isHidden());
  assert.equal(await p.locator('.mb-page-head h1').innerText(),'Fen Bilimleri');assert(await p.locator('.mb-dd-btn.is-active').count());
  // Öğrenci soruları: kaynaklı cevap, arama
- await p.click('.mb-nav-sq');await p.waitForSelector('.mb-sq');const n=await p.locator('.mb-sq').count();assert(n>=15);
+ await p.click('.mb-nav-sq');await p.waitForSelector('.mb-sq');const n=await p.locator('.mb-sq').count();assert(n>=50);
  await p.locator('#soru-ateizm summary').click();assert((await p.locator('#soru-ateizm .mb-sq-src').innerText()).includes('Ateizm-Deizm kitabı'));
  await p.fill('.mb-sq-tools input','robot');const r=await p.locator('.mb-sq:visible').count();assert(r>=1&&r<n);
  await p.fill('.mb-sq-tools input','zzzz');assert(await p.locator('.mb-sq-empty').isVisible());
