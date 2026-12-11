@@ -281,3 +281,195 @@ a.class-choice[href*="/7-sinif/"]>span{color:#3a2700!important}
 @media (prefers-reduced-motion:reduce){.mb-new-badge{animation:none}}
 @media (max-width:1100px){.mb-new-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.mb-new-grid{grid-template-columns:1fr}}
+
+/* ================================================================
+   SADE DÜZEN (v2): ortalanmış logo, büyük video, düz renkli kutular
+   ================================================================ */
+.mb-notice{display:flex;align-items:center;justify-content:center;gap:10px;padding:7px 14px;background:linear-gradient(90deg,#4b3fd6,#7a4fe6);color:#fff;font-size:13px;font-weight:700;text-align:center;line-height:1.3}
+.mb-notice b{flex:none;padding:2px 9px;border-radius:999px;background:#ffffff2e;font-size:11px;letter-spacing:.08em}
+body.guided-app:before{display:none}
+.guided-app .journey-header{padding-top:10px;padding-bottom:10px;box-shadow:0 2px 10px #1d27420d}
+.guided-app .mb-wordmark small{display:none}
+.guided-app .journey-brand{font-size:20px}
+.guided-app .journey-brand-mark.mb-logo,.guided-app .journey-brand-mark.mb-logo svg{width:36px;height:36px}
+.mb-nav-link{min-height:40px;padding:7px 13px;font-size:14px;color:var(--mb-muted)}
+.mb-nav-link:hover,.mb-nav-link:focus-visible{background:#efecff;color:#4b3fd6}
+.mb-nav-link:nth-of-type(1) svg{color:#ff9f1c}.mb-nav-link:nth-of-type(2) svg{color:var(--g5)}.mb-nav-link:nth-of-type(3) svg{color:var(--g11)}.mb-nav-link:nth-of-type(4) svg{color:var(--g10)}
+.guided-app .journey-teacher-link{background:#4b3fd6}
+.guided-app .journey-teacher-link:hover{background:#3b30b8}
+
+/* Karşılama: ortada büyük renkli logo */
+.guided-app .hx-hero{display:block;padding:30px 0 0;text-align:center}
+.guided-app .hx-hero:before{display:none}
+.guided-app .hx-intro{max-width:760px;margin:0 auto;text-align:center}
+.guided-app .hx-intro h1.mb-big-logo{margin:0 0 8px;font-size:clamp(46px,8vw,84px);font-weight:1000;letter-spacing:-1px;line-height:1}
+.mb-big-logo span{display:inline-block}
+.mb-big-logo .l0{color:var(--g5)}.mb-big-logo .l1{color:var(--g6)}.mb-big-logo .l2{color:var(--g7)}.mb-big-logo .l3{color:var(--g8)}.mb-big-logo .l4{color:var(--g9)}.mb-big-logo .l5{color:var(--g10)}.mb-big-logo .l6{color:var(--g11)}.mb-big-logo .l7{color:var(--g12)}
+.guided-app .hx-intro>p{max-width:none;margin:0 auto 14px;font-size:18px;color:var(--mb-muted)}
+.guided-app .hx-kicker{margin-bottom:18px;box-shadow:0 2px 10px #1d274214;font-size:13px}
+.guided-app .hx-actions{justify-content:center}
+.guided-app .hx-actions .journey-text-button{justify-content:center}
+.guided-app .hx-actions .journey-primary{box-shadow:none;border-radius:14px;min-height:52px}
+.guided-app .hx-random{box-shadow:none;border:2px solid var(--mb-line);border-radius:14px;min-height:52px}
+
+/* Videolar: büyük vitrin + altta iki video */
+.guided-app .hx-stage{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:980px;margin:22px auto 0;text-align:left}
+.guided-app .hx-film,.guided-app .hx-film.is-feature{border-radius:20px;outline:0;box-shadow:0 6px 24px #1d274214}
+.guided-app .hx-film-info small{color:#4b3fd6}
+
+/* Bölüm başlıkları: ortada, sade */
+.mb-section{margin-top:46px}
+.mb-section-head{flex-direction:column;align-items:center;text-align:center;gap:4px}
+.mb-section-head h2{font-size:clamp(24px,3vw,32px)}
+.mb-section-head h2:after{display:none}
+
+/* Sınıf kutuları: düz, dolu renk */
+.mb-grade-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:980px;margin:0 auto}
+.mb-grade{align-items:center;justify-content:center;min-height:128px;border-radius:18px;background:var(--c);box-shadow:0 6px 16px color-mix(in srgb,var(--c) 30%,transparent);text-align:center;color:#fff}
+.mb-grade:before,.mb-grade:after{display:none}
+.mb-grade:hover{transform:translateY(-4px)}
+.mb-grade:active{transform:none;box-shadow:none}
+.mb-grade[data-g="5"]{--c:#ee3b46}.mb-grade[data-g="6"]{--c:#2f6fe8}.mb-grade[data-g="7"]{--c:#f7c21a;color:#fff}.mb-grade[data-g="8"]{--c:#1fae4e}
+.mb-grade[data-g="9"]{--c:#ff7a1a}.mb-grade[data-g="10"]{--c:#12a7b8}.mb-grade[data-g="11"]{--c:#7a4fe6}.mb-grade[data-g="12"]{--c:#e0368f}
+.mb-grade-num{font-size:52px;text-shadow:0 2px 0 #0000001a}
+.mb-grade-label{margin-top:2px;font-size:15px}
+.mb-grade-count{margin-top:8px;background:#00000026;color:#fff;font-size:11.5px;letter-spacing:.03em}
+
+/* Diğer içerikler: iki sütun renkli butonlar */
+.mb-series-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:980px;margin:0 auto}
+.mb-series-card{min-height:84px;padding:14px 16px;border-radius:18px;box-shadow:none}
+.mb-series-card:hover{transform:translateY(-3px);box-shadow:0 10px 22px color-mix(in srgb,var(--b) 30%,transparent)}
+.mb-series-card img{display:none}
+.mb-series-icon{width:44px;height:44px;border-radius:14px}
+.mb-series-text b{font-size:17px}
+.mb-series-text small{font-size:13px}
+.mb-series-card.tone-violet{--a:#e0368f;--b:#b81f6f}
+
+/* Yeni videolar: sade kart */
+.mb-new-grid{max-width:none}
+.mb-new-card{border:1px solid var(--mb-line);box-shadow:0 4px 16px #1d27420f}
+.mb-new-text b{font-size:17px}
+
+/* Galeri ve alt kısım */
+.guided-app .home-gallery{border-radius:22px;box-shadow:0 4px 20px #1d27420f}
+.guided-app .journey-teacher-entry{border-radius:20px}
+
+@media(max-width:1060px){.mb-nav-link{display:inline-flex}.guided-app .journey-header>nav{overflow-x:auto;scrollbar-width:none}}
+@media(max-width:760px){
+  .mb-notice{font-size:12px;padding:6px 10px}
+  .guided-app .journey-header{flex-wrap:wrap;row-gap:6px}
+  .guided-app .journey-header>nav{order:3;flex-basis:100%;justify-content:center}
+  .mb-nav-link{min-height:36px;padding:5px 10px;font-size:13px}
+  .mb-nav-link svg{width:15px;height:15px}
+  .guided-app .hx-stage{grid-template-columns:1fr}
+  .mb-grade-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+  .mb-grade{min-height:96px;padding:8px 4px;border-radius:14px}
+  .mb-grade-num{font-size:38px}
+  .mb-grade-label{font-size:12px}
+  .mb-grade-count{display:none}
+  .mb-series-grid{gap:10px}
+  .mb-series-card{gap:10px;padding:12px;min-height:74px}
+  .mb-series-icon{width:36px;height:36px}
+  .mb-series-go{display:none}
+  .mb-series-text b{font-size:15px}
+  .mb-series-text small{font-size:12px}
+  .mb-series-text em{display:none}
+}
+body.guided-app,.guided-app #app-shell{background:#f7f8fc}
+@media(max-width:760px){.mb-nav-link svg{display:none}.guided-app .journey-header>nav{gap:2px}.mb-nav-link{padding:5px 9px}}
+
+/* ================================================================
+   v3: referans düzen — banner, kategori sayfaları, 3'lü kartlar
+   ================================================================ */
+a.mb-grade{text-decoration:none}
+.mb-nav-link.is-active{background:#4b3fd6;color:#fff}.mb-nav-link.is-active svg{color:#fff}
+.guided-app .hx-hero{padding-top:22px}
+.guided-app .hx-intro h1.mb-big-logo{font-size:clamp(44px,7vw,72px);margin-bottom:16px}
+.mb-banner{position:relative;max-width:900px;margin:0 auto;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#1d2742;box-shadow:0 10px 30px #1d274226}
+.mb-slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s;color:#fff;text-decoration:none}
+.mb-slide.is-on{opacity:1;visibility:visible}
+.mb-slide img{width:100%;height:100%;object-fit:cover;display:block}
+.mb-slide-text{position:absolute;inset:auto 0 0;display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:60px 28px 34px;background:linear-gradient(transparent,#0d1430d9);text-align:left}
+.mb-slide-text em{font-style:normal;font-size:13px;font-weight:900;letter-spacing:.08em;padding:4px 10px;border-radius:999px;background:linear-gradient(90deg,#ff4d6d,#ff9f1c)}
+.mb-slide-text b{font-size:clamp(22px,3.6vw,40px);font-weight:1000;line-height:1.1;text-shadow:0 2px 10px #0008}
+.mb-slide-text i{font-style:normal;font-weight:900;font-size:15px;padding:8px 16px;border-radius:12px;background:#fff;color:#4b3fd6}
+.mb-arrow{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border:0;border-radius:50%;background:#ffffffe6;color:#1d2742;font-size:28px;line-height:1;cursor:pointer;box-shadow:0 3px 10px #0003}
+.mb-arrow.is-prev{left:12px}.mb-arrow.is-next{right:12px}
+.mb-dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:6px;pointer-events:none}
+.mb-dots i{width:8px;height:8px;border-radius:50%;background:#ffffff80}.mb-dots i.is-on{width:22px;border-radius:5px;background:#fff}
+.mb-tagline{margin:18px 0 12px;font-size:18px;color:var(--mb-muted);line-height:1.45}
+.mb-info{display:flex;align-items:center;gap:12px;max-width:560px;margin:0 auto;padding:12px 16px;border-radius:16px;background:#fff;border:1px solid var(--mb-line);text-align:left;font-size:14px;color:var(--mb-muted);box-shadow:0 4px 14px #1d27420d}
+.mb-info b{display:block;font-size:11.5px;letter-spacing:.06em;color:#4b3fd6}
+.mb-info u{color:var(--mb-ink);font-weight:800}
+.mb-info-icon{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#efecff;color:#4b3fd6}
+.mb-info-icon svg{width:20px;height:20px}
+.guided-app .mb-journey{margin:10px auto 0;display:inline-flex;min-height:44px;color:#4b3fd6;font-weight:800}
+.mb-all{text-align:center;margin:18px 0 0}
+.mb-all a{display:inline-block;padding:11px 20px;border-radius:999px;background:#fff;border:2px solid var(--mb-line);color:var(--mb-ink);font-weight:900;text-decoration:none}
+.mb-all a:hover{border-color:#4b3fd6;color:#4b3fd6}
+.mb-series-card.tone-violet{--a:#7a5cf0;--b:#5b3ed6}.mb-series-card.tone-pink{--a:#f0468f;--b:#c81e6a}
+
+/* Kategori sayfası başlığı */
+.mb-page-head{--c:#4b3fd6;margin:0 -24px;padding:26px 16px 30px;text-align:center;background:linear-gradient(180deg,color-mix(in srgb,var(--c) 13%,#fff),#f7f8fc)}
+.mb-page-head.tone-violet{--c:#5b3ed6}.mb-page-head.tone-pink{--c:#d6336c}.mb-page-head.tone-orange{--c:#e8590c}.mb-page-head.tone-teal{--c:#0b8f9c}.mb-page-head.tone-blue{--c:#2453d6}.mb-page-head.tone-red{--c:#e03131}
+.mb-back{display:inline-block;margin-bottom:12px;padding:6px 14px;border-radius:999px;background:#fff;color:var(--c);font-size:14px;font-weight:800;text-decoration:none;box-shadow:0 2px 8px #1d274214}
+.mb-page-head h1{margin:0 0 6px;font-size:clamp(28px,4.4vw,42px);font-weight:1000;color:var(--c);letter-spacing:-.5px}
+.mb-page-head h1:focus{outline:0}
+.mb-page-head p{margin:0 0 14px;font-weight:800;color:var(--mb-ink)}
+.mb-count{display:inline-block;padding:7px 18px;border-radius:999px;background:#fff;font-weight:800;color:var(--mb-muted);box-shadow:0 2px 8px #1d274214}
+.mb-count b{color:var(--c);font-size:17px}
+
+/* 3'lü video kartları: başlık üstte, görsel, altta İzle */
+.mb-cat{margin:22px 0 40px}
+.mb-cat .hg-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mb-cat .hg-card{display:flex;flex-direction:column;padding:10px 10px 12px;border:1px solid var(--mb-line);border-radius:16px;background:#fff;box-shadow:0 3px 12px #1d27420d;text-align:left;text-decoration:none;color:var(--mb-ink)}
+.mb-cat .hg-card .hg-meta{order:-1;padding:2px 4px 8px}
+.mb-cat .hg-card .hg-meta strong{font-size:15px;line-height:1.3}
+.mb-cat .hg-card .hg-meta span,.mb-cat .hg-card .hg-grade{display:none}
+.mb-cat .hg-thumb{border-radius:12px;overflow:hidden}
+.mb-cat .hg-card:after,.mb-watch{content:'▶ İzle';display:block;margin-top:10px;padding:9px;border-radius:10px;background:#6c4ef0;color:#fff;text-align:center;font-weight:900;font-size:14px}
+.mb-cat .mb-new-card:after{display:none}
+.mb-cat .hg-card:hover{border-color:#6c4ef0;transform:translateY(-3px)}
+.mb-cat .hg-back,.mb-cat .hg-note{display:none}
+.mb-cat .mb-new-badge{animation:none}
+
+/* Nedir / Sınıflar sayfaları */
+.mb-about{max-width:900px;margin:22px auto 0;padding:24px;border-radius:20px;background:#fff;border:1px solid var(--mb-line);box-shadow:0 4px 16px #1d27420d}
+.mb-about h2{margin:6px 0 10px;font-size:22px;font-weight:900}
+.mb-about p{margin:0 0 10px;color:var(--mb-muted);line-height:1.6}
+.mb-tag{display:inline-block;padding:3px 10px;border-radius:999px;background:#6c4ef0;color:#fff;font-size:11px;font-weight:900;letter-spacing:.06em}
+.mb-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.mb-pills span{padding:5px 11px;border-radius:999px;background:#eefaf3;color:#0e8452;font-size:13px;font-weight:800}
+.mb-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:900px;margin:0 auto 40px}
+.mb-steps article{padding:20px;border-radius:18px;background:#fff;border:2px solid var(--mb-line);text-align:center}
+.mb-steps article:nth-child(2){border-color:#ffd36b}.mb-steps article:nth-child(3){border-color:#7fd8a8}
+.mb-steps span{display:inline-block;padding:3px 10px;border-radius:999px;background:#ff9f1c;color:#fff;font-size:11px;font-weight:900}
+.mb-steps b{display:block;margin:8px 0;font-size:22px;font-weight:1000}
+.mb-steps p{margin:0;color:var(--mb-muted);font-size:15px;line-height:1.5}
+
+@media(max-width:760px){
+  .mb-page-head{margin:0 -12px}
+  .mb-cat .hg-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .mb-cat .hg-card{padding:8px}
+  .mb-cat .hg-card .hg-meta strong{font-size:13px}
+  .mb-slide-text{padding:40px 16px 26px}
+  .mb-slide-text i{display:none}
+  .mb-arrow{width:34px;height:34px;font-size:22px}
+  .mb-tagline{font-size:16px}
+  .mb-steps{grid-template-columns:1fr}
+  .guided-app .journey-teacher-link{display:none}
+}
+@media(max-width:420px){.mb-cat .hg-grid{grid-template-columns:1fr 1fr}}
+.mb-nav-link{white-space:nowrap}
+.mb-cat .hg-play{left:50%;top:50%;right:auto;bottom:auto;transform:translate(-50%,-50%);background:#e8262b}
+@media(max-width:760px){.guided-app .journey-header>nav{justify-content:flex-start;overflow-x:auto;gap:0}.mb-nav-link{font-size:12px;padding:5px 8px;min-height:32px}}
+.mb-cat .hg-card:hover .hg-play{transform:translate(-50%,-50%) scale(1.1)}.mb-cat .hg-play svg{fill:#fff}
+.mb-cat .hg-play{box-shadow:0 3px 10px #0004}@media(max-width:760px){.mb-hide-m{display:none}}
+.mb-start{margin-top:14px}
+.mb-start .journey-primary{min-height:50px;padding:10px 26px;border:0;border-radius:14px;background:linear-gradient(180deg,#22bd7b,#14a064);color:#fff;font-size:17px;font-weight:900;cursor:pointer}
+.mb-cat.is-all .home-gallery{margin-top:0}
+.mb-cat.is-all .hg-kicker,.mb-cat.is-all #hg-title{display:none}
+.mb-cat.is-all .hg-row .hg-card:after{display:none}
+.mb-cat.is-all .hg-row .hg-card .hg-meta{order:0}
+.mb-cat.is-all .hg-row .hg-play{left:auto;top:auto;right:10px;bottom:10px;transform:none}
+.mb-show-m{display:none}@media(max-width:760px){.mb-show-m{display:inline}}

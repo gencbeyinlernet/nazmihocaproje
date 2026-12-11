@@ -1,15 +1,28 @@
-const assert=require('node:assert/strict'),fs=require('fs'),path=require('path'),first=JSON.parse(fs.readFileSync(path.join(__dirname,'../flow-hazirlik/aspirin/sahneler.json')));
+// Ana sayfa (referans düzen): logo, banner, sınıf kutuları, ekstra içerikler; kutular kategori sayfası açar.
+const assert=require('node:assert/strict');
 require('./helpers/audio-harness.cjs')(async({page,base,errors,missing})=>{
- await page.goto(base);await page.waitForSelector('[data-intro-player]');
- assert.equal(await page.locator('[data-intro-player]').count(),3);assert.equal(await page.locator('[data-opening-order]').count(),3);assert((await page.locator('#journey-intro-video-3 source').getAttribute('src')).includes('igne-tek-anlatici.mp4'));assert.equal(await page.locator('.journey-featured-video .video-share').count(),3);assert.equal(await page.locator('.opening-series-grid').count(),0);
- assert.equal(await page.locator('[data-intro-player]').evaluateAll(vs=>vs.every(v=>v.preload==='none')),true);
- assert((await page.locator('#journey-intro-video source').getAttribute('src')).includes('tek-anlatici.mp4'));
- assert((await page.locator('#journey-intro-video-2 source').getAttribute('src')).includes('gunes-scuti-tek-anlatici.mp4'));
- await page.locator('#journey-intro-video').evaluate(v=>v.play());await page.waitForFunction(()=>document.querySelector('#journey-intro-video').currentTime>.2);assert(Math.abs(await page.locator('#journey-intro-video').evaluate(v=>v.duration)-first.durationSeconds)<.1);
- await page.locator('#journey-intro-video-2').evaluate(v=>v.play());await page.waitForFunction(()=>document.querySelector('#journey-intro-video-2').currentTime>.2);assert(await page.locator('#journey-intro-video').evaluate(v=>v.paused));
- await page.locator('#journey-intro-video').evaluate(v=>v.play());assert(await page.locator('#journey-intro-video-2').evaluate(v=>v.paused));
- for(const width of [320,390,768,1440]){await page.setViewportSize({width,height:1000});assert(!await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1));const boxes=await page.locator('.hx-stage .journey-featured-video').evaluateAll(es=>es.map(e=>{const r=e.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width}}));assert.equal(boxes.length,3);if(width===1440){const intro=await page.locator('.hx-intro').boundingBox();assert(boxes[0].x>intro.x+intro.width-1&&Math.abs(boxes[1].y-boxes[2].y)<2&&boxes[1].y>boxes[0].y+100);}if(width===390)assert(boxes[1].y>boxes[0].y+100&&boxes[2].y>boxes[1].y+100);}
- await page.locator('[data-intro-player]').evaluateAll(vs=>vs.forEach(v=>v.pause()));await page.setViewportSize({width:1440,height:1100});await page.screenshot({path:'/tmp/two-entry-videos-desktop.png',fullPage:true});await page.setViewportSize({width:390,height:844});await page.screenshot({path:'/tmp/two-entry-videos-mobile.png',fullPage:true});
- await page.locator('[data-opening-order="2"]').click();assert(page.url().includes('/flow-hazirlik/gunes-scuti/video.html'));await page.goBack();await page.waitForSelector('[data-intro-player]');await page.locator('#journey-intro-video-2').evaluate(v=>v.play());await page.locator('#journey-start').click();await page.waitForSelector('[data-grade-choice]');assert.equal(await page.locator('[data-intro-player]').count(),0);
- assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);console.log('PASS: two real opening videos on homepage, exclusive playback, captions, no duplicate video grid, correct second link, class navigation, 320–1440px layouts.');
+ await page.goto(base);await page.waitForSelector('.mb-grade');
+ assert.equal(await page.locator('[data-intro-player]').count(),0,'öne çıkan videolar kaldırıldı');
+ assert.equal(await page.locator('.home-gallery').count(),0,'ana sayfada galeri yok');
+ assert.equal(await page.locator('.mb-grade').count(),8);assert.equal(await page.locator('.mb-series-card').count(),6);
+ assert(await page.locator('.mb-banner .mb-slide').count()>=3);assert.equal(await page.locator('.mb-slide.is-on').count(),1);
+ const first=await page.locator('.mb-slide.is-on').getAttribute('href');await page.click('.mb-arrow.is-next');assert.notEqual(await page.locator('.mb-slide.is-on').getAttribute('href'),first);
+ for(const width of [320,390,768,1440]){await page.setViewportSize({width,height:1000});assert(!await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),'taşma '+width);}
+ // Sınıf kutusu → kategori sayfası
+ await page.click('.mb-grade[data-g="6"]');await page.waitForSelector('.mb-page-head h1');
+ assert.equal(await page.locator('.mb-page-head h1').innerText(),'6. Sınıf');
+ const n=+(await page.locator('.mb-count b').innerText());assert(n>0);assert.equal(await page.locator('.mb-cat .hg-card').count(),n);
+ for(const width of [320,390,1440]){await page.setViewportSize({width,height:1000});assert(!await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),'kategori taşma '+width);}
+ await page.locator('.mb-cat .hg-card').first().click();await page.waitForSelector('#hg-player[open]');await page.click('[data-hg-close]');
+ await page.click('.mb-back');await page.waitForSelector('.mb-grade');assert.equal(await page.locator('.mb-page-head').count(),0);
+ // Ekstra içerik → kategori
+ await page.click('.mb-series-card[href="#k=short"]');await page.waitForSelector('.mb-page-head h1');assert.equal(await page.locator('.mb-page-head h1').innerText(),'1 Dakikada İzle');
+ // Yeni videolar
+ await page.goto(base+'#k=yeni');await page.waitForSelector('.mb-page-head h1');const yeni=await page.locator('.mb-cat .mb-new-card').count();assert.equal(yeni,4);
+ assert((await page.locator('.mb-cat .mb-new-card').first().getAttribute('href')).includes('flow-hazirlik/allah-buyuk/video.html'));
+ // Bilgi sayfaları
+ await page.goto(base+'#k=nedir');await page.waitForSelector('.mb-steps');assert.equal(await page.locator('.mb-steps article').count(),3);
+ await page.goto(base+'#k=siniflar');await page.waitForSelector('.mb-grade');assert.equal(await page.locator('.mb-grade').count(),8);
+ await page.goto(base);await page.locator('#journey-start').click();await page.waitForSelector('[data-grade-choice]');
+ assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);console.log('PASS: reference-style homepage (banner, 8 grade tiles, 6 extra contents, no featured videos), category pages with counts and 3-column cards, new videos, about/class pages, 320–1440px.');
 }).catch(e=>{console.error(e);process.exitCode=1});

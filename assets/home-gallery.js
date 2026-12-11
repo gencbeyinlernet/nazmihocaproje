@@ -88,6 +88,7 @@
     if (!all.length) return '';
     const counts = Object.fromEntries(GROUPS.map(([k]) => [k, all.filter(v => matches(v, k)).length]));
     // Sınıf ekranında galeri, kullanıcı başka bir süzme seçmediyse kendi sınıfıyla açılır.
+    if (opts.reset) { chosen = false; query = ''; shown = PAGE; }
     if (!chosen) filter = opts.grade && counts[opts.grade] ? opts.grade : 'all';
     return `<section class="home-gallery" id="video-galerisi" aria-labelledby="hg-title">
       <div class="hg-head"><div><span class="hg-kicker">VİDEO GALERİSİ</span><h2 id="hg-title">Tüm videolar</h2>
@@ -210,10 +211,15 @@
   document.addEventListener('change', e => { if (e.target.matches('[data-hg-auto]')) { store(AUTO_KEY, e.target.checked); if (!e.target.checked) stopTimer(); } });
 
   // Ana sayfadaki sınıf kutuları ve seri kartları için sayı ve kapak.
+  // Kategori sayfası: başlık ana sayfada, burada yalnız o sınıfın/konunun bütün videoları.
+  function category(k) {
+    chosen = true; filter = k; query = ''; shown = 9999; list = listFor('grid');
+    return `<div data-hg-grid><div class="hg-grid">${list.map(v => card(v, 'grid')).join('')}</div></div>`;
+  }
   function stats() {
     const all = videos(), out = {};
     for (const [k] of GROUPS) { const l = all.filter(v => matches(v, k)); out[k] = { count: l.length, poster: l[0] ? media(l[0].poster) : '' }; }
     return out;
   }
-  window.MerakHomeGallery = { html, start, random, stats };
+  window.MerakHomeGallery = { category, html, start, random, stats };
 })();

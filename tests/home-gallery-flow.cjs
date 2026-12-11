@@ -5,9 +5,9 @@ execFileSync('ffmpeg',['-y','-v','error','-f','lavfi','-i','testsrc=size=640x360
 require('./helpers/audio-harness.cjs')(async({page,base,errors})=>{
 const mp4=fs.readFileSync(S+'/fixture20.mp4');
 await page.route(/\.mp4/,r=>r.fulfill({status:200,contentType:'video/mp4',body:mp4,headers:{'Access-Control-Allow-Origin':'*'}}));
-await page.setViewportSize({width:390,height:844});await page.goto(base);await page.waitForSelector('.hg-row');
-assert.equal(await page.locator('.hx-hero .journey-primary').count(),1);
-await page.click('.hx-hero [data-hg-start]');await page.waitForSelector('#hg-player[open]');
+await page.setViewportSize({width:390,height:844});await page.goto(base+'#k=all');await page.waitForSelector('.hg-row');
+assert.equal(await page.locator('.mb-page-head .journey-primary').count(),1);
+await page.click('.mb-page-head [data-hg-start]');await page.waitForSelector('#hg-player[open]');
 const t1=await page.locator('#hg-player-title').innerText();console.log('başladı:',t1);
 assert.equal(await page.locator('.hg-q').count(),6);
 // yarıda bırak → izlemeye devam et
