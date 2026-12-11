@@ -542,3 +542,5 @@ body.mb-home-view #journey-question-shortcut,body.mb-home-view #journey-menu-ope
 @media(max-width:560px){.mb-quiz-steps{grid-template-columns:repeat(3,1fr)!important;gap:8px}.mb-quiz-steps article{padding:10px 6px}.mb-quiz-steps b{font-size:16px}.mb-quiz-steps p{font-size:11.5px;margin:4px 0 0}.mb-quiz-steps span{font-size:10px}.mb-quiz-badge{width:52px;height:52px;font-size:28px}}
 @media(max-width:380px){.guided-app .hx-intro h1.mb-big-logo{font-size:40px;letter-spacing:-1.5px;white-space:nowrap}.mb-nav-link{font-size:11.5px;padding:5px 6px}.mb-nav-quiz>span{display:none}}
 @media(max-width:560px){.mb-quiz-grid{grid-template-columns:1fr 1fr;gap:10px}.mb-quiz-card{padding:12px;gap:8px}.mb-quiz-card h3{font-size:14.5px}.mb-quiz-card p{font-size:12px}.mb-quiz-trophy{width:36px;height:36px;font-size:19px}.mb-quiz-card .mb-vb-quiz{font-size:11.5px;padding:6px 4px;min-height:34px}}
+@media(max-width:1240px){.mb-nav-link{padding:6px 9px;font-size:13.5px;gap:5px}.journey-teacher-link{padding-inline:12px}}
+.guided-app .journey-header>nav #journey-menu-open{position:sticky;right:0;flex:none;z-index:2;box-shadow:-8px 0 10px #fff}
