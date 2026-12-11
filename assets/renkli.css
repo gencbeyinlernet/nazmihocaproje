@@ -688,3 +688,7 @@ body.mb-home-view #journey-question-shortcut,body.mb-home-view #journey-menu-ope
 .mb-dd-btn .mb-dd-caret{font-size:.75em;line-height:1;margin-left:2px}
 .mb-dd.is-open a.mb-dd-btn:not(.is-active){background:#efecff;color:#4b3fd6}
 @media(max-width:1060px) and (min-width:561px){.guided-app .journey-header{flex-wrap:wrap;row-gap:6px}.guided-app .journey-header>nav{width:100%;justify-content:center;flex-wrap:wrap;overflow:visible;row-gap:4px}}
+/* Dersler: kutusuz, öbür bağlantılarla aynı; ok işareti çizgiyle */
+.mb-dd-caret{display:inline-block;width:6px;height:6px;margin:0 0 3px 3px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .2s;font-style:normal;flex:none}
+.mb-dd-btn.is-open .mb-dd-caret{transform:rotate(-135deg);margin:3px 0 0 3px}
+.mb-dd-btn.is-open:not(.is-active){background:#efecff;color:#4b3fd6}
