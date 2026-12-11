@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "id": "dunya",
+  "title": "Hizmetçimiz Dünya",
+  "order": 3,
+  "videoFile": "dunya-tek-anlatici.mp4",
+  "message": "Dünya'yı bize hizmetçi yapan Allah'tır. O'nu unutmayalım.",
+  "adaptation": "Cümleler yalnızca Nazmi Bozoğlan'ın \"Ateizm-Deizm\" kitabı, \"Allah Ne Kadar Büyüktür\" metni, sunumlar ve verilen senaryodan seçildi."
+ },
+ "segments": [
+  {
+   "chapter": "Giriş",
+   "image": "igne-29.jpg",
+   "text": "Allah'ın büyüklüğünü anlamak için, O'nun yarattığı Dünya'yı inceleyelim."
+  },
+  {
+   "chapter": "Büyüklük",
+   "image": "igne-16.jpg",
+   "text": "Türkiye'nin en doğusu ile en batısı arası, yaklaşık iki bin kilometredir."
+  },
+  {
+   "chapter": "Büyüklük",
+   "image": "gunes-scuti-13.jpg",
+   "text": "Dünyamızın ekvatordan çevresi ise yaklaşık kırk bin kilometredir."
+  },
+  {
+   "chapter": "Hız",
+   "image": "gunes-scuti-01.jpg",
+   "text": "Dünya, kendi ekseni etrafında döner."
+  },
+  {
+   "chapter": "Hız",
+   "image": "gunes-scuti-01.jpg",
+   "text": "Bu dönüşün hızı, saatte bin altı yüz altmış beş kilometredir."
+  },
+  {
+   "chapter": "Hız",
+   "image": "mermi.png",
+   "text": "Tabancadan çıkan merminin hızı, saatte bin sekiz yüz kilometredir."
+  },
+  {
+   "chapter": "Hız",
+   "image": "mermi.png",
+   "text": "Namludan çıkan mermiyi görme şansımız yoktur."
+  },
+  {
+   "chapter": "Hız",
+   "image": "igne-30.jpg",
+   "text": "Dünya'nın Güneş etrafındaki hızı ise, merminin hızından altmış kat fazladır."
+  },
+  {
+   "chapter": "Hız",
+   "image": "igne-30.jpg",
+   "text": "Yani saatte yüz sekiz bin kilometre; saniyede otuz kilometre."
+  },
+  {
+   "chapter": "Hız",
+   "image": "yol.png",
+   "text": "İskenderun ile Antakya arası altmış kilometredir."
+  },
+  {
+   "chapter": "Hız",
+   "image": "yol.png",
+   "text": "Dünya bu yolu, sadece iki saniyede alır."
+  },
+  {
+   "chapter": "Hız",
+   "image": "igne-30.jpg",
+   "text": "Bu hızla durmadan gider; Güneş etrafındaki turunu ancak bir yılda tamamlar."
+  },
+  {
+   "chapter": "Motorsuz yolculuk",
+   "image": "araba.png",
+   "text": "Motorsuz, şoförsüz bir araba yürümez."
+  },
+  {
+   "chapter": "Motorsuz yolculuk",
+   "image": "tir.png",
+   "text": "Bir tıra kapasitesinden fazla yük yüklense, yokuşta zorlanır, çekemez."
+  },
+  {
+   "chapter": "Motorsuz yolculuk",
+   "image": "igne-21.jpg",
+   "text": "Dünya ise koca dağları, denizleri ve okyanusları üzerine alıp yol alır."
+  },
+  {
+   "chapter": "Motorsuz yolculuk",
+   "image": "igne-30.jpg",
+   "text": "Motorsuz, şoförsüz, pilotsuz, kaptansız; elips şeklindeki yolunda döner."
+  },
+  {
+   "chapter": "Motorsuz yolculuk",
+   "image": "igne-31.jpg",
+   "text": "Devamlı viraj alır ama üzerindekileri uzay boşluğuna fırlatmaz."
+  },
+  {
+   "chapter": "Denge",
+   "image": "park.png",
+   "text": "Üzerindeki insanları, hayvanları, ağaçları ve gökdelenleri savurmaz."
+  },
+  {
+   "chapter": "Denge",
+   "image": "park.png",
+   "text": "Allah, yer çekimi kanunuyla hepsini yerinde tutar."
+  },
+  {
+   "chapter": "Denge",
+   "image": "gunes-scuti-19.jpg",
+   "text": "Okyanusları boşaltmadan, merminin altmış katı hızla Güneş etrafında döner."
+  },
+  {
+   "chapter": "Denge",
+   "image": "gunes-scuti-27.jpg",
+   "text": "Yörüngesinden çıkıp Güneş'e yaklaşsa yanarız, uzaklaşsa donarız."
+  },
+  {
+   "chapter": "Hizmetçimiz",
+   "image": "igne-29.jpg",
+   "text": "Akılsız, şuursuz Dünya, elbette bu işleri kendi başına yapmıyor."
+  },
+  {
+   "chapter": "Hizmetçimiz",
+   "image": "park.png",
+   "text": "Hizmetçimiz Dünya'yı bize hizmet ettiren, güç ve ilim sahibi Allah'tır."
+  },
+  {
+   "chapter": "Saygı",
+   "image": "gunes-scuti-21.jpg",
+   "text": "Allah bize değer verir, bizi muhatap alır."
+  },
+  {
+   "chapter": "Saygı",
+   "image": "aspirin-31.jpg",
+   "text": "Biz ise O'nu bırakıp paraya, mala, makama değer verirsek;"
+  },
+  {
+   "chapter": "Saygı",
+   "image": "aspirin-31.jpg",
+   "text": "ne büyük saygısızlık yapmış olmaz mıyız?"
+  },
+  {
+   "chapter": "Saygı",
+   "image": "gunes-scuti-03.jpg",
+   "text": "O'nun yarattığı Dünya'da yaşıyor, O'nun yarattığı havayı alıyoruz."
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "id": "insan",
+  "title": "İnsan ve Robot",
+  "order": 2,
+  "videoFile": "insan-tek-anlatici.mp4",
+  "message": "Robotu yapan robottan akıllıdır. İnsanı yaratan Allah, en büyüktür.",
+  "adaptation": "Cümleler yalnızca Nazmi Bozoğlan'ın \"Ateizm-Deizm\" kitabı, \"Allah Ne Kadar Büyüktür\" metni, sunumlar ve verilen senaryodan seçildi."
+ },
+ "segments": [
+  {
+   "chapter": "Soru",
+   "image": "robot.png",
+   "text": "Ateistler, insanın tesadüfen, kendi kendine meydana geldiğini iddia eder."
+  },
+  {
+   "chapter": "Robot",
+   "image": "robot.png",
+   "text": "Peki bir robot, tesadüfen kendi kendine meydana gelebilir mi?"
+  },
+  {
+   "chapter": "Robot",
+   "image": "muhendis.png",
+   "text": "Robot, binlerce bilim insanının bilgi birikimi ve emeğiyle icat edilmiştir."
+  },
+  {
+   "chapter": "Robot",
+   "image": "robot.png",
+   "text": "Bir robotun kendi kendine oluştuğunu, aklı başında hiç kimse iddia edemez."
+  },
+  {
+   "chapter": "Robot",
+   "image": "parca.png",
+   "text": "Robot; demir, bakır, alüminyum ve karbon gibi elementlerden yapılır."
+  },
+  {
+   "chapter": "Robot",
+   "image": "parca.png",
+   "text": "Sensörler, mekanik düzenekler ve elektronik devreler birleştirilir."
+  },
+  {
+   "chapter": "Robot",
+   "image": "program.png",
+   "text": "Sonra programlar yüklenir ve robot çalıştırılır."
+  },
+  {
+   "chapter": "İnsanın malzemesi",
+   "image": "igne-22.jpg",
+   "text": "Şimdi de insanın yapılışında kullanılan malzemeleri inceleyelim."
+  },
+  {
+   "chapter": "İnsanın malzemesi",
+   "image": "igne-22.jpg",
+   "text": "Yetmiş kilogramlık bir insanda, kırk üç kilogram oksijen bulunur."
+  },
+  {
+   "chapter": "İnsanın malzemesi",
+   "image": "igne-17.jpg",
+   "text": "On altı kilogram karbon ve yedi kilogram hidrojen vardır."
+  },
+  {
+   "chapter": "İnsanın malzemesi",
+   "image": "igne-17.jpg",
+   "text": "Bir virgül sekiz kilogram da azot bulunur."
+  },
+  {
+   "chapter": "İnsanın malzemesi",
+   "image": "igne-18.jpg",
+   "text": "Bir kilogram kalsiyum ve yedi yüz seksen gram fosfor da bulunur."
+  },
+  {
+   "chapter": "İnsanın malzemesi",
+   "image": "igne-17.jpg",
+   "text": "Kalan dört yüz yirmi gramda demir, bakır, çinko, iyot gibi elementler vardır."
+  },
+  {
+   "chapter": "Hücreler",
+   "image": "aspirin-25.jpg",
+   "text": "Bu elementler bir araya getirilip, çok küçük hücreler yapılmıştır."
+  },
+  {
+   "chapter": "Hücreler",
+   "image": "aspirin-27.jpg",
+   "text": "Bu hücrelerin bazılarından kemikler, bazılarından sinirler yapılmıştır."
+  },
+  {
+   "chapter": "Hücreler",
+   "image": "aspirin-28.jpg",
+   "text": "Bazılarından karaciğer, bazılarından da kalp yapılmıştır."
+  },
+  {
+   "chapter": "Hücreler",
+   "image": "aspirin-25.jpg",
+   "text": "Kısacası, trilyonlarca hücre bir araya getirilerek insan yaratılmıştır."
+  },
+  {
+   "chapter": "Hücreler",
+   "image": "aspirin-26.jpg",
+   "text": "Vücudun hangi parçası onarılacaksa, hücreler gereken boyuta ve şekle getirilir."
+  },
+  {
+   "chapter": "Sensörler",
+   "image": "igne-24.jpg",
+   "text": "İnsana takılan sensörleri düşünelim: Gözümüz görür, kulağımız işitir."
+  },
+  {
+   "chapter": "Sensörler",
+   "image": "aspirin-27.jpg",
+   "text": "Sinirlerimiz ise vücudumuzu saran kablolar gibidir."
+  },
+  {
+   "chapter": "Düşünelim",
+   "image": "ogrenci-robot.png",
+   "text": "Robotla kıyaslanamayacak kadar mükemmel insan, nasıl tesadüfen oluşabilir?"
+  },
+  {
+   "chapter": "Düşünelim",
+   "image": "igne-03.jpg",
+   "text": "Akılsız, şuursuz, cansız elementler, akıl ve şuur sahibi insanı yapabilir mi?"
+  },
+  {
+   "chapter": "Düşünelim",
+   "image": "ogrenci-robot.png",
+   "text": "Buna inanmak için aklımızı kaybetmemiz gerekmez mi?"
+  },
+  {
+   "chapter": "Sonuç",
+   "image": "robot.png",
+   "text": "Robot mu daha akıllı, robotu yapan mı? Elbette robotu yapan."
+  },
+  {
+   "chapter": "Sonuç",
+   "image": "igne-17.jpg",
+   "text": "Elementleri yoktan var eden bir Yaratıcı vardır."
+  },
+  {
+   "chapter": "Sonuç",
+   "image": "aspirin-25.jpg",
+   "text": "O, bu elementlerden trilyonlarca hücre yapıp insanı yaratmıştır."
+  },
+  {
+   "chapter": "Sonuç",
+   "image": "gece-ogrenci.png",
+   "text": "Bu eser, sonsuz ilim ve kudret sahibi Allah'ın ne kadar büyük olduğunu gösterir."
+  }
+ ]
+}

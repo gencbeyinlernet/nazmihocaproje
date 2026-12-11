@@ -264,3 +264,20 @@ a.class-choice h2{font-weight:900}
 a.class-choice[href*="/6-sinif/"]{--c:var(--g6)}a.class-choice[href*="/7-sinif/"]{--c:var(--g7);color:#3a2700!important}a.class-choice[href*="/8-sinif/"]{--c:var(--g8)}
 a.class-choice[href*="/9-sinif/"]{--c:var(--g9)}a.class-choice[href*="/10-sinif/"]{--c:var(--g10)}a.class-choice[href*="/11-sinif/"]{--c:var(--g11)}a.class-choice[href*="/12-sinif/"]{--c:var(--g12)}
 a.class-choice[href*="/7-sinif/"]>span{color:#3a2700!important}
+
+/* Yeni videolar */
+.mb-new-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.mb-new-card{display:flex;flex-direction:column;background:#fff;border-radius:22px;overflow:hidden;text-decoration:none;color:var(--mb-ink);box-shadow:0 10px 30px #1b2a4a14;border:2px solid transparent;transition:transform .18s,border-color .18s}
+.mb-new-card:hover,.mb-new-card:focus-visible{transform:translateY(-4px);border-color:#ff7a45}
+.mb-new-art{position:relative;display:block;aspect-ratio:16/9;background:#142f42}
+.mb-new-art img{width:100%;height:100%;object-fit:cover;display:block}
+.mb-new-badge{position:absolute;top:10px;left:10px;padding:5px 11px;border-radius:999px;background:linear-gradient(90deg,#ff4d6d,#ff9f1c);color:#fff;font-size:13px;font-weight:900;letter-spacing:.6px;box-shadow:0 4px 14px #ff4d6d55;animation:mbNewPulse 2.4s ease-in-out infinite}
+.mb-new-play{position:absolute;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#fffffff0;color:#ff4d6d;font-size:18px}
+.mb-new-text{display:flex;flex-direction:column;gap:4px;padding:14px 16px 18px}
+.mb-new-text small{font-size:13px;font-weight:800;color:var(--mb-muted)}
+.mb-new-text b{font-size:19px;font-weight:900;line-height:1.25}
+.mb-new-text em{font-style:normal;font-size:15px;color:var(--mb-muted)}
+@keyframes mbNewPulse{50%{transform:scale(1.07)}}
+@media (prefers-reduced-motion:reduce){.mb-new-badge{animation:none}}
+@media (max-width:1100px){.mb-new-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.mb-new-grid{grid-template-columns:1fr}}
