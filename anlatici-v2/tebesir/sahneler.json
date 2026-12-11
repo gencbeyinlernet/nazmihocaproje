@@ -1,0 +1,829 @@
+{
+  "id": "tebesir",
+  "title": "Tebeşir Çizdi Hocam",
+  "order": 5,
+  "adaptation": "Metin, Nazmi Bozoğlan’ın Ateizm-Deizm kitabındaki hikâyeden kelimesi kelimesine alınmıştır; yalnızca satır sonu tireleri ve tırnak boşlukları düzeltilmiştir. Dışarıdan metin eklenmemiştir.",
+  "message": "Basit bir resim bile bir ressamı gösterir; kâinat da sonsuz ilim ve kudret sahibi bir Sanatkârı gösterir.",
+  "sourceSha256": "aedd8e43ddf25f2d60fc09aebe64cced10c23ecc79926ac11ea98878bbe2f94c",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ],
+    "Biyoloji öğretmeni": [
+      "Daniel"
+    ],
+    "Sınıf başkanı": [
+      "Liam"
+    ],
+    "Öğrenciler": [
+      "Will",
+      "Charlie",
+      "Jessica",
+      "Laura",
+      "Matilda"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "tebesir-diyalog.mp4",
+  "fps": 30,
+  "frameCount": 4585,
+  "durationSeconds": 152.83333333333334,
+  "masterAudioSha256": "f7f59dfaadabe6896ffd4d6d43dc1101aff0199a55ff8368deaa03285ebc14dd",
+  "videoSha256": "f26268a66dd127fcd40c1a7f319fca13e476142ea8c8d89a294469743ec60476",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Kâinat ve içindekiler, tesadüfen kendi kendine meydana gelebilir mi? İnsanlar maymundan türeyebilir mi?",
+      "chapter": "Giriş",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kâinat ve içindekiler, tesadüfen kendi kendine meydana gelebilir mi? İnsanlar maymundan türeyebilir mi?",
+          "startSeconds": 0.4,
+          "endSeconds": 7.106
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 221,
+      "startSeconds": 0.0,
+      "endSeconds": 7.366666666666666,
+      "durationSeconds": 7.366666666666666,
+      "imageSha256": "5a5bf35c516a7f7353e45020a5ad1b391c070b6f143aff03fb55b283d13ed63c",
+      "audioDurationSeconds": 7.392
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Bir fen lisesinde, günlerden pazartesi 11/A şubesi; 1 ve 2. ders biyoloji…",
+      "chapter": "Fen lisesi",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bir fen lisesinde, günlerden pazartesi 11/A şubesi; 1 ve 2. ders biyoloji…",
+          "startSeconds": 7.656,
+          "endSeconds": 14.428
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 221,
+      "endFrame": 441,
+      "startSeconds": 7.366666666666666,
+      "endSeconds": 14.7,
+      "durationSeconds": 7.333333333333333,
+      "imageSha256": "8e5b0b6af7aa2f6da8bc225b108e51d5d6c998986b9074b9b4829f753b8e59e7",
+      "audioDurationSeconds": 7.368
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Biyoloji öğretmeni 1. derste öğrencilere “kâinatın ve içindekilerin tesadüfen meydana geldiğini, insanların maymundan türediğini” anlatıyor.",
+      "chapter": "1. ders",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Biyoloji öğretmeni 1. derste öğrencilere “kâinatın ve içindekilerin tesadüfen meydana geldiğini, insanların maymundan türediğini” anlatıyor.",
+          "startSeconds": 14.978,
+          "endSeconds": 24.257
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 441,
+      "endFrame": 736,
+      "startSeconds": 14.7,
+      "endSeconds": 24.533333333333335,
+      "durationSeconds": 9.833333333333336,
+      "imageSha256": "86ceb28e82d706f6bfc858b1dae636f8287ba94e8a05d56c52df3d632741cae0",
+      "audioDurationSeconds": 9.864
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Teneffüs zili çalıyor öğretmen dışarı çıkıyor.",
+      "chapter": "Teneffüs",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Teneffüs zili çalıyor öğretmen dışarı çıkıyor.",
+          "startSeconds": 24.807,
+          "endSeconds": 27.924
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 736,
+      "endFrame": 846,
+      "startSeconds": 24.533333333333335,
+      "endSeconds": 28.2,
+      "durationSeconds": 3.6666666666666643,
+      "imageSha256": "dbe7360f043c0ef95e5313645558611a6cabed38d554dff6967ad3ef50a26faf",
+      "audioDurationSeconds": 3.696
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Sınıf başkanı dersliğin kapısını kapatıp sınıftaki arkadaşları ile bir plan yapıyor.",
+      "chapter": "Plan",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Sınıf başkanı dersliğin kapısını kapatıp sınıftaki arkadaşları ile bir plan yapıyor.",
+          "startSeconds": 28.474,
+          "endSeconds": 33.472
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 846,
+      "endFrame": 1012,
+      "startSeconds": 28.2,
+      "endSeconds": 33.733333333333334,
+      "durationSeconds": 5.533333333333335,
+      "imageSha256": "f2d048736aba3bbf7e7844c0a8b7ddffa0bcc531d906ee71d0bb3726d5c3563a",
+      "audioDurationSeconds": 5.568
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Tahtaya bir maymun resmi çiziyorlar, maymunun başını da hocanın başına benzetiyorlar.",
+      "chapter": "Plan",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Tahtaya bir maymun resmi çiziyorlar, maymunun başını da hocanın başına benzetiyorlar.",
+          "startSeconds": 34.022,
+          "endSeconds": 39.316
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1012,
+      "endFrame": 1188,
+      "startSeconds": 33.733333333333334,
+      "endSeconds": 39.6,
+      "durationSeconds": 5.866666666666667,
+      "imageSha256": "e21c3c9716cfdadd1cab7cc48bd06e4f9a06012a08659d6b81aad93e36f13d99",
+      "audioDurationSeconds": 5.904
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "2. ders zili çalıyor. Biyoloji hocası tekrar sınıfa geliyor.",
+      "chapter": "2. ders",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "2. ders zili çalıyor. Biyoloji hocası tekrar sınıfa geliyor.",
+          "startSeconds": 39.866,
+          "endSeconds": 43.986
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1188,
+      "endFrame": 1328,
+      "startSeconds": 39.6,
+      "endSeconds": 44.266666666666666,
+      "durationSeconds": 4.666666666666664,
+      "imageSha256": "4bcd321f71d534ba7840936d5595ffd9cdaea5cb3bc052dbfeb9d5951a48657d",
+      "audioDurationSeconds": 4.704
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "Yazı tahtasına bir bakıyor ki ne görsün.",
+      "chapter": "2. ders",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Yazı tahtasına bir bakıyor ki ne görsün.",
+          "startSeconds": 44.536,
+          "endSeconds": 47.13
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 1328,
+      "endFrame": 1422,
+      "startSeconds": 44.266666666666666,
+      "endSeconds": 47.4,
+      "durationSeconds": 3.133333333333333,
+      "imageSha256": "0c990a9a988f7d36b7a32d33b6e6daad42d517854fe9e59122b72b4c8c57940d",
+      "audioDurationSeconds": 3.168
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "Tahtaya bir maymun resmi çizilmiş, maymunun başı da kendisine benzetilmiş…",
+      "chapter": "2. ders",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Tahtaya bir maymun resmi çizilmiş, maymunun başı da kendisine benzetilmiş…",
+          "startSeconds": 47.68,
+          "endSeconds": 52.543
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 1422,
+      "endFrame": 1585,
+      "startSeconds": 47.4,
+      "endSeconds": 52.833333333333336,
+      "durationSeconds": 5.433333333333337,
+      "imageSha256": "ac8e4160c13362c82b6a944dc378fd75f34ba9983b42c4b85a50b83da48feec7",
+      "audioDurationSeconds": 5.472
+    },
+    {
+      "number": 10,
+      "speaker": "Anlatıcı",
+      "text": "Tabi biyoloji hocası küplere biniyor, sinirleniyor.",
+      "chapter": "Öfke",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Tabi biyoloji hocası küplere biniyor, sinirleniyor.",
+          "startSeconds": 53.093,
+          "endSeconds": 56.294
+        }
+      ],
+      "sourceImage": "10.jpg",
+      "imageFile": "gorseller/10-gorsel.jpg",
+      "image": "gorseller/10-gorsel.jpg",
+      "audioFile": "sesler/10-sahne.mp3",
+      "speechTextFile": "10-seslendirme.txt",
+      "startFrame": 1585,
+      "endFrame": 1697,
+      "startSeconds": 52.833333333333336,
+      "endSeconds": 56.56666666666667,
+      "durationSeconds": 3.7333333333333343,
+      "imageSha256": "5b8996cef3b89d9c96097f92ca5aeef96ec6e2ca71ac1ea63fd160ed10c75a2d",
+      "audioDurationSeconds": 3.768
+    },
+    {
+      "number": 11,
+      "speaker": "Anlatıcı / Biyoloji öğretmeni",
+      "text": "Öğrencilere: “Çabuk söyleyin bu resmi kim çizdi?”",
+      "chapter": "Kim çizdi?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Öğrencilere:",
+          "startSeconds": 56.844,
+          "endSeconds": 57.676
+        },
+        {
+          "speaker": "Biyoloji öğretmeni",
+          "role": "ogretmen",
+          "text": "“Çabuk söyleyin bu resmi kim çizdi?”",
+          "startSeconds": 57.956,
+          "endSeconds": 60.21
+        }
+      ],
+      "sourceImage": "11.jpg",
+      "imageFile": "gorseller/11-gorsel.jpg",
+      "image": "gorseller/11-gorsel.jpg",
+      "audioFile": "sesler/11-sahne.mp3",
+      "speechTextFile": "11-seslendirme.txt",
+      "startFrame": 1697,
+      "endFrame": 1815,
+      "startSeconds": 56.56666666666667,
+      "endSeconds": 60.5,
+      "durationSeconds": 3.93333333333333,
+      "imageSha256": "0725fdecece444e912b5a33283d06a5937f6f21d22ff72644738c1180e340444",
+      "audioDurationSeconds": 3.96
+    },
+    {
+      "number": 12,
+      "speaker": "Anlatıcı / Öğrenciler",
+      "text": "Öğrenciler hep birlikte: “Tebeşir çizdi hocam.”",
+      "chapter": "Kim çizdi?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Öğrenciler hep birlikte:",
+          "startSeconds": 60.76,
+          "endSeconds": 62.384
+        },
+        {
+          "speaker": "Öğrenciler",
+          "role": "koro",
+          "text": "“Tebeşir çizdi hocam.”",
+          "startSeconds": 62.664,
+          "endSeconds": 63.988
+        }
+      ],
+      "sourceImage": "12.jpg",
+      "imageFile": "gorseller/12-gorsel.jpg",
+      "image": "gorseller/12-gorsel.jpg",
+      "audioFile": "sesler/12-sahne.mp3",
+      "speechTextFile": "12-seslendirme.txt",
+      "startFrame": 1815,
+      "endFrame": 1928,
+      "startSeconds": 60.5,
+      "endSeconds": 64.26666666666667,
+      "durationSeconds": 3.7666666666666657,
+      "imageSha256": "658ea2a4dc7adc3ea5905cb3b5984e4e9e8f59fc58ee75b4860a5a4d5853b874",
+      "audioDurationSeconds": 3.792
+    },
+    {
+      "number": 13,
+      "speaker": "Biyoloji öğretmeni",
+      "text": "“Yalan söylemeyin, çabuk söyleyin kim çizdi bu resmi diyorum?”",
+      "chapter": "Kim çizdi?",
+      "lines": [
+        {
+          "speaker": "Biyoloji öğretmeni",
+          "role": "ogretmen",
+          "text": "“Yalan söylemeyin, çabuk söyleyin kim çizdi bu resmi diyorum?”",
+          "startSeconds": 64.538,
+          "endSeconds": 68.041
+        }
+      ],
+      "sourceImage": "13.jpg",
+      "imageFile": "gorseller/13-gorsel.jpg",
+      "image": "gorseller/13-gorsel.jpg",
+      "audioFile": "sesler/13-sahne.mp3",
+      "speechTextFile": "13-seslendirme.txt",
+      "startFrame": 1928,
+      "endFrame": 2049,
+      "startSeconds": 64.26666666666667,
+      "endSeconds": 68.3,
+      "durationSeconds": 4.033333333333331,
+      "imageSha256": "fc4e46fd978aa8fbe2f67cc10a9d60acf0238b5b9abbbd97aaf4f6262680584f",
+      "audioDurationSeconds": 4.08
+    },
+    {
+      "number": 14,
+      "speaker": "Anlatıcı / Öğrenciler",
+      "text": "Öğrenciler yine hep birlikte: “Tebeşir çizdi hocam.” diyorlar.",
+      "chapter": "Kim çizdi?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Öğrenciler yine hep birlikte:",
+          "startSeconds": 68.591,
+          "endSeconds": 70.682
+        },
+        {
+          "speaker": "Öğrenciler",
+          "role": "koro",
+          "text": "“Tebeşir çizdi hocam.”",
+          "startSeconds": 70.962,
+          "endSeconds": 72.286
+        },
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "diyorlar.",
+          "startSeconds": 72.566,
+          "endSeconds": 73.249
+        }
+      ],
+      "sourceImage": "14.jpg",
+      "imageFile": "gorseller/14-gorsel.jpg",
+      "image": "gorseller/14-gorsel.jpg",
+      "audioFile": "sesler/14-sahne.mp3",
+      "speechTextFile": "14-seslendirme.txt",
+      "startFrame": 2049,
+      "endFrame": 2206,
+      "startSeconds": 68.3,
+      "endSeconds": 73.53333333333333,
+      "durationSeconds": 5.233333333333334,
+      "imageSha256": "238898fa02db07ca0850c78883dc54133325ae2cb0e8ab93a8fd5f9217c40ce9",
+      "audioDurationSeconds": 5.28
+    },
+    {
+      "number": 15,
+      "speaker": "Biyoloji öğretmeni / Anlatıcı",
+      "text": "“Çabuk söyleyin, bakın şayet kimin çizdiğini söylemezseniz, bütün sınıfı disipline vereceğim,” diyor.",
+      "chapter": "Disiplin",
+      "lines": [
+        {
+          "speaker": "Biyoloji öğretmeni",
+          "role": "ogretmen",
+          "text": "“Çabuk söyleyin, bakın şayet kimin çizdiğini söylemezseniz, bütün sınıfı disipline vereceğim,”",
+          "startSeconds": 73.799,
+          "endSeconds": 79.64
+        },
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "diyor.",
+          "startSeconds": 79.92,
+          "endSeconds": 80.446
+        }
+      ],
+      "sourceImage": "15.jpg",
+      "imageFile": "gorseller/15-gorsel.jpg",
+      "image": "gorseller/15-gorsel.jpg",
+      "audioFile": "sesler/15-sahne.mp3",
+      "speechTextFile": "15-seslendirme.txt",
+      "startFrame": 2206,
+      "endFrame": 2422,
+      "startSeconds": 73.53333333333333,
+      "endSeconds": 80.73333333333333,
+      "durationSeconds": 7.200000000000003,
+      "imageSha256": "69d88062bc81f2fd9d30ed3e72b8a39703591a93fdaad5f9e70136b7648ff2d4",
+      "audioDurationSeconds": 7.224
+    },
+    {
+      "number": 16,
+      "speaker": "Anlatıcı",
+      "text": "Bu defa sınıf başkanı ayağa kalkıyor:",
+      "chapter": "Sınıf başkanı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu defa sınıf başkanı ayağa kalkıyor:",
+          "startSeconds": 80.996,
+          "endSeconds": 83.351
+        }
+      ],
+      "sourceImage": "16.jpg",
+      "imageFile": "gorseller/16-gorsel.jpg",
+      "image": "gorseller/16-gorsel.jpg",
+      "audioFile": "sesler/16-sahne.mp3",
+      "speechTextFile": "16-seslendirme.txt",
+      "startFrame": 2422,
+      "endFrame": 2509,
+      "startSeconds": 80.73333333333333,
+      "endSeconds": 83.63333333333334,
+      "durationSeconds": 2.9000000000000057,
+      "imageSha256": "8518bf5e5046ea2810a69d4d7317936085865f04b6b31ad339e53e7bd9cd57b7",
+      "audioDurationSeconds": 2.928
+    },
+    {
+      "number": 17,
+      "speaker": "Sınıf başkanı",
+      "text": "“Peki, hocam siz önceki derste kâinatın ve içindekilerin, tesadüfen kendi kendine meydana geldiği söylediniz.",
+      "chapter": "Sınıf başkanı",
+      "lines": [
+        {
+          "speaker": "Sınıf başkanı",
+          "role": "baskan",
+          "text": "“Peki, hocam siz önceki derste kâinatın ve içindekilerin, tesadüfen kendi kendine meydana geldiği söylediniz.",
+          "startSeconds": 83.901,
+          "endSeconds": 91.0
+        }
+      ],
+      "sourceImage": "17.jpg",
+      "imageFile": "gorseller/17-gorsel.jpg",
+      "image": "gorseller/17-gorsel.jpg",
+      "audioFile": "sesler/17-sahne.mp3",
+      "speechTextFile": "17-seslendirme.txt",
+      "startFrame": 2509,
+      "endFrame": 2738,
+      "startSeconds": 83.63333333333334,
+      "endSeconds": 91.26666666666667,
+      "durationSeconds": 7.633333333333326,
+      "imageSha256": "fc0d7c6c5053cd54c95a525d1ff9e3d6a5facb90e62ceb5f893a6a992ef77ce1",
+      "audioDurationSeconds": 7.68
+    },
+    {
+      "number": 18,
+      "speaker": "Sınıf başkanı",
+      "text": "Bu kadar mükemmel bir kâinatın ve içindekilerin, tesadüfen kendi kendine meydana geldiğine inanıyorsunuz da",
+      "chapter": "Tebeşir",
+      "lines": [
+        {
+          "speaker": "Sınıf başkanı",
+          "role": "baskan",
+          "text": "Bu kadar mükemmel bir kâinatın ve içindekilerin, tesadüfen kendi kendine meydana geldiğine inanıyorsunuz da",
+          "startSeconds": 91.55,
+          "endSeconds": 97.941
+        }
+      ],
+      "sourceImage": "18.jpg",
+      "imageFile": "gorseller/18-gorsel.jpg",
+      "image": "gorseller/18-gorsel.jpg",
+      "audioFile": "sesler/18-sahne.mp3",
+      "speechTextFile": "18-seslendirme.txt",
+      "startFrame": 2738,
+      "endFrame": 2946,
+      "startSeconds": 91.26666666666667,
+      "endSeconds": 98.2,
+      "durationSeconds": 6.933333333333337,
+      "imageSha256": "8fd3d459abcca057da996b581efa6fd62c4593ea2039286d4ed410ec770660b6",
+      "audioDurationSeconds": 6.96
+    },
+    {
+      "number": 19,
+      "speaker": "Sınıf başkanı",
+      "text": "çok basit bir iş olan; bir tebeşirin sizin resminizi yapmasına niye inanmıyorsunuz?",
+      "chapter": "Tebeşir",
+      "lines": [
+        {
+          "speaker": "Sınıf başkanı",
+          "role": "baskan",
+          "text": "çok basit bir iş olan; bir tebeşirin sizin resminizi yapmasına niye inanmıyorsunuz?",
+          "startSeconds": 98.491,
+          "endSeconds": 103.645
+        }
+      ],
+      "sourceImage": "19.jpg",
+      "imageFile": "gorseller/19-gorsel.jpg",
+      "image": "gorseller/19-gorsel.jpg",
+      "audioFile": "sesler/19-sahne.mp3",
+      "speechTextFile": "19-seslendirme.txt",
+      "startFrame": 2946,
+      "endFrame": 3118,
+      "startSeconds": 98.2,
+      "endSeconds": 103.93333333333334,
+      "durationSeconds": 5.733333333333334,
+      "imageSha256": "229693ceef7b5cd2f13a57cc252c54d97c92c122882126a59b6000fbc92ad344",
+      "audioDurationSeconds": 5.76
+    },
+    {
+      "number": 20,
+      "speaker": "Sınıf başkanı",
+      "text": "Basit bir resmin ressamını arıyorsunuz da;",
+      "chapter": "Ressam",
+      "lines": [
+        {
+          "speaker": "Sınıf başkanı",
+          "role": "baskan",
+          "text": "Basit bir resmin ressamını arıyorsunuz da;",
+          "startSeconds": 104.195,
+          "endSeconds": 106.58
+        }
+      ],
+      "sourceImage": "20.jpg",
+      "imageFile": "gorseller/20-gorsel.jpg",
+      "image": "gorseller/20-gorsel.jpg",
+      "audioFile": "sesler/20-sahne.mp3",
+      "speechTextFile": "20-seslendirme.txt",
+      "startFrame": 3118,
+      "endFrame": 3206,
+      "startSeconds": 103.93333333333334,
+      "endSeconds": 106.86666666666666,
+      "durationSeconds": 2.933333333333323,
+      "imageSha256": "a5581e178b1c2b76d4fa9e1e00d9fbdd0f09f0f7b6f060780e923e1a03aaa1d5",
+      "audioDurationSeconds": 2.976
+    },
+    {
+      "number": 21,
+      "speaker": "Sınıf başkanı",
+      "text": "bu kadar mükemmel kâinatın ve içindekilerin sanatkârını niye aramıyorsunuz?",
+      "chapter": "Ressam",
+      "lines": [
+        {
+          "speaker": "Sınıf başkanı",
+          "role": "baskan",
+          "text": "bu kadar mükemmel kâinatın ve içindekilerin sanatkârını niye aramıyorsunuz?",
+          "startSeconds": 107.13,
+          "endSeconds": 111.837
+        }
+      ],
+      "sourceImage": "21.jpg",
+      "imageFile": "gorseller/21-gorsel.jpg",
+      "image": "gorseller/21-gorsel.jpg",
+      "audioFile": "sesler/21-sahne.mp3",
+      "speechTextFile": "21-seslendirme.txt",
+      "startFrame": 3206,
+      "endFrame": 3363,
+      "startSeconds": 106.86666666666666,
+      "endSeconds": 112.1,
+      "durationSeconds": 5.233333333333334,
+      "imageSha256": "fddfc2e592a3966120f2b377ccc33813c210094d6b119607cd72de292018c16f",
+      "audioDurationSeconds": 5.28
+    },
+    {
+      "number": 22,
+      "speaker": "Sınıf başkanı",
+      "text": "Ayrıca; insanın maymundan geldiğini iddia ediyorsunuz.",
+      "chapter": "İnsan ve maymun",
+      "lines": [
+        {
+          "speaker": "Sınıf başkanı",
+          "role": "baskan",
+          "text": "Ayrıca; insanın maymundan geldiğini iddia ediyorsunuz.",
+          "startSeconds": 112.387,
+          "endSeconds": 115.967
+        }
+      ],
+      "sourceImage": "22.jpg",
+      "imageFile": "gorseller/22-gorsel.jpg",
+      "image": "gorseller/22-gorsel.jpg",
+      "audioFile": "sesler/22-sahne.mp3",
+      "speechTextFile": "22-seslendirme.txt",
+      "startFrame": 3363,
+      "endFrame": 3487,
+      "startSeconds": 112.1,
+      "endSeconds": 116.23333333333333,
+      "durationSeconds": 4.13333333333334,
+      "imageSha256": "ce6688b683b0a3e9b44ed8a910c1e98c0c4740874ba50c74ce60c4fb78cc2576",
+      "audioDurationSeconds": 4.176
+    },
+    {
+      "number": 23,
+      "speaker": "Sınıf başkanı",
+      "text": "Farz edelim insan maymundan gelmiş, maymunu insana dönüştürmek; basit bir iş midir?",
+      "chapter": "İnsan ve maymun",
+      "lines": [
+        {
+          "speaker": "Sınıf başkanı",
+          "role": "baskan",
+          "text": "Farz edelim insan maymundan gelmiş, maymunu insana dönüştürmek; basit bir iş midir?",
+          "startSeconds": 116.517,
+          "endSeconds": 122.39
+        }
+      ],
+      "sourceImage": "23.jpg",
+      "imageFile": "gorseller/23-gorsel.jpg",
+      "image": "gorseller/23-gorsel.jpg",
+      "audioFile": "sesler/23-sahne.mp3",
+      "speechTextFile": "23-seslendirme.txt",
+      "startFrame": 3487,
+      "endFrame": 3680,
+      "startSeconds": 116.23333333333333,
+      "endSeconds": 122.66666666666667,
+      "durationSeconds": 6.433333333333337,
+      "imageSha256": "23da65862ccfae0023f84d569324d3702a36d5ee63bf6dee3dd0dbc6457322a0",
+      "audioDurationSeconds": 6.48
+    },
+    {
+      "number": 24,
+      "speaker": "Sınıf başkanı",
+      "text": "İnsan da maymun da tahtadaki resimden daha basit bir sanat eseri mi ki?",
+      "chapter": "İnsan ve maymun",
+      "lines": [
+        {
+          "speaker": "Sınıf başkanı",
+          "role": "baskan",
+          "text": "İnsan da maymun da tahtadaki resimden daha basit bir sanat eseri mi ki?",
+          "startSeconds": 122.94,
+          "endSeconds": 127.335
+        }
+      ],
+      "sourceImage": "24.jpg",
+      "imageFile": "gorseller/24-gorsel.jpg",
+      "image": "gorseller/24-gorsel.jpg",
+      "audioFile": "sesler/24-sahne.mp3",
+      "speechTextFile": "24-seslendirme.txt",
+      "startFrame": 3680,
+      "endFrame": 3828,
+      "startSeconds": 122.66666666666667,
+      "endSeconds": 127.6,
+      "durationSeconds": 4.933333333333323,
+      "imageSha256": "3c8a5faee8d1e82dc2c8f85a655beed7d0b4a47f2e33b2bf73025ca6420e7427",
+      "audioDurationSeconds": 4.968
+    },
+    {
+      "number": 25,
+      "speaker": "Sınıf başkanı",
+      "text": "İnsanın, maymunun sanatkârını aramıyorsunuz da; tahtadaki resmin sanatkârını arıyorsunuz…!",
+      "chapter": "Sanatkâr",
+      "lines": [
+        {
+          "speaker": "Sınıf başkanı",
+          "role": "baskan",
+          "text": "İnsanın, maymunun sanatkârını aramıyorsunuz da; tahtadaki resmin sanatkârını arıyorsunuz…!",
+          "startSeconds": 127.885,
+          "endSeconds": 133.496
+        }
+      ],
+      "sourceImage": "25.jpg",
+      "imageFile": "gorseller/25-gorsel.jpg",
+      "image": "gorseller/25-gorsel.jpg",
+      "audioFile": "sesler/25-sahne.mp3",
+      "speechTextFile": "25-seslendirme.txt",
+      "startFrame": 3828,
+      "endFrame": 4013,
+      "startSeconds": 127.6,
+      "endSeconds": 133.76666666666668,
+      "durationSeconds": 6.166666666666686,
+      "imageSha256": "dd6d52de9240e9ee6081e744bf3c79e5be60fc6506bcaccd696d538af180d688",
+      "audioDurationSeconds": 6.192
+    },
+    {
+      "number": 26,
+      "speaker": "Sınıf başkanı",
+      "text": "Öyle ise basit bir resim dahi sanatkârı olan bir ressamın varlığına işaret ediyorsa,",
+      "chapter": "Sanatkâr",
+      "lines": [
+        {
+          "speaker": "Sınıf başkanı",
+          "role": "baskan",
+          "text": "Öyle ise basit bir resim dahi sanatkârı olan bir ressamın varlığına işaret ediyorsa,",
+          "startSeconds": 134.046,
+          "endSeconds": 139.181
+        }
+      ],
+      "sourceImage": "26.jpg",
+      "imageFile": "gorseller/26-gorsel.jpg",
+      "image": "gorseller/26-gorsel.jpg",
+      "audioFile": "sesler/26-sahne.mp3",
+      "speechTextFile": "26-seslendirme.txt",
+      "startFrame": 4013,
+      "endFrame": 4184,
+      "startSeconds": 133.76666666666668,
+      "endSeconds": 139.46666666666667,
+      "durationSeconds": 5.699999999999989,
+      "imageSha256": "4dbe3e80ae8c82bed3ee31a176969abbb2740059c25ee23b50690cbffbafaa92",
+      "audioDurationSeconds": 5.736
+    },
+    {
+      "number": 27,
+      "speaker": "Sınıf başkanı",
+      "text": "bu kadar mükemmel sanat eseri olan kâinat, içindekiler ve insan;",
+      "chapter": "Sanatkâr",
+      "lines": [
+        {
+          "speaker": "Sınıf başkanı",
+          "role": "baskan",
+          "text": "bu kadar mükemmel sanat eseri olan kâinat, içindekiler ve insan;",
+          "startSeconds": 139.731,
+          "endSeconds": 144.226
+        }
+      ],
+      "sourceImage": "27.jpg",
+      "imageFile": "gorseller/27-gorsel.jpg",
+      "image": "gorseller/27-gorsel.jpg",
+      "audioFile": "sesler/27-sahne.mp3",
+      "speechTextFile": "27-seslendirme.txt",
+      "startFrame": 4184,
+      "endFrame": 4335,
+      "startSeconds": 139.46666666666667,
+      "endSeconds": 144.5,
+      "durationSeconds": 5.033333333333331,
+      "imageSha256": "2d57bfb44fe609c931b8f30fe31d3740aeba2ab7df9e5d47d82472ddc54d8329",
+      "audioDurationSeconds": 5.064
+    },
+    {
+      "number": 28,
+      "speaker": "Sınıf başkanı",
+      "text": "sonsuz bir ilim, güç, kuvvet, kudret sahibi bir sanatkârın varlığına işaret etmez mi?”",
+      "chapter": "Sanatkâr",
+      "lines": [
+        {
+          "speaker": "Sınıf başkanı",
+          "role": "baskan",
+          "text": "sonsuz bir ilim, güç, kuvvet, kudret sahibi bir sanatkârın varlığına işaret etmez mi?”",
+          "startSeconds": 144.776,
+          "endSeconds": 151.025
+        }
+      ],
+      "sourceImage": "28.jpg",
+      "imageFile": "gorseller/28-gorsel.jpg",
+      "image": "gorseller/28-gorsel.jpg",
+      "audioFile": "sesler/28-sahne.mp3",
+      "speechTextFile": "28-seslendirme.txt",
+      "startFrame": 4335,
+      "endFrame": 4585,
+      "startSeconds": 144.5,
+      "endSeconds": 152.83333333333334,
+      "durationSeconds": 8.333333333333343,
+      "imageSha256": "3cb4782c7505c52392e7555b0101da6e0a2c58f814fb4dbf162c2c65fecbfdf1",
+      "audioDurationSeconds": 8.352
+    }
+  ]
+}
