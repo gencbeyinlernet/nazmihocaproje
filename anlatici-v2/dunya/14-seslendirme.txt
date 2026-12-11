@@ -1,0 +1,1 @@
+Bir tıra kapasitesinden fazla yük yüklense, yokuşta zorlanır, çekemez.
