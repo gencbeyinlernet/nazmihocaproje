@@ -104,6 +104,103 @@ def tts(text, voice=None):
         import time; time.sleep(5 * (attempt + 1))
 
 
+# --- Çok sesli anlatım: konuşan her karakter kendi sesiyle konuşur ---------------------------
+_girls = set(NAMER.OLD_GIRLS) | set(NAMER.GIRLS); _boys = set(NAMER.OLD_BOYS) | set(NAMER.BOYS)
+import re as _re2
+_QUOTE = _re2.compile(r'(?:(?P<pre>[^.?!:]*?)\b(?P<name>%s), )?“(?P<q>[^”]{4,})”,? (?:diye (?:sorar|sordu)|der|dedi)\.' )
+_COLON = _re2.compile(r'(?P<lead>[^.?!]*?: )“(?P<q>[^”]{4,})”')
+
+
+def dialogue_parts(scene, characters):
+    """Sahne metnini (rol, metin) parçalarına böler. Rol: 'anlatici' ya da karakterin özgün adı."""
+    sp, t = scene.get('speaker', 'Anlatıcı'), scene['text'].strip()
+    if sp and sp != 'Anlatıcı':
+        return [(sp, t)]
+    names = [n for n in (characters or []) if n]
+    if not names:
+        return [('anlatici', t)]
+    rx = _re2.compile(_QUOTE.pattern % '|'.join(map(_re2.escape, names)))
+    parts, pos = [], 0
+    for m in rx.finditer(t):
+        name = m.group('name')
+        if not name:  # konuşanı belirtilmeyen alıntı: anlatıcıda kalır
+            continue
+        before = t[pos:m.start()].strip()
+        if before: parts.append(('anlatici', before))
+        q = m.group('q').strip().rstrip(',').strip()
+        if q[-1] not in '.?!…': q += '.'
+        parts.append((name, q)); pos = m.end()
+    rest = t[pos:].strip()
+    if rest:
+        m = _COLON.search(rest)
+        speaker = next((n for n in names if m and _re2.search(r'\b' + _re2.escape(n) + r'\b', m.group('lead'))), None)
+        if m and speaker:
+            if m.group('lead').strip(): parts.append(('anlatici', (rest[:m.start()] + m.group('lead')).strip()))
+            q = m.group('q').strip()
+            if q[-1] not in '.?!…': q += '.'
+            parts.append((speaker, q))
+            if rest[m.end():].strip(): parts.append(('anlatici', rest[m.end():].strip()))
+        else:
+            parts.append(('anlatici', rest))
+    return parts or [('anlatici', t)]
+
+
+def role_voices(roles, narrator):
+    """Karakterlere anlatıcıdan farklı sesler atar (kız: jessica/laura, erkek: liam/will, öğretmen: daniel)."""
+    pool = {'k': ['jessica', 'laura'], 'e': ['liam', 'will']}; out = {'anlatici': narrator}
+    for r in roles:
+        if r in out: continue
+        if r == 'Öğretmen': out[r] = 'daniel' if narrator != 'daniel' else 'charlie'; continue
+        g = 'k' if r in _girls else 'e'
+        cand = [v for v in pool[g] if v != narrator and v not in out.values()] or pool[g]
+        out[r] = cand[0]
+    return out
+
+
+def tts_parts(sid, d, parts, voices):
+    """Her parçayı kendi sesiyle seslendirir; sesleri birleştirip tek bir harf zamanlaması döndürür."""
+    GAP = 0.35
+    chars, st, en, wavs, t0 = [], [], [], [], 0.0
+    for k, (role, text) in enumerate(parts):
+        v = voices[role]; key = hashlib.sha256(f'{v}|{TELAFFUZ.for_tts(text)}'.encode()).hexdigest()[:16]
+        cf = d / f'parca-{key}.json'
+        if cf.exists():
+            r = json.loads(cf.read_text())
+        else:
+            est = reserve(sid, text)
+            try:
+                r = tts(TELAFFUZ.for_tts(text), v)
+            except Exception:
+                settle(sid, est, 0); raise
+            settle(sid, est, r.pop('_cost', None)); cf.write_text(json.dumps(r))
+        mp3 = d / f'.parca-{k:02d}.mp3'; mp3.write_bytes(base64.b64decode(r['audio_base64']))
+        wav = d / f'.parca-{k:02d}.wav'
+        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(mp3), '-ar', '44100', '-ac', '1', str(wav)], check=True)
+        dur = nar.duration(wav)
+        al = TELAFFUZ.remap_alignment(text, r['alignment'])
+        if k:
+            gap = GAP if parts[k - 1][0] != role else 0.12
+            chars.append(' '); st.append(t0); en.append(t0 + gap); t0 += gap
+            wavs.append(('sil', gap))
+        chars += al['characters']; st += [t0 + x for x in al['character_start_times_seconds']]; en += [t0 + x for x in al['character_end_times_seconds']]
+        wavs.append(('wav', wav)); t0 += dur
+    lst = d / '.liste.txt'; lines = []
+    for kind, val in wavs:
+        if kind == 'wav': lines.append(f"file '{val}'")
+        else:
+            sil = d / f'.sessiz-{len(lines)}.wav'
+            subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', f'{val:.3f}', str(sil)], check=True)
+            lines.append(f"file '{sil}'")
+    lst.write_text('\n'.join(lines))
+    out = d / '.birlesik.mp3'
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', str(lst), '-c:a', 'libmp3lame', '-b:a', '128k', str(out)], check=True)
+    audio = base64.b64encode(out.read_bytes()).decode()
+    for f in d.glob('.parca-*'): f.unlink()
+    for f in d.glob('.sessiz-*.wav'): f.unlink()
+    lst.unlink(); out.unlink()
+    return {'audio_base64': audio, 'alignment': {'characters': chars, 'character_start_times_seconds': st, 'character_end_times_seconds': en}}
+
+
 def photo_image(photo, cache):
     dest = cache / f"{photo['key']}.png"
     if not dest.exists():
@@ -126,18 +223,25 @@ def build(story, photos, out, cache, art=None, filler=(), posters=None):
         return ' '.join(x for x in _re.split(r'(?<=[.!?])\s+', t.strip()) if x and x not in filler)
     names = NAMES.get(sid, {})
     _n = (lambda t: NAMER.rename(t, names)) if names else (lambda t: t)
-    segs = [{'text': _n(_clean(s['text'])), 'photo': s['photo']} for s in story['scenes'] if _clean(s['text'])]
+    segs = []
+    for s in story['scenes']:
+        if not _clean(s['text']):
+            continue
+        prts = [(r, _n(_clean(x)) if r == 'anlatici' else _n(x)) for r, x in dialogue_parts(dict(s, text=s['text']), story.get('characters'))]
+        prts = [(r, x) for r, x in prts if x]
+        segs.append({'text': ' '.join(x for _, x in prts), 'photo': s['photo'], 'parts': prts})
     if posters and (posters / f'{sid}.png').exists():
         segs[0]['art'] = str(posters / f'{sid}.png')  # açılış görseli: videoya özel kapak
     if sid in EXTEND:  # önemli konular: ek açıklama sahneleri, son düşünme sorusundan önce
-        extra = [{'text': _n(x['text']), 'photo': x['photo']} for x in EXTEND[sid]]
+        extra = [{'text': _n(x['text']), 'photo': x['photo'], 'parts': [('anlatici', _n(x['text']))]} for x in EXTEND[sid]]
         segs = segs[:-1] + extra + segs[-1:]
     if story.get('core'):
         # Ana fikir çoğu hikâyede zaten bir sahnede geçer; kapanışta yalnız ilk cümlesi özet olarak okunur.
         import re as _re
         # "Hz." kısaltması ve "17–27. ayetler" gibi sayılardaki nokta cümle sonu sayılmaz.
         first = _re.split(r'(?<=[.!?])(?<!Hz\.)(?<!\d\.)\s+', story['core'].strip())[0]
-        segs.append({'text': story.get('coreHead', 'Bu hikâyenin mesajı: ') + first, 'photo': 'reflect' if 'reflect' in photos else segs[-1]['photo']})
+        _ct = story.get('coreHead', 'Bu hikâyenin mesajı: ') + first
+        segs.append({'text': _ct, 'photo': 'reflect' if 'reflect' in photos else segs[-1]['photo'], 'parts': [('anlatici', _ct)]})
     style = None
     if art and (art / sid).is_dir():
         style = 'animation'
@@ -153,7 +257,15 @@ def build(story, photos, out, cache, art=None, filler=(), posters=None):
         if cached_text == ' '.join(x['text'] for x in full):
             segs, text = full, cached_text  # önceki sürümle üretilmiş ses: yeniden kredi harcanmaz
     voice = voice_key(sid)
-    if cachef.exists() and json.loads(cachef.read_text())['text'] == text and json.loads(cachef.read_text()).get('voice', VOICE_DEFAULT) == voice:
+    multi = any(r != 'anlatici' for sg in segs for r, _ in sg.get('parts', []))
+    if multi:
+        roles = [r for sg in segs for r, _ in sg['parts']]
+        vmap = role_voices(roles, voice)
+        parts = [p for sg in segs for p in sg['parts']]
+        assert ' '.join(x for _, x in parts) == text, sid
+        r = tts_parts(sid, d, parts, vmap); r['text'] = text; r['voice'] = voice; r['voices'] = vmap
+        cachef.write_text(json.dumps(r))
+    elif cachef.exists() and json.loads(cachef.read_text())['text'] == text and json.loads(cachef.read_text()).get('voice', VOICE_DEFAULT) == voice:
         r = json.loads(cachef.read_text())
     else:
         est = reserve(sid, text)
@@ -162,8 +274,7 @@ def build(story, photos, out, cache, art=None, filler=(), posters=None):
         except Exception:
             settle(sid, est, 0); raise
         settle(sid, est, r.pop('_cost', None)); r['text'] = text; r['voice'] = voice
-        assert len(r['alignment']['characters']) == len(text), sid
-        r['alignment']['characters'] = list(text)
+        r['alignment'] = TELAFFUZ.remap_alignment(text, r['alignment'])
         cachef.write_text(json.dumps(r))
     (d / 'anlatim.mp3').write_bytes(base64.b64decode(r['audio_base64']))
     al = r['alignment']; chars, st, en = al['characters'], al['character_start_times_seconds'], al['character_end_times_seconds']
@@ -224,7 +335,7 @@ def build(story, photos, out, cache, art=None, filler=(), posters=None):
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', '1', '-i', str(video), '-frames:v', '1', '-vf', 'scale=640:-2', str(d / 'kapak.jpg')], check=True)
     row = {'id': sid, 'title': story['title'], 'grade': story.get('grade', ''), 'topic': story.get('topic', ''), 'sceneCount': len(shots),
            'duration': round(total, 3), 'bytes': video.stat().st_size, 'sha256': hashlib.sha256(video.read_bytes()).hexdigest(),
-           'voice': f"ElevenLabs {VOICES[voice]['ad']} (eleven_v4_turbo)", 'voiceGender': VOICES[voice]['cinsiyet'], 'format': 'single-narrator', 'visualStyle': style or 'photo', 'extended': sid in EXTEND, 'narration': text, 'characters': list(names.values()) or None, 'message': story.get('core', '')}
+           'voice': f"ElevenLabs {VOICES[voice]['ad']} (eleven_v4_turbo)" + (' · çok sesli: ' + ', '.join(f"{('Anlatıcı' if k == 'anlatici' else names.get(k, k))} ({VOICES[v]['ad']})" for k, v in r['voices'].items()) if r.get('voices') else ''), 'voiceGender': VOICES[voice]['cinsiyet'], 'multiVoice': bool(r.get('voices')), 'format': 'single-narrator', 'visualStyle': style or 'photo', 'extended': sid in EXTEND, 'narration': text, 'characters': list(names.values()) or None, 'message': story.get('core', '')}
     (d / 'done.json').write_text(json.dumps(row, ensure_ascii=False, indent=1))
     return row
 
