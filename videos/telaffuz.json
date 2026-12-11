@@ -1,7 +1,17 @@
 {
- "aciklama": "Seslendirmede yanlış okunan kelimeler için aynı uzunlukta okunuş yazımı. Altyazıda asıl yazım görünür.",
+ "aciklama": "Seslendirmede İngilizce ya da yanlış okunan kelimeler için Türkçe okunuş yazımı. Altyazıda ve sitede asıl yazım görünür.",
  "kurallar": [
   {"kelime": "can, canı, canın, canına, canını, canım", "neden": "İngilizce 'can' gibi 'ken' okunuyordu",
-   "desen": "(?<![\\wçğıöşüâîûÇĞİÖŞÜÂÎÛ])([Cc])an(?=(ı|ın|ına|ını|ım|ımız)?(?![\\wçğıöşüâîûÇĞİÖŞÜÂÎÛ]))", "yerine": "\\1ân"}
+   "desen": "(?<![\\wçğıöşüâîûÇĞİÖŞÜÂÎÛ])([Cc])an(?=(ı|ın|ına|ını|ım|ımız)?(?![\\wçğıöşüâîûÇĞİÖŞÜÂÎÛ]))", "yerine": "\\1ân"},
+  {"kelime": "ateist, ateistler, ateizm, deist, deizm, teizm", "neden": "İngilizce 'ey-ti-ist' gibi okunuyordu",
+   "desen": "(?<![\\wçğıöşü])([AaDdTt]|[Aa]t)e(i[sz])", "yerine": "\\1ey\\2"},
+  {"kelime": "agnostisizm", "neden": "İngilizce okunuş riski", "desen": "([Aa])gnostisizm", "yerine": "\\1gnostisizim"},
+  {"kelime": "DNA", "neden": "İngilizce 'di-en-ey' okunuyordu", "desen": "\\bDNA\\b", "yerine": "De Ne A"},
+  {"kelime": "VY Canis Majoris", "neden": "İngilizce harf okunuşu", "desen": "\\bVY Canis Majoris\\b", "yerine": "Ve Ye Kanis Mayoris"},
+  {"kelime": "UY Scuti", "neden": "İngilizce harf okunuşu", "desen": "\\bUY Scuti\\b", "yerine": "U Ye Skuti"},
+  {"kelime": "11/A", "neden": "'on bir bölü a' okunabilir", "desen": "\\b11/A\\b", "yerine": "on bir A"},
+  {"kelime": "1 ve 2. ders", "neden": "sıra sayısı", "desen": "\\b1 ve 2\\. ders", "yerine": "birinci ve ikinci ders"},
+  {"kelime": "1. ders", "neden": "sıra sayısı", "desen": "\\b1\\. ders", "yerine": "birinci ders"},
+  {"kelime": "2. ders", "neden": "sıra sayısı", "desen": "\\b2\\. ders", "yerine": "ikinci ders"}
  ]
 }

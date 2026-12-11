@@ -1,33 +1,33 @@
 ﻿Sahne,Başlangıç,Bitiş,Konu,Anlatım,Görsel,Ses
-1,0.0,4.966666666666667,Güneş ve yaşam,"Güneş hiç doğmasaydı, Dünya karanlık ve donmuş bir kayaya dönerdi.",gorseller/01-gorsel.jpg,sesler/01-anlatici.mp3
-2,4.966666666666667,10.033333333333333,Güneş ve yaşam,Güneş ışığıyla bitkiler besin üretir; su döngüsü de bu enerjiyle işler.,gorseller/02-gorsel.jpg,sesler/02-anlatici.mp3
-3,10.033333333333333,14.433333333333334,Güneş ve yaşam,"Yani Güneş, Dünya'daki yaşamın temel enerji kaynaklarından biridir.",gorseller/03-gorsel.jpg,sesler/03-anlatici.mp3
-4,14.433333333333334,19.133333333333333,Güneş ve yaşam,"Bu konuyu akıl, vicdan ve bilimsel verilerle birlikte inceleyelim.",gorseller/04-gorsel.jpg,sesler/04-anlatici.mp3
-5,19.133333333333333,23.633333333333333,Güneş'in büyüklüğü,"Güneş'in hacmine, yaklaşık bir milyon üç yüz bin Dünya sığar.",gorseller/05-gorsel.jpg,sesler/05-anlatici.mp3
-6,23.633333333333333,27.8,Güneş'in büyüklüğü,Görünür yüzeyinin sıcaklığı yaklaşık beş bin beş yüz derecedir.,gorseller/06-gorsel.jpg,sesler/06-anlatici.mp3
-7,27.8,33.63333333333333,Güneş'in büyüklüğü,"Çekirdekte sıcaklık on beş milyon dereceyi bulur. Yoğunluk, suyun yüz elli katıdır.",gorseller/07-gorsel.jpg,sesler/07-anlatici.mp3
-8,33.63333333333333,39.03333333333333,Çekirdekteki enerji,Bu sıcaklık ve basınçta hidrojen çekirdekleri birleşir. Buna füzyon denir.,gorseller/08-gorsel.jpg,sesler/08-anlatici.mp3
-9,39.03333333333333,43.63333333333333,Çekirdekteki enerji,"Her saniye yaklaşık altı yüz milyon ton hidrojen, helyuma dönüşür.",gorseller/09-gorsel.jpg,sesler/09-anlatici.mp3
-10,43.63333333333333,48.7,Çekirdekteki enerji,"Aradaki yaklaşık dört milyon tonluk kütle farkı, enerji olarak açığa çıkar.",gorseller/10-gorsel.jpg,sesler/10-anlatici.mp3
-11,48.7,55.03333333333333,Enerjiyi karşılaştırmak,"Hiroşima bombası ölçü alınırsa, bu enerji saniyede yaklaşık altı trilyon bombaya denktir.",gorseller/11-gorsel.jpg,sesler/11-anlatici.mp3
-12,55.03333333333333,60.46666666666667,Dünya'ya ulaşan ışık,Bu enerji her yöne yayılır. Yok olmaz; ışınım olarak yoluna devam eder.,gorseller/12-gorsel.jpg,sesler/12-anlatici.mp3
-13,60.46666666666667,65.56666666666666,Dünya'ya ulaşan ışık,Dünya'ya ise bu enerjinin yalnızca iki virgül iki milyarda biri ulaşır.,gorseller/13-gorsel.jpg,sesler/13-anlatici.mp3
-14,65.56666666666666,69.76666666666667,Tarihsel karşılaştırma,"Bin dokuz yüz altmış birde, Novaya Zemlya'da Çar Bombası denendi.",gorseller/14-gorsel.jpg,sesler/14-anlatici.mp3
-15,69.76666666666667,74.76666666666667,Tarihsel karşılaştırma,"Tarih otuz Ekim'di; saat, evrensel saatle yaklaşık sekiz buçuktu.",gorseller/15-gorsel.jpg,sesler/15-anlatici.mp3
-16,74.76666666666667,79.9,Tarihsel karşılaştırma,Gücü genellikle elli megaton diye anılır; eski tahminlerde elli yedi geçer.,gorseller/16-gorsel.jpg,sesler/16-anlatici.mp3
-17,79.9,84.1,Tarihsel karşılaştırma,"Patlama, yaklaşık dokuz yüz altmış beş kilometre öteden görülmüştü.",gorseller/17-gorsel.jpg,sesler/17-anlatici.mp3
-18,84.1,87.8,Bir uzaklık düşünelim,"Güneş, bize yaklaşık yüz elli milyon kilometre uzaklıktadır.",gorseller/18-gorsel.jpg,sesler/18-anlatici.mp3
-19,87.8,93.46666666666667,Bir uzaklık düşünelim,"Saatte iki yüz kilometreyle durmadan gitsek, bu yol yaklaşık seksen altı yıl sürerdi.",gorseller/19-gorsel.jpg,sesler/19-anlatici.mp3
-20,93.46666666666667,98.23333333333333,Bir uzaklık düşünelim,Güneş ışığı ise aynı yolu yaklaşık sekiz dakika yirmi saniyede alır.,gorseller/20-gorsel.jpg,sesler/20-anlatici.mp3
-21,98.23333333333333,104.76666666666667,Bir uzaklık düşünelim,"Bu ışık atmosferden süzülerek bize ulaşır; ısıtır, aydınlatır ve canlılara hayat verir.",gorseller/21-gorsel.jpg,sesler/21-anlatici.mp3
-22,104.76666666666667,108.86666666666666,Soba benzetmesi,Bir sobaya yaklaştıkça ısınırız; çok yaklaşırsak yanarız.,gorseller/22-gorsel.jpg,sesler/22-anlatici.mp3
-23,108.86666666666666,114.63333333333334,Soba benzetmesi,"Güneş ise bizi uzaktan ısıtır, aydınlatır; bitkiler onun ışığıyla meyve verir.",gorseller/23-gorsel.jpg,sesler/23-anlatici.mp3
-24,114.63333333333334,120.73333333333333,Benzetmenin sınırı,"İnsanlar bombaları biriken bilgiyle yaptı. Güneş'te ise bomba yok, doğal füzyon var.",gorseller/24-gorsel.jpg,sesler/24-anlatici.mp3
-25,120.73333333333333,125.86666666666666,Güneş neden dengede,Bir tüp patlayınca yanındakiler de patlayabilir. Peki Güneş neden patlamıyor?,gorseller/25-gorsel.jpg,sesler/25-anlatici.mp3
-26,125.86666666666666,130.03333333333333,Güneş neden dengede,"Çünkü içe çeken kütleçekimi, dışa iten basınçla dengededir.",gorseller/26-gorsel.jpg,sesler/26-anlatici.mp3
-27,130.03333333333333,135.93333333333334,Güneş neden dengede,"Bu dev ateş topu dağılmadan, sönmeden milyarlarca yıldır canlıların hizmetindedir.",gorseller/27-gorsel.jpg,sesler/27-anlatici.mp3
-28,135.93333333333334,142.23333333333332,Yaratılış üzerine düşünme,"İnanan insan, bu dengede ve yaşamı taşıyan ışıkta Allah'ın yaratışını görür, şükreder.",gorseller/28-gorsel.jpg,sesler/28-anlatici.mp3
-29,142.23333333333332,148.56666666666666,Dev yıldızlar,"Güneş, VY Canis Majoris ve UY Scuti gibi dev yıldızların yanında küçük kalır.",gorseller/29-gorsel.jpg,sesler/29-anlatici.mp3
-30,148.56666666666666,153.43333333333334,Dev yıldızlar,"Kaynak metne göre birine iki milyar, diğerine beş milyar Güneş sığar.",gorseller/30-gorsel.jpg,sesler/30-anlatici.mp3
-31,153.43333333333334,158.63333333333333,Dev yıldızlar,Bunlar yaklaşık hacim oranlarıdır; kütle değildir ve ölçümler değişebilir.,gorseller/31-gorsel.jpg,sesler/31-anlatici.mp3
-32,158.63333333333333,166.26666666666668,Keşfin sonunda,"İslam inancında bu düzen, Allah'ın ilmini ve kudretini düşündürür. Merak etmeye devam et.",gorseller/32-gorsel.jpg,sesler/32-anlatici.mp3
+1,0.0,5.0,Güneş ve yaşam,"Güneş hiç doğmasaydı, Dünya karanlık ve donmuş bir kayaya dönerdi.",gorseller/01-gorsel.jpg,sesler/01-anlatici.mp3
+2,5.0,9.966666666666667,Güneş ve yaşam,Güneş ışığıyla bitkiler besin üretir; su döngüsü de bu enerjiyle işler.,gorseller/02-gorsel.jpg,sesler/02-anlatici.mp3
+3,9.966666666666667,14.466666666666667,Güneş ve yaşam,"Yani Güneş, Dünya'daki yaşamın temel enerji kaynaklarından biridir.",gorseller/03-gorsel.jpg,sesler/03-anlatici.mp3
+4,14.466666666666667,19.066666666666666,Güneş ve yaşam,"Bu konuyu akıl, vicdan ve bilimsel verilerle birlikte inceleyelim.",gorseller/04-gorsel.jpg,sesler/04-anlatici.mp3
+5,19.066666666666666,23.566666666666666,Güneş'in büyüklüğü,"Güneş'in hacmine, yaklaşık bir milyon üç yüz bin Dünya sığar.",gorseller/05-gorsel.jpg,sesler/05-anlatici.mp3
+6,23.566666666666666,27.666666666666668,Güneş'in büyüklüğü,Görünür yüzeyinin sıcaklığı yaklaşık beş bin beş yüz derecedir.,gorseller/06-gorsel.jpg,sesler/06-anlatici.mp3
+7,27.666666666666668,33.5,Güneş'in büyüklüğü,"Çekirdekte sıcaklık on beş milyon dereceyi bulur. Yoğunluk, suyun yüz elli katıdır.",gorseller/07-gorsel.jpg,sesler/07-anlatici.mp3
+8,33.5,38.766666666666666,Çekirdekteki enerji,Bu sıcaklık ve basınçta hidrojen çekirdekleri birleşir. Buna füzyon denir.,gorseller/08-gorsel.jpg,sesler/08-anlatici.mp3
+9,38.766666666666666,43.36666666666667,Çekirdekteki enerji,"Her saniye yaklaşık altı yüz milyon ton hidrojen, helyuma dönüşür.",gorseller/09-gorsel.jpg,sesler/09-anlatici.mp3
+10,43.36666666666667,48.266666666666666,Çekirdekteki enerji,"Aradaki yaklaşık dört milyon tonluk kütle farkı, enerji olarak açığa çıkar.",gorseller/10-gorsel.jpg,sesler/10-anlatici.mp3
+11,48.266666666666666,54.7,Enerjiyi karşılaştırmak,"Hiroşima bombası ölçü alınırsa, bu enerji saniyede yaklaşık altı trilyon bombaya denktir.",gorseller/11-gorsel.jpg,sesler/11-anlatici.mp3
+12,54.7,60.13333333333333,Dünya'ya ulaşan ışık,Bu enerji her yöne yayılır. Yok olmaz; ışınım olarak yoluna devam eder.,gorseller/12-gorsel.jpg,sesler/12-anlatici.mp3
+13,60.13333333333333,65.26666666666667,Dünya'ya ulaşan ışık,Dünya'ya ise bu enerjinin yalnızca iki virgül iki milyarda biri ulaşır.,gorseller/13-gorsel.jpg,sesler/13-anlatici.mp3
+14,65.26666666666667,69.66666666666667,Tarihsel karşılaştırma,"Bin dokuz yüz altmış birde, Novaya Zemlya'da Çar Bombası denendi.",gorseller/14-gorsel.jpg,sesler/14-anlatici.mp3
+15,69.66666666666667,74.73333333333333,Tarihsel karşılaştırma,"Tarih otuz Ekim'di; saat, evrensel saatle yaklaşık sekiz buçuktu.",gorseller/15-gorsel.jpg,sesler/15-anlatici.mp3
+16,74.73333333333333,79.83333333333333,Tarihsel karşılaştırma,Gücü genellikle elli megaton diye anılır; eski tahminlerde elli yedi geçer.,gorseller/16-gorsel.jpg,sesler/16-anlatici.mp3
+17,79.83333333333333,84.06666666666666,Tarihsel karşılaştırma,"Patlama, yaklaşık dokuz yüz altmış beş kilometre öteden görülmüştü.",gorseller/17-gorsel.jpg,sesler/17-anlatici.mp3
+18,84.06666666666666,87.9,Bir uzaklık düşünelim,"Güneş, bize yaklaşık yüz elli milyon kilometre uzaklıktadır.",gorseller/18-gorsel.jpg,sesler/18-anlatici.mp3
+19,87.9,93.63333333333334,Bir uzaklık düşünelim,"Saatte iki yüz kilometreyle durmadan gitsek, bu yol yaklaşık seksen altı yıl sürerdi.",gorseller/19-gorsel.jpg,sesler/19-anlatici.mp3
+20,93.63333333333334,98.36666666666666,Bir uzaklık düşünelim,Güneş ışığı ise aynı yolu yaklaşık sekiz dakika yirmi saniyede alır.,gorseller/20-gorsel.jpg,sesler/20-anlatici.mp3
+21,98.36666666666666,104.93333333333334,Bir uzaklık düşünelim,"Bu ışık atmosferden süzülerek bize ulaşır; ısıtır, aydınlatır ve canlılara hayat verir.",gorseller/21-gorsel.jpg,sesler/21-anlatici.mp3
+22,104.93333333333334,109.16666666666667,Soba benzetmesi,Bir sobaya yaklaştıkça ısınırız; çok yaklaşırsak yanarız.,gorseller/22-gorsel.jpg,sesler/22-anlatici.mp3
+23,109.16666666666667,114.86666666666666,Soba benzetmesi,"Güneş ise bizi uzaktan ısıtır, aydınlatır; bitkiler onun ışığıyla meyve verir.",gorseller/23-gorsel.jpg,sesler/23-anlatici.mp3
+24,114.86666666666666,120.8,Benzetmenin sınırı,"İnsanlar bombaları biriken bilgiyle yaptı. Güneş'te ise bomba yok, doğal füzyon var.",gorseller/24-gorsel.jpg,sesler/24-anlatici.mp3
+25,120.8,126.16666666666667,Güneş neden dengede,Bir tüp patlayınca yanındakiler de patlayabilir. Peki Güneş neden patlamıyor?,gorseller/25-gorsel.jpg,sesler/25-anlatici.mp3
+26,126.16666666666667,130.7,Güneş neden dengede,"Çünkü içe çeken kütleçekimi, dışa iten basınçla dengededir.",gorseller/26-gorsel.jpg,sesler/26-anlatici.mp3
+27,130.7,136.33333333333334,Güneş neden dengede,"Bu dev ateş topu dağılmadan, sönmeden milyarlarca yıldır canlıların hizmetindedir.",gorseller/27-gorsel.jpg,sesler/27-anlatici.mp3
+28,136.33333333333334,142.46666666666667,Yaratılış üzerine düşünme,"İnanan insan, bu dengede ve yaşamı taşıyan ışıkta Allah'ın yaratışını görür, şükreder.",gorseller/28-gorsel.jpg,sesler/28-anlatici.mp3
+29,142.46666666666667,148.06666666666666,Dev yıldızlar,"Güneş, VY Canis Majoris ve UY Scuti gibi dev yıldızların yanında küçük kalır.",gorseller/29-gorsel.jpg,sesler/29-anlatici.mp3
+30,148.06666666666666,153.03333333333333,Dev yıldızlar,"Kaynak metne göre birine iki milyar, diğerine beş milyar Güneş sığar.",gorseller/30-gorsel.jpg,sesler/30-anlatici.mp3
+31,153.03333333333333,158.0,Dev yıldızlar,Bunlar yaklaşık hacim oranlarıdır; kütle değildir ve ölçümler değişebilir.,gorseller/31-gorsel.jpg,sesler/31-anlatici.mp3
+32,158.0,165.63333333333333,Keşfin sonunda,"İslam inancında bu düzen, Allah'ın ilmini ve kudretini düşündürür. Merak etmeye devam et.",gorseller/32-gorsel.jpg,sesler/32-anlatici.mp3

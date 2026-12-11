@@ -236,6 +236,16 @@
     }
     return `<div class="mb-vgrid">${list.map(v => vcard(v, ++n)).join('')}</div>`;
   }
+  // Ders sayfası: verilen sınıfların videoları sınıf başlıklarıyla, kendi içinde konu sırasıyla.
+  function byGrades(grades) {
+    chosen = true; filter = 'all'; query = ''; shown = 9999;
+    const all = videos(), groups = grades.map(g => [g, all.filter(v => v.grade === g)]).filter(([, l]) => l.length);
+    list = groups.flatMap(([, l]) => l);
+    let n = 0;
+    const title = g => g === 'common' ? 'Ortak hikâyeler' : g + '. Sınıf';
+    return (groups.length > 1 ? `<nav class="mb-topics" aria-label="Sınıflar">${groups.map(([g, l], i) => `<a href="#" data-mb-topic="mb-g${i}">${esc(title(g))} <small>${l.length}</small></a>`).join('')}</nav>` : '') +
+      groups.map(([g, l], i) => `<section class="mb-topic" id="mb-g${i}"><h2><span>${i + 1}</span>${esc(title(g))} <small>${l.length} video</small></h2><div class="mb-vgrid">${l.map(v => vcard(v, ++n)).join('')}</div></section>`).join('');
+  }
   document.addEventListener('click', async e => {
     const sh = e.target.closest('[data-mb-share]');
     if (sh) { e.preventDefault(); const url = sh.dataset.mbShare, label = sh.querySelector('span');
@@ -248,5 +258,5 @@
     for (const [k] of GROUPS) { const l = all.filter(v => matches(v, k)); out[k] = { count: l.length, poster: l[0] ? media(l[0].poster) : '' }; }
     return out;
   }
-  window.MerakHomeGallery = { category, html, start, random, stats };
+  window.MerakHomeGallery = { category, byGrades, html, start, random, stats };
 })();

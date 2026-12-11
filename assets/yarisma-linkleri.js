@@ -14,13 +14,12 @@ window.MERAK_YARISMALAR = [
   { id: 'dunya', grup: 'seri', baslik: 'Hizmetçimiz Dünya', alt: '3. Bölüm yarışması', video: 'dunya', link: '' },
   { id: 'galaksi', grup: 'seri', baslik: 'Galaksiler ve Allahu Ekber', alt: '4. Bölüm yarışması', video: 'galaksi', link: '' },
 
-  // Sınıf yarışmaları (sinif: sınıf düzeyi; düğme o sınıfın sayfasında da çıkar)
-  { id: 'sinif-5', grup: 'sinif', baslik: '5. Sınıf Yarışması', alt: '5. sınıf videolarından sorular', sinif: '5', link: '' },
-  { id: 'sinif-6', grup: 'sinif', baslik: '6. Sınıf Yarışması', alt: '6. sınıf videolarından sorular', sinif: '6', link: '' },
-  { id: 'sinif-7', grup: 'sinif', baslik: '7. Sınıf Yarışması', alt: '7. sınıf videolarından sorular', sinif: '7', link: '' },
-  { id: 'sinif-8', grup: 'sinif', baslik: '8. Sınıf Yarışması', alt: '8. sınıf videolarından sorular', sinif: '8', link: '' },
-  { id: 'sinif-9', grup: 'sinif', baslik: '9. Sınıf Yarışması', alt: '9. sınıf videolarından sorular', sinif: '9', link: '' },
-  { id: 'sinif-10', grup: 'sinif', baslik: '10. Sınıf Yarışması', alt: '10. sınıf videolarından sorular', sinif: '10', link: '' },
-  { id: 'sinif-11', grup: 'sinif', baslik: '11. Sınıf Yarışması', alt: '11. sınıf videolarından sorular', sinif: '11', link: '' },
-  { id: 'sinif-12', grup: 'sinif', baslik: '12. Sınıf Yarışması', alt: '12. sınıf videolarından sorular', sinif: '12', link: '' }
+  // Ders yarışmaları (ders: assets/dersler.js içindeki ders kimliği; düğme o dersin sayfasında da çıkar)
+  { id: 'ders-din-ortaokul', grup: 'ders', baslik: 'Din Kültürü ve Ahlak Bilgisi (Ortaokul) Yarışması', alt: 'Din Kültürü ve Ahlak Bilgisi (Ortaokul) videolarından sorular', ders: 'din-ortaokul', link: '' },
+  { id: 'ders-fen', grup: 'ders', baslik: 'Fen Bilimleri Yarışması', alt: 'Fen Bilimleri videolarından sorular', ders: 'fen', link: '' },
+  { id: 'ders-din-lise', grup: 'ders', baslik: 'Din Kültürü ve Ahlak Bilgisi (Lise) Yarışması', alt: 'Din Kültürü ve Ahlak Bilgisi (Lise) videolarından sorular', ders: 'din-lise', link: '' },
+  { id: 'ders-biyoloji', grup: 'ders', baslik: 'Biyoloji Yarışması', alt: 'Biyoloji videolarından sorular', ders: 'biyoloji', link: '' },
+  { id: 'ders-fizik', grup: 'ders', baslik: 'Fizik Yarışması', alt: 'Fizik videolarından sorular', ders: 'fizik', link: '' },
+  { id: 'ders-kimya', grup: 'ders', baslik: 'Kimya Yarışması', alt: 'Kimya videolarından sorular', ders: 'kimya', link: '' },
+  { id: 'ders-cografya', grup: 'ders', baslik: 'Coğrafya Yarışması', alt: 'Coğrafya videolarından sorular', ders: 'cografya', link: '' }
 ];

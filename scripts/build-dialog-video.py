@@ -43,7 +43,7 @@ def duration(p):
 
 
 def tts(voice_id, text, settings, cache):
-    key = hashlib.sha256(f'{MODEL}|{voice_id}|{json.dumps(settings, sort_keys=True)}|{text}'.encode()).hexdigest()[:20]
+    key = hashlib.sha256(f'{MODEL}|{voice_id}|{json.dumps(settings, sort_keys=True)}|{TELAFFUZ.for_tts(text)}'.encode()).hexdigest()[:20]
     mp3 = cache / f'{key}.mp3'
     if not mp3.exists():
         body = json.dumps({'text': TELAFFUZ.for_tts(text), 'model_id': MODEL, 'language_code': 'tr', 'voice_settings': settings}).encode()
@@ -66,7 +66,7 @@ def line_audio(role, text, voices, cache):
     settings = SETTINGS.get(role, SETTINGS['default'])
     if len(ids) == 1:
         return tts(ids[0], text, settings, cache)
-    key = hashlib.sha256(('koro|' + '|'.join(ids) + text).encode()).hexdigest()[:20]
+    key = hashlib.sha256(('koro|' + '|'.join(ids) + TELAFFUZ.for_tts(text)).encode()).hexdigest()[:20]
     out = cache / f'{key}-koro.wav'
     if not out.exists():
         parts = [tts(v, text, settings, cache) for v in ids]

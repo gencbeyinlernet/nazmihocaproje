@@ -24,7 +24,7 @@
   const FAQ = [
     { k: 'merak bahcesi nedir site amac ne ise yarar platform hakkinda', a: () => `Merak Bahçesi; din kültürü ve değerler konularını <b>kısa, görselli ve tek anlatıcılı videolarla</b> anlatan ücretsiz bir eğitim sitesidir. Her video bir soruyla başlar; izle, düşün, sınıfta paylaş. 🌱<br>${link('#k=nedir', 'Merak Bahçesi Nedir?')}` },
     { k: 'ucretsiz para ucret odeme uyelik kayit', a: () => `Merak Bahçesi <b>tamamen ücretsizdir</b>. Üyelik ya da kayıt gerekmez; öğretmen ve öğrenciler derste ve evde serbestçe kullanabilir. 💚` },
-    { k: 'sinif sinifim sec hangi sinifa icerik uniteler', a: () => `Ana sayfadaki <b>“Sınıfını Seç”</b> bölümünden sınıfına dokun; videolar konulara (ünitelere) göre sıralanır. 🎒<br>${[5, 6, 7, 8, 9, 10, 11, 12].map(g => link('#k=' + g, g + '. Sınıf')).join(' ')}` },
+    { k: 'ders dersler dersim sinif sinifim sec hangi icerik uniteler', a: () => `Videolar <b>derslere göre</b> ayrılmıştır. Ana sayfadaki <b>“Dersini Seç”</b> bölümünden dersine dokun. 🎒<br>${link('#k=dersler', 'Dersler')}` },
     { k: 'indir indirilir indirme kaydet telefona bilgisayara mp4', a: () => `Her video kartında sarı <b>⬇ İndir</b> düğmesi var. Dokununca video (mp4) cihazına kaydedilir. Video sayfalarında da indirme düğmesi bulunur.` },
     { k: 'paylas paylasma gonder whatsapp link baglanti', a: () => `Video kartındaki mavi <b>↗ Paylaş</b> düğmesine dokun. Telefonda paylaşım menüsü açılır; bilgisayarda bağlantı panoya kopyalanır. 📤` },
     { k: 'yarisma kahoot oyun katil puan bilgi yarismasi', a: () => `Videoları izledikten sonra <b>Kahoot bilgi yarışmalarına</b> katılabilirsin! 🏆 “Yarışmaya Katıl” düğmesine dokun, Kahoot açılsın. Bağlantısı henüz eklenmeyen yarışmalar “Yakında” görünür.<br>${link('#k=yarisma', 'Yarışmalara git')}` },
@@ -137,7 +137,7 @@
     const n = norm(q).trim();
     for (const [re, f] of SMALL) if (re.test(n)) return f();
     const g = n.match(/\b(5|6|7|8|9|10|11|12)\s*\.?\s*sinif/);
-    if (g) return `${g[1]}. sınıfın videoları konulara göre sıralı. 🎒<br>${link('#k=' + g[1], g[1] + '. Sınıf videoları')}`;
+    if (g) return `Videolar derslere göre ayrılmıştır; ${g[1]}. sınıf videoları ${+g[1] < 9 ? 'ortaokul' : 'lise'} <b>Din Kültürü ve Ahlak Bilgisi</b> dersinde. 🎒<br>${link('#k=ders-din-' + (+g[1] < 9 ? 'ortaokul' : 'lise'), 'Dersi aç')} ${link('#k=dersler', 'Tüm dersler')}`;
     const qt = toks(q);
     let faq = null, fs = 0;
     FAQ.forEach(f => { const s = qt.filter(w => f.t.has(w)).length; if (s > fs) { fs = s; faq = f; } });

@@ -1,10 +1,10 @@
 const assert=require('node:assert/strict');
 require('./helpers/audio-harness.cjs')(async({page:p,base,errors,missing})=>{
- await p.goto(base);assert.equal(await p.locator('.mb-quiz-banner[href="#k=yarisma"]').count(),1);assert.equal(await p.locator('.mb-nav-quiz').count(),1);
+ await p.goto(base);assert.equal(await p.locator('.mb-quiz-banner[href="#k=yarisma"]').count(),1);assert.equal(await p.locator('.mb-foot-links a[href="#k=yarisma"]').count(),1);
  await p.click('.mb-quiz-banner');await p.waitForSelector('.mb-quiz-head');
- assert.equal(await p.locator('.mb-quiz-card').count(),13);assert.equal(await p.locator('.mb-quiz-card .is-soon').count(),13,'boş bağlantılar Yakında görünür');
+ assert.equal(await p.locator('.mb-quiz-card').count(),12);assert.equal(await p.locator('.mb-quiz-card .is-soon').count(),12,'boş bağlantılar Yakında görünür');
  assert.equal(await p.locator('a.mb-vb-quiz').count(),0);
- await p.goto(base+'#k=6');assert((await p.locator('.mb-quiz-strip').innerText()).includes('6. Sınıf Yarışması'));
+ await p.goto(base+'#k=ders-fen');assert((await p.locator('.mb-quiz-strip').innerText()).includes('Fen'));
  await p.goto(base+'#k=yeni');assert.equal(await p.locator('.mb-new-card .mb-vb-quiz').count(),5);
  // Bağlantı eklenince düğme Kahoot'u yeni sekmede açar; güvensiz bağlantı kabul edilmez.
  await p.evaluate(()=>{MERAK_YARISMALAR[0].link='https://kahoot.it/challenge/123';MERAK_YARISMALAR[1].link='javascript:alert(1)';location.hash='#k=yarisma';});

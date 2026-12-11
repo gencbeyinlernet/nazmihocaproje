@@ -69,7 +69,8 @@ def tts(text, out):
     except urllib.error.HTTPError as e:
         sys.exit(f'ElevenLabs hatası {e.code}: {e.read()[:600].decode(errors="replace")}')
     (out / 'anlatim.mp3').write_bytes(base64.b64decode(r['audio_base64']))
-    al = r['alignment']; assert len(al['characters']) == len(text); al['characters'] = list(text)  # altyazı asıl yazımla
+    al = r['alignment']; assert len(al['characters']) == len(TELAFFUZ.for_tts(text))
+    al = TELAFFUZ.remap_alignment(text, al)  # altyazı asıl yazımla, zamanlama okunuştan
     (out / '.alignment.json').write_text(json.dumps({'text': text, 'alignment': al}, ensure_ascii=False))
 
 

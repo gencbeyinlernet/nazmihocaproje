@@ -1,20 +1,20 @@
 // Ana sayfa (referans düzen): logo, banner, sınıf kutuları, ekstra içerikler; kutular kategori sayfası açar.
 const assert=require('node:assert/strict');
 require('./helpers/audio-harness.cjs')(async({page,base,errors,missing})=>{
- await page.goto(base);await page.waitForSelector('.mb-grade');
+ await page.goto(base);await page.waitForSelector('.mb-ders');
  assert.equal(await page.locator('[data-intro-player]').count(),0,'öne çıkan videolar kaldırıldı');
  assert.equal(await page.locator('.home-gallery').count(),0,'ana sayfada galeri yok');
- assert.equal(await page.locator('.mb-grade').count(),8);assert.equal(await page.locator('.mb-series-card').count(),6);
+ assert.equal(await page.locator('.mb-ders').count(),7);assert.equal(await page.locator('.mb-series-card').count(),6);assert.equal(await page.locator('.mb-purpose').count(),1,'akıllı tahta amaç notu');
  assert(await page.locator('.mb-banner .mb-slide').count()>=3);assert.equal(await page.locator('.mb-slide.is-on').count(),1);
  const first=await page.locator('.mb-slide.is-on').getAttribute('href');await page.click('.mb-arrow.is-next');assert.notEqual(await page.locator('.mb-slide.is-on').getAttribute('href'),first);
  for(const width of [320,390,768,1440]){await page.setViewportSize({width,height:1000});assert(!await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),'taşma '+width);}
  // Sınıf kutusu → kategori sayfası
- await page.click('.mb-grade[data-g="6"]');await page.waitForSelector('.mb-page-head h1');
- assert.equal(await page.locator('.mb-page-head h1').innerText(),'6. Sınıf');
- const n=+(await page.locator('.mb-count b').innerText());assert(n>0);assert.equal(await page.locator('.mb-cat .hg-card').count(),n);
+ await page.click('.mb-ders[href="#k=ders-din-ortaokul"]');await page.waitForSelector('.mb-page-head h1');
+ assert.equal(await page.locator('.mb-page-head h1').innerText(),'Din Kültürü ve Ahlak Bilgisi');
+ const n=+(await page.locator('.mb-count b').innerText());assert(n>100);
  for(const width of [320,390,1440]){await page.setViewportSize({width,height:1000});assert(!await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),'kategori taşma '+width);}
- assert(await page.locator('.mb-topic').count()>1);assert.equal(await page.locator('.mb-cat .mb-vb-watch').count(),n);await page.locator('.mb-cat .mb-vb-watch').first().click();await page.waitForSelector('#hg-player[open]');await page.click('[data-hg-close]');
- await page.click('.mb-back');await page.waitForSelector('.mb-grade');assert.equal(await page.locator('.mb-page-head').count(),0);
+ assert(await page.locator('.mb-topic').count()>1);assert(await page.locator('.mb-cat .mb-vb-watch').count()>=n);await page.locator('.mb-topic button.mb-vb-watch').first().click();await page.waitForSelector('#hg-player[open]');await page.click('[data-hg-close]');
+ await page.click('.mb-back');await page.waitForSelector('.mb-ders');assert.equal(await page.locator('.mb-page-head').count(),0);
  // Ekstra içerik → kategori
  await page.click('.mb-series-card[href="#k=short"]');await page.waitForSelector('.mb-page-head h1');assert.equal(await page.locator('.mb-page-head h1').innerText(),'1 Dakikada İzle');
  // Yeni videolar
@@ -23,7 +23,7 @@ require('./helpers/audio-harness.cjs')(async({page,base,errors,missing})=>{
  assert.equal(await page.locator('.mb-cat .mb-vb-dl').count(),5);
  // Bilgi sayfaları
  await page.goto(base+'#k=nedir');await page.waitForSelector('.mb-steps');assert.equal(await page.locator('.mb-steps article').count(),3);
- await page.goto(base+'#k=siniflar');await page.waitForSelector('.mb-grade');assert.equal(await page.locator('.mb-grade').count(),8);
+ await page.goto(base+'#k=dersler');await page.waitForSelector('.mb-ders');assert.equal(await page.locator('.mb-ders').count(),7);assert.equal(await page.locator('.mb-kademe').count(),2);
  await page.goto(base);assert.equal(await page.locator('#journey-start').count(),0);
- assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);console.log('PASS: reference-style homepage (banner, 8 grade tiles, 6 extra contents, no featured videos), category pages with counts and 3-column cards, new videos, about/class pages, 320–1440px.');
+ assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);console.log('PASS: reference-style homepage (banner, 7 subject tiles, 6 extra contents, no featured videos), category pages with counts and 3-column cards, new videos, about/class pages, 320–1440px.');
 }).catch(e=>{console.error(e);process.exitCode=1});
