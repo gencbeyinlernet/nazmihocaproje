@@ -213,12 +213,17 @@
   // Ana sayfadaki sınıf kutuları ve seri kartları için sayı ve kapak.
   // Kategori sayfası: başlık ana sayfada, burada yalnız o sınıfın/konunun bütün videoları.
   // Kategori sayfası kartı: başlık üstte, görsel, altta İzle / İndir / Paylaş.
+  // Bu videoya ait Kahoot bağlantısı varsa kartta yarışma düğmesi çıkar (assets/yarisma-linkleri.js).
+  function quiz(id) {
+    const y = (window.MERAK_YARISMALAR || []).find(x => x && x.video === id), l = y && /^https:\/\/[^\s"'<>]+$/.test(y.link || '') ? y.link : '';
+    return l ? `<a class="mb-vb mb-vb-quiz" href="${esc(l)}" target="_blank" rel="noopener">🏆 <span>Yarışmaya Katıl</span></a>` : '';
+  }
   function vcard(v, n) {
     const open = `grid|${esc(v.id)}`, link = window.MerakVideos?.link?.(v.id) || location.href;
     return `<article class="mb-vcard${isDone(v.id) ? ' is-done' : ''}"><h3>${n}. Bölüm · ${esc(v.title)}</h3>
       <button type="button" class="mb-vthumb hg-card" data-hg-open="${open}" aria-label="${esc(v.title)} videosunu oynat"><span class="hg-thumb"><img src="${esc(media(v.poster))}" alt="" loading="lazy" width="640" height="360"><span class="mb-yt" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7v10l8-5z"/></svg></span><span class="hg-time">${mmss(v.duration)}</span>${v.visualStyle === 'animation' ? '<span class="hg-badge">Animasyon</span>' : ''}${isDone(v.id) ? '<span class="hg-seen">✓ İzlendi</span>' : ''}</span></button>
       <button type="button" class="mb-vb mb-vb-watch" data-hg-open="${open}">▶ İzle</button>
-      <div class="mb-vrow"><button type="button" class="mb-vb mb-vb-dl" data-video-download="${esc(media(v.src))}" data-file-name="${esc(v.id)}.mp4">⬇ <span>İndir</span></button><button type="button" class="mb-vb mb-vb-share" data-mb-share="${esc(link)}" data-title="${esc(v.title)}">↗ <span>Paylaş</span></button></div></article>`;
+      <div class="mb-vrow"><button type="button" class="mb-vb mb-vb-dl" data-video-download="${esc(media(v.src))}" data-file-name="${esc(v.id)}.mp4">⬇ <span>İndir</span></button><button type="button" class="mb-vb mb-vb-share" data-mb-share="${esc(link)}" data-title="${esc(v.title)}">↗ <span>Paylaş</span></button></div>${quiz(v.id)}</article>`;
   }
   // Sınıf sayfalarında videolar ünite/konu başlıklarına göre ayrılır; diğer sayfalarda tek liste.
   function category(k) {

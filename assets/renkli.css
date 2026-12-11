@@ -511,3 +511,34 @@ body.mb-home-view .journey-mobile-dock{display:none}
 @media(max-width:760px){.mb-vcard{padding:8px;gap:6px}.mb-vcard h3{font-size:12.5px}.mb-vb{min-height:36px;font-size:12.5px;padding:6px}.mb-vrow{gap:6px}.mb-yt{width:46px;height:32px}.mb-topic h2{font-size:16px}}
 @media(max-width:760px){.mb-vcard h3{min-height:4em}}
 .guided-app .mb-footer:before{display:none}.guided-app .mb-footer{border-top:1px solid var(--mb-line)}
+/* Sade ana sayfa: keşif yolu girişleri gizli */
+body.mb-home-view #journey-question-shortcut,body.mb-home-view #journey-menu-open{display:none}
+/* v5 · Kahoot bilgi yarışmaları */
+.mb-quiz-banner{display:flex;align-items:center;gap:14px;margin:26px auto 0;max-width:980px;padding:16px 20px;border-radius:20px;color:#fff;text-decoration:none;background:linear-gradient(120deg,#46178f 0%,#7b2cbf 55%,#f5a623 130%);box-shadow:0 10px 26px rgba(70,23,143,.28);position:relative;overflow:hidden}
+.mb-quiz-banner::after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(255,215,64,.45),transparent 70%)}
+.mb-quiz-banner-ic{flex:none;display:grid;place-items:center;width:56px;height:56px;border-radius:16px;background:#ffd23f;font-size:30px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.15)}
+.mb-quiz-banner em{display:block;font-style:normal;font-size:12px;font-weight:900;letter-spacing:1px;color:#ffd23f}
+.mb-quiz-banner b{display:block;font-size:22px;font-weight:1000;line-height:1.15}
+.mb-quiz-banner small{display:block;font-size:14px;opacity:.92}
+.mb-quiz-banner-go{margin-left:auto;flex:none;padding:10px 16px;border-radius:999px;background:#ffd23f;color:#46178f;font-weight:1000;position:relative;z-index:1}
+.mb-quiz-banner:hover{transform:translateY(-2px)}.mb-quiz-banner:focus-visible{outline:3px solid #ffd23f;outline-offset:3px}
+@media(max-width:560px){.mb-quiz-banner{flex-wrap:wrap}.mb-quiz-banner-go{margin:4px 0 0;width:100%;text-align:center}}
+.mb-quiz-head{--c:#46178f;background:linear-gradient(180deg,#efe6ff,#fff8e6)}
+.mb-quiz-badge{display:grid;place-items:center;width:64px;height:64px;margin:12px auto 8px;border-radius:50%;background:#ffd23f;font-size:34px;box-shadow:0 6px 0 #e0a800}
+.mb-quiz-steps{max-width:1100px;margin:22px auto 0}
+.mb-quiz-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.mb-quiz-card{display:flex;flex-direction:column;gap:12px;padding:18px;border-radius:18px;background:#fff;border:2px solid #ece4fb;box-shadow:0 4px 14px rgba(70,23,143,.08)}
+.mb-quiz-card>div{flex:1}.mb-quiz-card h3{margin:0 0 4px;font-size:18px;color:#2b1060}.mb-quiz-card p{margin:0;color:#5d5675;font-size:14px}
+.mb-quiz-card.is-live{border-color:#ffd23f;background:linear-gradient(180deg,#fffbea,#fff)}
+.mb-quiz-trophy{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#f1eaff;font-size:24px}
+.mb-quiz-card.is-live .mb-quiz-trophy{background:#ffd23f}
+.mb-vb-quiz{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:8px;background:#46178f;color:#fff;text-decoration:none;font-weight:900}
+.mb-vb-quiz:hover{background:#5a1fb0}
+.mb-vb-quiz.is-soon{background:#ece8f5;color:#6b6585;cursor:default;margin-top:8px}
+.mb-quiz-card .mb-vb-quiz{margin-top:0}
+.mb-quiz-strip{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin:14px auto 0;padding:10px 14px;max-width:560px;border-radius:16px;background:#fff;border:2px dashed #cdb8f5}
+.mb-quiz-strip .mb-vb-quiz{margin:0;padding:8px 14px}
+.mb-nav-quiz>span{font-size:17px;line-height:1}
+@media(max-width:560px){.mb-quiz-steps{grid-template-columns:repeat(3,1fr)!important;gap:8px}.mb-quiz-steps article{padding:10px 6px}.mb-quiz-steps b{font-size:16px}.mb-quiz-steps p{font-size:11.5px;margin:4px 0 0}.mb-quiz-steps span{font-size:10px}.mb-quiz-badge{width:52px;height:52px;font-size:28px}}
+@media(max-width:380px){.guided-app .hx-intro h1.mb-big-logo{font-size:40px;letter-spacing:-1.5px;white-space:nowrap}.mb-nav-link{font-size:11.5px;padding:5px 6px}.mb-nav-quiz>span{display:none}}
+@media(max-width:560px){.mb-quiz-grid{grid-template-columns:1fr 1fr;gap:10px}.mb-quiz-card{padding:12px;gap:8px}.mb-quiz-card h3{font-size:14.5px}.mb-quiz-card p{font-size:12px}.mb-quiz-trophy{width:36px;height:36px;font-size:19px}.mb-quiz-card .mb-vb-quiz{font-size:11.5px;padding:6px 4px;min-height:34px}}

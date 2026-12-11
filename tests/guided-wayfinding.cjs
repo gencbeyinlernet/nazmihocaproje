@@ -41,7 +41,7 @@ require('./helpers/audio-harness.cjs')(async({page:p,base,errors,missing})=>{
   localStorage.setItem('merak-guided-journey-v1',JSON.stringify({grade:'5',completed:episodes.map(e=>e.id),heard:Object.fromEntries(episodes.map(e=>[e.id,e.scenes.map(s=>s.id)])),positions:Object.fromEntries(episodes.map(e=>[e.id,e.scenes.length-1])),last:''}));
   const lesson=MERAK_LESSON_ACTIVITIES.lessons['g5-1-1'],answers=lesson.quiz.map(q=>q.answer);localStorage.setItem('merak-lesson-activities-v1',JSON.stringify({version:MERAK_LESSON_ACTIVITIES.version,lessons:{'g5-1-1':{heard:lesson.sceneIds,game:{started:true,index:2,answers:lesson.game.map(q=>q.answer),tries:[1,1,1]},quiz:{active:false,index:4,answers},latest:answers,best:answers,attemptCount:1}}}));
  });
- await p.goto(base+'?test=completed');
+ await p.goto(base+'?test=completed#ekran=map');
  assert((await p.locator('h1').innerText()).includes('Bütün keşifleri tamamladın'));
  assert((await p.locator('.journey-current-copy .journey-primary').innerText()).includes('Yeniden izle'));
  assert.equal(await p.locator('.journey-route-status').first().innerText(),'Tamamlandı');

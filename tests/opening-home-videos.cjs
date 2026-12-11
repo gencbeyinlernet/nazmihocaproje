@@ -24,6 +24,6 @@ require('./helpers/audio-harness.cjs')(async({page,base,errors,missing})=>{
  // Bilgi sayfaları
  await page.goto(base+'#k=nedir');await page.waitForSelector('.mb-steps');assert.equal(await page.locator('.mb-steps article').count(),3);
  await page.goto(base+'#k=siniflar');await page.waitForSelector('.mb-grade');assert.equal(await page.locator('.mb-grade').count(),8);
- await page.goto(base);await page.locator('#journey-start').click();await page.waitForSelector('[data-grade-choice]');
+ await page.goto(base);assert.equal(await page.locator('#journey-start').count(),0);
  assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);console.log('PASS: reference-style homepage (banner, 8 grade tiles, 6 extra contents, no featured videos), category pages with counts and 3-column cards, new videos, about/class pages, 320–1440px.');
 }).catch(e=>{console.error(e);process.exitCode=1});
