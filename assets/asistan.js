@@ -28,7 +28,7 @@
     { k: 'indir indirilir indirme kaydet telefona bilgisayara mp4', a: () => `Her video kartında sarı <b>⬇ İndir</b> düğmesi var. Dokununca video (mp4) cihazına kaydedilir. Video sayfalarında da indirme düğmesi bulunur.` },
     { k: 'paylas paylasma gonder whatsapp link baglanti', a: () => `Video kartındaki mavi <b>↗ Paylaş</b> düğmesine dokun. Telefonda paylaşım menüsü açılır; bilgisayarda bağlantı panoya kopyalanır. 📤` },
     { k: 'yarisma kahoot oyun katil puan bilgi yarismasi', a: () => `Videoları izledikten sonra <b>Kahoot bilgi yarışmalarına</b> katılabilirsin! 🏆 “Yarışmaya Katıl” düğmesine dokun, Kahoot açılsın. Bağlantısı henüz eklenmeyen yarışmalar “Yakında” görünür.<br>${link('#k=yarisma', 'Yarışmalara git')}` },
-    { k: 'yeni seri bolum yeni videolar bolumler', a: () => `Yeni seri: <b>Allah Ne Kadar Büyüktür?</b> 4 bölümdür: Allah Ne Kadar Büyüktür?, İnsan ve Robot, Hizmetçimiz Dünya, Galaksiler ve Allahu Ekber. ✨<br>${link('#k=yeni', 'Yeni videoları aç')}` },
+    { k: 'yeni seri bolum yeni videolar bolumler', a: () => `En yeni video: <b>Tebeşir Çizdi Hocam</b> 🎬 Seri: <b>Allah Ne Kadar Büyüktür?</b> 4 bölümdür: Allah Ne Kadar Büyüktür?, İnsan ve Robot, Hizmetçimiz Dünya, Galaksiler ve Allahu Ekber. ✨<br>${link('#k=yeni', 'Yeni videoları aç')}` },
     { k: 'ogretmen ogretmenler alan ders sinifta kullan', a: () => `Öğretmenler için sağ üstte <b>“Öğretmen alanı”</b> var. Videoları derste açabilir, indirip internetsiz gösterebilir ya da öğrencilerle paylaşabilirsiniz.<br>${link('hikayeler/', 'Öğretmen alanı')}` },
     { k: 'altyazi ses sesi duyamiyorum hiz yavas hizli', a: () => `Videolar Türkçe altyazılıdır. Ses gelmiyorsa cihazının sesini ve sessiz modu kontrol et; oynatıcıdaki ayarlardan hızı değiştirebilirsin. 🔊` },
     { k: 'kisa bir dakika animasyon ayrintili anlatim saraydan dunyaya igneden kainata', a: () => `Ekstra içerikler: ${link('#k=short', '1 Dakikada İzle')} ${link('#k=animation', 'Animasyonlar')} ${link('#k=extended', 'Ayrıntılı Anlatımlar')} ${link('#k=common', 'Saraydan Dünyaya')} ${link('igneden-kainata/', 'İğneden Kâinata')}` },
@@ -46,7 +46,7 @@
   let KB = null, loading = null;
   function load() {
     if (KB) return Promise.resolve(KB);
-    return loading ||= fetch(R('assets/asistan-kaynak.json?v=1')).then(r => r.json()).then(d => {
+    return loading ||= fetch(R('assets/asistan-kaynak.json?v=2')).then(r => r.json()).then(d => {
       const df = new Map(); let total = 0;
       d.items.forEach(it => { it.tk = toks(it.t); total += it.tk.length; it.tf = new Map(); it.tk.forEach(w => it.tf.set(w, (it.tf.get(w) || 0) + 1)); it.tf.forEach((_, w) => df.set(w, (df.get(w) || 0) + 1)); });
       d.df = df; d.avg = total / d.items.length; return KB = d;

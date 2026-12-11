@@ -1,0 +1,331 @@
+{
+ "meta": {
+  "id": "tebesir",
+  "title": "Tebeşir Çizdi Hocam",
+  "fullTitle": "Kâinat ve içindekiler, tesadüfen kendi kendine meydana gelebilir mi? İnsanlar maymundan türeyebilir mi?",
+  "order": 5,
+  "videoFile": "tebesir-diyalog.mp4",
+  "message": "Basit bir resim bile bir ressamı gösterir; kâinat da sonsuz ilim ve kudret sahibi bir Sanatkârı gösterir.",
+  "adaptation": "Metin, Nazmi Bozoğlan’ın Ateizm-Deizm kitabındaki hikâyeden kelimesi kelimesine alınmıştır; yalnızca satır sonu tireleri ve tırnak boşlukları düzeltilmiştir. Dışarıdan metin eklenmemiştir.",
+  "voices": {
+   "anlatici": "Anlatıcı",
+   "ogretmen": "Biyoloji öğretmeni",
+   "baskan": "Sınıf başkanı",
+   "koro": "Öğrenciler"
+  },
+  "roles": {
+   "anlatici": "george",
+   "ogretmen": "daniel",
+   "baskan": "liam",
+   "koro": [
+    "will",
+    "charlie",
+    "jessica",
+    "laura",
+    "matilda"
+   ]
+  }
+ },
+ "segments": [
+  {
+   "chapter": "Giriş",
+   "image": "01.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Kâinat ve içindekiler, tesadüfen kendi kendine meydana gelebilir mi? İnsanlar maymundan türeyebilir mi?"
+    }
+   ]
+  },
+  {
+   "chapter": "Fen lisesi",
+   "image": "02.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Bir fen lisesinde, günlerden pazartesi 11/A şubesi; 1 ve 2. ders biyoloji…"
+    }
+   ]
+  },
+  {
+   "chapter": "1. ders",
+   "image": "03.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Biyoloji öğretmeni 1. derste öğrencilere “kâinatın ve içindekilerin tesadüfen meydana geldiğini, insanların maymundan türediğini” anlatıyor."
+    }
+   ]
+  },
+  {
+   "chapter": "Teneffüs",
+   "image": "04.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Teneffüs zili çalıyor öğretmen dışarı çıkıyor."
+    }
+   ]
+  },
+  {
+   "chapter": "Plan",
+   "image": "05.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Sınıf başkanı dersliğin kapısını kapatıp sınıftaki arkadaşları ile bir plan yapıyor."
+    }
+   ]
+  },
+  {
+   "chapter": "Plan",
+   "image": "06.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Tahtaya bir maymun resmi çiziyorlar, maymunun başını da hocanın başına benzetiyorlar."
+    }
+   ]
+  },
+  {
+   "chapter": "2. ders",
+   "image": "07.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "2. ders zili çalıyor. Biyoloji hocası tekrar sınıfa geliyor."
+    }
+   ]
+  },
+  {
+   "chapter": "2. ders",
+   "image": "08.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Yazı tahtasına bir bakıyor ki ne görsün."
+    }
+   ]
+  },
+  {
+   "chapter": "2. ders",
+   "image": "09.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Tahtaya bir maymun resmi çizilmiş, maymunun başı da kendisine benzetilmiş…"
+    }
+   ]
+  },
+  {
+   "chapter": "Öfke",
+   "image": "10.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Tabi biyoloji hocası küplere biniyor, sinirleniyor."
+    }
+   ]
+  },
+  {
+   "chapter": "Kim çizdi?",
+   "image": "11.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Öğrencilere:"
+    },
+    {
+     "speaker": "ogretmen",
+     "text": "“Çabuk söyleyin bu resmi kim çizdi?”"
+    }
+   ]
+  },
+  {
+   "chapter": "Kim çizdi?",
+   "image": "12.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Öğrenciler hep birlikte:"
+    },
+    {
+     "speaker": "koro",
+     "text": "“Tebeşir çizdi hocam.”"
+    }
+   ]
+  },
+  {
+   "chapter": "Kim çizdi?",
+   "image": "13.jpg",
+   "lines": [
+    {
+     "speaker": "ogretmen",
+     "text": "“Yalan söylemeyin, çabuk söyleyin kim çizdi bu resmi diyorum?”"
+    }
+   ]
+  },
+  {
+   "chapter": "Kim çizdi?",
+   "image": "14.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Öğrenciler yine hep birlikte:"
+    },
+    {
+     "speaker": "koro",
+     "text": "“Tebeşir çizdi hocam.”"
+    },
+    {
+     "speaker": "anlatici",
+     "text": "diyorlar."
+    }
+   ]
+  },
+  {
+   "chapter": "Disiplin",
+   "image": "15.jpg",
+   "lines": [
+    {
+     "speaker": "ogretmen",
+     "text": "“Çabuk söyleyin, bakın şayet kimin çizdiğini söylemezseniz, bütün sınıfı disipline vereceğim,”"
+    },
+    {
+     "speaker": "anlatici",
+     "text": "diyor."
+    }
+   ]
+  },
+  {
+   "chapter": "Sınıf başkanı",
+   "image": "16.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Bu defa sınıf başkanı ayağa kalkıyor:"
+    }
+   ]
+  },
+  {
+   "chapter": "Sınıf başkanı",
+   "image": "17.jpg",
+   "lines": [
+    {
+     "speaker": "baskan",
+     "text": "“Peki, hocam siz önceki derste kâinatın ve içindekilerin, tesadüfen kendi kendine meydana geldiği söylediniz."
+    }
+   ]
+  },
+  {
+   "chapter": "Tebeşir",
+   "image": "18.jpg",
+   "lines": [
+    {
+     "speaker": "baskan",
+     "text": "Bu kadar mükemmel bir kâinatın ve içindekilerin, tesadüfen kendi kendine meydana geldiğine inanıyorsunuz da"
+    }
+   ]
+  },
+  {
+   "chapter": "Tebeşir",
+   "image": "19.jpg",
+   "lines": [
+    {
+     "speaker": "baskan",
+     "text": "çok basit bir iş olan; bir tebeşirin sizin resminizi yapmasına niye inanmıyorsunuz?"
+    }
+   ]
+  },
+  {
+   "chapter": "Ressam",
+   "image": "20.jpg",
+   "lines": [
+    {
+     "speaker": "baskan",
+     "text": "Basit bir resmin ressamını arıyorsunuz da;"
+    }
+   ]
+  },
+  {
+   "chapter": "Ressam",
+   "image": "21.jpg",
+   "lines": [
+    {
+     "speaker": "baskan",
+     "text": "bu kadar mükemmel kâinatın ve içindekilerin sanatkârını niye aramıyorsunuz?"
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan ve maymun",
+   "image": "22.jpg",
+   "lines": [
+    {
+     "speaker": "baskan",
+     "text": "Ayrıca; insanın maymundan geldiğini iddia ediyorsunuz."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan ve maymun",
+   "image": "23.jpg",
+   "lines": [
+    {
+     "speaker": "baskan",
+     "text": "Farz edelim insan maymundan gelmiş, maymunu insana dönüştürmek; basit bir iş midir?"
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan ve maymun",
+   "image": "24.jpg",
+   "lines": [
+    {
+     "speaker": "baskan",
+     "text": "İnsan da maymun da tahtadaki resimden daha basit bir sanat eseri mi ki?"
+    }
+   ]
+  },
+  {
+   "chapter": "Sanatkâr",
+   "image": "25.jpg",
+   "lines": [
+    {
+     "speaker": "baskan",
+     "text": "İnsanın, maymunun sanatkârını aramıyorsunuz da; tahtadaki resmin sanatkârını arıyorsunuz…!"
+    }
+   ]
+  },
+  {
+   "chapter": "Sanatkâr",
+   "image": "26.jpg",
+   "lines": [
+    {
+     "speaker": "baskan",
+     "text": "Öyle ise basit bir resim dahi sanatkârı olan bir ressamın varlığına işaret ediyorsa,"
+    }
+   ]
+  },
+  {
+   "chapter": "Sanatkâr",
+   "image": "27.jpg",
+   "lines": [
+    {
+     "speaker": "baskan",
+     "text": "bu kadar mükemmel sanat eseri olan kâinat, içindekiler ve insan;"
+    }
+   ]
+  },
+  {
+   "chapter": "Sanatkâr",
+   "image": "28.jpg",
+   "lines": [
+    {
+     "speaker": "baskan",
+     "text": "sonsuz bir ilim, güç, kuvvet, kudret sahibi bir sanatkârın varlığına işaret etmez mi?”"
+    }
+   ]
+  }
+ ]
+}

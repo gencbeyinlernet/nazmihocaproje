@@ -18,9 +18,9 @@ require('./helpers/audio-harness.cjs')(async({page,base,errors,missing})=>{
  // Ekstra içerik → kategori
  await page.click('.mb-series-card[href="#k=short"]');await page.waitForSelector('.mb-page-head h1');assert.equal(await page.locator('.mb-page-head h1').innerText(),'1 Dakikada İzle');
  // Yeni videolar
- await page.goto(base+'#k=yeni');await page.waitForSelector('.mb-page-head h1');const yeni=await page.locator('.mb-cat .mb-new-card').count();assert.equal(yeni,4);
- assert((await page.locator('.mb-cat .mb-new-card a.mb-vthumb').first().getAttribute('href')).includes('flow-hazirlik/allah-buyuk/video.html'));
- assert.equal(await page.locator('.mb-cat .mb-vb-dl').count(),4);
+ await page.goto(base+'#k=yeni');await page.waitForSelector('.mb-page-head h1');const yeni=await page.locator('.mb-cat .mb-new-card').count();assert.equal(yeni,5);
+ assert((await page.locator('.mb-cat .mb-new-card a.mb-vthumb').first().getAttribute('href')).includes('flow-hazirlik/tebesir/video.html'));
+ assert.equal(await page.locator('.mb-cat .mb-vb-dl').count(),5);
  // Bilgi sayfaları
  await page.goto(base+'#k=nedir');await page.waitForSelector('.mb-steps');assert.equal(await page.locator('.mb-steps article').count(),3);
  await page.goto(base+'#k=siniflar');await page.waitForSelector('.mb-grade');assert.equal(await page.locator('.mb-grade').count(),8);

@@ -2,8 +2,46 @@
  "aciklama": "Seslendirme sesleri (ElevenLabs). Varsayılan ses George; 'videolar' altında anahtarı verilen video o sesle seslendirilir.",
  "varsayilan": "george",
  "sesler": {
-  "george": {"id": "JBFqnCBsd6RMkjVDRZzb", "ad": "George", "cinsiyet": "erkek"},
-  "matilda": {"id": "XrExE9yKIg1WjnnlVkGX", "ad": "Matilda", "cinsiyet": "kadın"}
+  "george": {
+   "id": "JBFqnCBsd6RMkjVDRZzb",
+   "ad": "George",
+   "cinsiyet": "erkek"
+  },
+  "matilda": {
+   "id": "XrExE9yKIg1WjnnlVkGX",
+   "ad": "Matilda",
+   "cinsiyet": "kadın"
+  },
+  "daniel": {
+   "id": "onwK4e9ZLuTAKqWW03F9",
+   "ad": "Daniel",
+   "cinsiyet": "erkek"
+  },
+  "liam": {
+   "id": "TX3LPaxmHKxFdv7VOQHJ",
+   "ad": "Liam",
+   "cinsiyet": "erkek"
+  },
+  "will": {
+   "id": "bIHbv24MWmeRgasZH58o",
+   "ad": "Will",
+   "cinsiyet": "erkek"
+  },
+  "charlie": {
+   "id": "IKne3meq5aSn9XLyUdCD",
+   "ad": "Charlie",
+   "cinsiyet": "erkek"
+  },
+  "jessica": {
+   "id": "cgSgspJ2msm6clMCkdW9",
+   "ad": "Jessica",
+   "cinsiyet": "kadın"
+  },
+  "laura": {
+   "id": "FGY2WhTYpPnrIDTdsKH5",
+   "ad": "Laura",
+   "cinsiyet": "kadın"
+  }
  },
  "videolar": {}
 }

@@ -7,6 +7,7 @@
  * Yeni yarışma eklemek için bir satırı kopyalayıp id'sini değiştirmeniz yeterli.
  */
 window.MERAK_YARISMALAR = [
+  { id: 'tebesir', grup: 'seri', baslik: 'Tebeşir Çizdi Hocam', alt: 'Sınıfta bir hikâye yarışması', video: 'tebesir', link: '' },
   // Yeni video serisi (video: videonun kimliği; yarışma düğmesi o videonun kartında da çıkar)
   { id: 'allah-buyuk', grup: 'seri', baslik: 'Allah Ne Kadar Büyüktür?', alt: '1. Bölüm yarışması', video: 'allah-buyuk', link: '' },
   { id: 'insan', grup: 'seri', baslik: 'İnsan ve Robot', alt: '2. Bölüm yarışması', video: 'insan', link: '' },
