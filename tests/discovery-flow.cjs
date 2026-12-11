@@ -69,9 +69,6 @@ const server = http.createServer((req, res) => {
     await p.fill('#topic-search','İnsan ve İnsanın Yaratılışı');
     assert.equal(await p.locator('.library-topic').count(),1);
     assert.equal(await p.locator('.spotlight-controls').count(),0);
-    await p.goto(base + 'universite/');
-    await p.locator('.spotlight-slide:not([hidden]) [data-university]').click();
-    assert(await p.locator('.sound-player').isVisible());assert(!await p.locator('.sound-subtitles').isVisible());
     await p.setViewportSize({ width: 390, height: 844 }); await p.goto(base+'kesfet/');
     assert(await p.locator('#class-nav-trigger').isVisible());
     assert(!await p.locator('.quick-menu').evaluate(e => e.open));
@@ -86,7 +83,7 @@ const server = http.createServer((req, res) => {
     await p.click('#close-question-area');
     for (const width of [320, 390, 768, 1100, 1280, 1440]) {
       await p.setViewportSize({ width, height: 900 });
-      for (const route of ['kesfet/', 'ortaokul/', 'lise/', 'universite/', 'siniflar/5-sinif/', 'siniflar/9-sinif/', 'sahne-atolyesi/', 'metin-atolyesi/', 'indir/']) {
+      for (const route of ['kesfet/', 'ortaokul/', 'lise/', 'siniflar/5-sinif/', 'siniflar/9-sinif/', 'sahne-atolyesi/', 'metin-atolyesi/', 'indir/']) {
         await p.goto(base + route);
         assert(!await p.evaluate(() => document.documentElement.scrollWidth > innerWidth), `Overflow ${width} ${route}`);
         assert(await p.locator('.question-invite .button').isVisible());

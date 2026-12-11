@@ -45,9 +45,9 @@ jobs:
             .github/**
             scripts/**
             tests/**
-            flow-hazirlik/**
             backend/**
-            ses-planlari/**
-            **/*.md
+            flow-hazirlik/igneden-kainata/**
+            flow-hazirlik/animasyon/**
+            indir/merak-bahcesi-yerel-test.zip
             **/*.py
             **/*.bat

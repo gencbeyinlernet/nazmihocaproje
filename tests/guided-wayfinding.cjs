@@ -5,7 +5,7 @@ require('./helpers/audio-harness.cjs')(async({page:p,base,errors,missing})=>{
  await p.context().route('**/assets/question-service.js*',route=>route.fulfill({contentType:'text/javascript',body:require('fs').readFileSync(require('path').join(__dirname,'../assets/question-service.js'),'utf8').replace("supabaseUrl:'',publicKey:''","supabaseUrl:'https://qa.example.test',publicKey:'fixture-public-key'")}));// soru penceresi yalnız hizmet bağlıyken görünür; yerel fikstür
  // Existing bookmarks and links must reach the class picker, not the welcome screen.
  await p.goto(base+'#siniflar');
- assert.equal(await p.locator('[data-grade-choice]').count(),9);
+ assert.equal(await p.locator('[data-grade-choice]').count(),8);
  assert.equal(await p.locator('.journey-class-group').count(),2);
  await p.click('#journey-question-shortcut');assert(await p.locator('#journey-help').isVisible());
  await p.keyboard.press('Escape');await p.waitForFunction(()=>!document.querySelector('#journey-help').open);

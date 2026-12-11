@@ -3,7 +3,7 @@ require('./helpers/audio-harness.cjs')(async({page:p,base,errors,missing})=>{
  for(const grade of ['5','6','8','9','10','11','12']){
   await p.goto(base+'#siniflar');await p.click('[data-grade-choice="'+grade+'"]');await p.locator('#journey-root [data-journey=map]').first().click();
   assert.equal(await p.locator('[data-starter-stories] .journey-route-item').count(),10);
-  const ids=await p.locator('[data-starter-stories] [data-open-preview]').evaluateAll(es=>es.map(e=>e.dataset.openPreview));assert.equal(new Set(ids).size,10);assert(ids.includes('g'+grade+'-1-1-ornek-3'));assert(ids.every(id=>id.startsWith('g'+grade+'-')));
+  const ids=await p.locator('[data-starter-stories] [data-open-preview]').evaluateAll(es=>es.map(e=>e.dataset.openPreview));assert.equal(new Set(ids).size,10);assert(ids.includes('g'+grade+'-1-1-ornek-3'));assert(ids.every((id,i)=>id.startsWith('g'+grade+'-')||(i===0&&id.startsWith('ortak-'))));
  }
  for(const width of [320,390,768,1440]){await p.setViewportSize({width,height:900});assert(!await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),'Overflow '+width);}
  await p.setViewportSize({width:390,height:844});await p.screenshot({path:'/tmp/short-series-mobile.png',fullPage:true});

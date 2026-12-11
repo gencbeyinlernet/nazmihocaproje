@@ -12,7 +12,7 @@
   const GROUPS = [
     ['all', 'Tümü'], ['extended', 'Ayrıntılı anlatımlar'], ['short', '1 dakikada izle'], ['animation', 'Animasyon'], ['common', 'Ortak hikâyeler'],
     ['5', '5. sınıf'], ['6', '6. sınıf'], ['7', '7. sınıf'], ['8', '8. sınıf'], ['9', '9. sınıf'], ['10', '10. sınıf'],
-    ['11', '11. sınıf'], ['12', '12. sınıf'], ['university', 'Üniversite'],
+    ['11', '11. sınıf'], ['12', '12. sınıf'],
   ];
   const ROW_NOTE = { continue: 'Kaldığın yerden sürdür', extended: 'Önemli konular, daha geniş anlatım', short: 'Bir dakikadan kısa videolar', animation: 'Çizgi film tarzında anlatım', common: 'Herkes için ortak keşifler' };
   let filter = 'all', query = '', shown = PAGE, list = [], current = -1, chosen = false, playList = [], timer = null, saveAt = 0;
@@ -26,7 +26,8 @@
   const pct = id => seen[id] ? (seen[id].done ? 100 : Math.min(98, Math.round(seen[id].t / (seen[id].d || 1) * 100))) : 0;
   const autoNext = () => load(AUTO_KEY, true);
 
-  const videos = () => (window.MERAK_VIDEO_LIBRARY?.videos || []).filter(v => v.format === 'single-narrator');
+  // Üniversite bölümü kaldırıldı (Aralık 2026); o videolar galeride gösterilmez.
+  const videos = () => (window.MERAK_VIDEO_LIBRARY?.videos || []).filter(v => v.format === 'single-narrator' && v.grade !== 'university');
   // 7. sınıfın kitap sırası henüz doğrulanmadı; sitenin geri kalanında olduğu gibi ortak hikâyeler gösterilir.
   const matches = (v, f) => f === 'all' || (f === 'animation' ? v.visualStyle === 'animation' : f === 'extended' ? !!v.extended : f === 'short' ? v.duration < 60 : f === '7' ? v.grade === 'common' : v.grade === f);
   const gradeLabel = g => g === 'common' ? 'Ortak hikâye' : g === 'university' ? 'Üniversite' : g + '. sınıf';
@@ -51,7 +52,7 @@
         <span class="hg-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
         <span class="hg-time">${mmss(v.duration)}</span>${v.visualStyle === 'animation' ? '<span class="hg-badge">Animasyon</span>' : v.extended ? '<span class="hg-badge is-long">Ayrıntılı</span>' : ''}
         ${isDone(v.id) ? '<span class="hg-seen">✓ İzlendi</span>' : ''}${p && !isDone(v.id) ? `<span class="hg-progress" aria-hidden="true"><i style="width:${p}%"></i></span>` : ''}</span>
-      <span class="hg-meta"><small>${esc(gradeLabel(v.grade))}</small><strong>${esc(v.title)}</strong><span>${esc(v.topic)}</span></span>
+      <span class="hg-meta"><small class="hg-grade" data-grade="${esc(v.grade)}">${esc(gradeLabel(v.grade))}</small><strong>${esc(v.title)}</strong><span>${esc(v.topic)}</span></span>
     </button>`;
   }
 
@@ -65,8 +66,10 @@
     </section>`;
   }
 
+  // Sınıflar ana sayfadaki renkli kutulardan açılır; burada yalnız seriler satır olarak durur.
+  const ROWS = ['extended', 'short', 'animation', 'common'];
   const rowsView = () => row('continue', 'İzlemeye devam et', continueList())
-    + GROUPS.filter(([k]) => k !== 'all' && k !== '7').map(([k, label]) => row(k, label, listFor(k))).join('');
+    + GROUPS.filter(([k]) => ROWS.includes(k)).map(([k, label]) => row(k, label, listFor(k))).join('');
 
   function gridView() {
     list = listFor('grid');
@@ -87,7 +90,7 @@
     // Sınıf ekranında galeri, kullanıcı başka bir süzme seçmediyse kendi sınıfıyla açılır.
     if (!chosen) filter = opts.grade && counts[opts.grade] ? opts.grade : 'all';
     return `<section class="home-gallery" id="video-galerisi" aria-labelledby="hg-title">
-      <div class="hg-head"><div><span class="hg-kicker">VİDEO GALERİSİ</span><h2 id="hg-title">Konunu seç, izlemeye başla</h2>
+      <div class="hg-head"><div><span class="hg-kicker">VİDEO GALERİSİ</span><h2 id="hg-title">Tüm videolar</h2>
         <p data-hg-watched>${watchedLine(all)}</p></div>
         <div class="hg-tools"><button type="button" class="hg-random" data-hg-random><span aria-hidden="true">🎲</span> Rastgele video</button>
         <label class="hg-search"><span class="sr-only">Video ara</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 3.9 10.6l4.7 4.7 1.4-1.4-4.7-4.7A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg><input type="search" data-hg-search placeholder="Konu ara: namaz, merhamet, evren…" value="${esc(query)}"></label></div></div>
@@ -206,5 +209,11 @@
   document.addEventListener('input', e => { if (e.target.matches('[data-hg-search]')) { query = e.target.value; shown = PAGE; refresh(); } });
   document.addEventListener('change', e => { if (e.target.matches('[data-hg-auto]')) { store(AUTO_KEY, e.target.checked); if (!e.target.checked) stopTimer(); } });
 
-  window.MerakHomeGallery = { html, start, random };
+  // Ana sayfadaki sınıf kutuları ve seri kartları için sayı ve kapak.
+  function stats() {
+    const all = videos(), out = {};
+    for (const [k] of GROUPS) { const l = all.filter(v => matches(v, k)); out[k] = { count: l.length, poster: l[0] ? media(l[0].poster) : '' }; }
+    return out;
+  }
+  window.MerakHomeGallery = { html, start, random, stats };
 })();
