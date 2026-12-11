@@ -1,4 +1,4 @@
-# Merak Bahçesi · Eğitim videosu üretim standardı
+# Dijital İçerikler · Eğitim videosu üretim standardı
 
 26 Ekim 2026. Kaynak: kullanıcının yüklediği **egitim videosu hazirlama kilavuzu.pdf**, 23 sayfa. Sayfa numaraları bu dosyaya aittir. Belgenin tamamı siteye eklenmez; bu dosya projeye uygulanacak ölçütleri özetler.
 

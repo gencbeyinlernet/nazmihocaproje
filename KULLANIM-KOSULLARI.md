@@ -1,12 +1,12 @@
 # Paylaşım ve gizlilik
 
-Merak Bahçesi · Rize İl Millî Eğitim Müdürlüğü çalışması. Güncelleme: 24 Ekim 2026.
+Dijital İçerikler · Rize İl Millî Eğitim Müdürlüğü çalışması. Güncelleme: 24 Ekim 2026.
 
 ## Herkese açık ve paylaşılabilir
 
 Platform herkes tarafından kullanıcı adı, şifre veya üyelik olmadan kullanılabilir. İçeriğe girmek için sözleşme kabulü veya onay gerekmez.
 
-Platformun özgün hikâye, senaryo, görsel ve etkinliklerini sınıfta sunabilir, kopyalayabilir, bağlantılarıyla veya materyal olarak paylaşabilir ve yeniden yayınlayabilirsiniz. Ayrıca izin almanız gerekmez. Kaynak olarak Merak Bahçesi ve Rize İl Millî Eğitim Müdürlüğünü belirtebilirsiniz.
+Platformun özgün hikâye, senaryo, görsel ve etkinliklerini sınıfta sunabilir, kopyalayabilir, bağlantılarıyla veya materyal olarak paylaşabilir ve yeniden yayınlayabilirsiniz. Ayrıca izin almanız gerekmez. Kaynak olarak Dijital İçerikler ve Rize İl Millî Eğitim Müdürlüğünü belirtebilirsiniz.
 
 Ders kitaplarının konu sırası ve sayfa referansları kaynak gösterilir. Kitapların tam PDF’leri bu sitede yayınlanmaz. Üçüncü taraf kitapların ve dış hizmetlerin kendi koşulları geçerlidir. Hikâyeler özgün uyarlamalardır; kullanıcının verdiği iki kaynak metnin tamamı ayrıca değiştirilmeden korunur.
 

@@ -1,5 +1,5 @@
 /*
- * MERAK BAHÇESİ · KAHOOT YARIŞMA BAĞLANTILARI
+ * DİJİTAL İÇERİKLER · KAHOOT YARIŞMA BAĞLANTILARI
  * -------------------------------------------
  * Kahoot bağlantısını ilgili satırdaki link:'' tırnaklarının arasına yapıştırın.
  * Örnek: link:'https://kahoot.it/challenge/01234567'

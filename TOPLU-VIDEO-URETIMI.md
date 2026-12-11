@@ -2,7 +2,7 @@
 
 Mevcut 220 hikâye ve toplam 1.500 sahne MP4 olarak hazırlanmıştır: 205 sınıf hikâyesi, Saraydan Dünyaya'nın 8 bölümü, İğneden Kâinata'nın 4 bölümü ve 3 üniversite çalışma taslağı. 7. sınıfın kitap sırası için daha önce belirtilen doğrulama eksikliği devam eder; yeni müfredat veya kaynak uydurulmamıştır.
 
-Her video Full HD 1920 × 1080 H.264 görüntü, Türkçe AAC ses, yumuşak dijital kamera hareketi, Rize İl Millî Eğitim Müdürlüğü için kullanıcının verdiği logo ve isteğe bağlı Türkçe VTT altyazı ve MP4 içine eklenmiş Türkçe altyazı izi içerir. Kaynak görsel ve sesler korunur. Dosya boyutunu düşürmek için ortak hareketli görsel katmanları yeniden kullanılır. İlk örnekteki videonun kendisi korunmuştur; toplu videoların alt bandında genel Merak Bahçesi adı kullanılır. Hikâye adı oynatıcıda, konuşma metni isteğe bağlı altyazıda bulunur.
+Her video Full HD 1920 × 1080 H.264 görüntü, Türkçe AAC ses, yumuşak dijital kamera hareketi, Rize İl Millî Eğitim Müdürlüğü için kullanıcının verdiği logo ve isteğe bağlı Türkçe VTT altyazı ve MP4 içine eklenmiş Türkçe altyazı izi içerir. Kaynak görsel ve sesler korunur. Dosya boyutunu düşürmek için ortak hareketli görsel katmanları yeniden kullanılır. İlk örnekteki videonun kendisi korunmuştur; toplu videoların alt bandında genel Dijital İçerikler adı kullanılır. Hikâye adı oynatıcıda, konuşma metni isteğe bağlı altyazıda bulunur.
 
 Bu aşama fotoğraf gerçekliğindeki sabit görsellere kamera hareketi verilen video kurgusudur. Flow'da üretilmiş karakter, nesne, çevre veya dudak animasyonu değildir. Sonraki aşamada gerçek hareketli klipler geldiğinde mevcut hikâye/sahne/konuşma kimlikleriyle değiştirilebilir. Sentetik sesler kaynak kayıtlarıdır; bu işlem yeni bir ses oyunculuğu üretmez.
 

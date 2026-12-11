@@ -1,5 +1,5 @@
 /*
- * MERAK BAHÇESİ · ÖĞRENCİ SORULARI
+ * DİJİTAL İÇERİKLER · ÖĞRENCİ SORULARI
  * Sorular ve cevaplar yalnızca Nazmi Bozoğlan’ın gönderilen metinlerinden kelimesi kelimesine alınmıştır
  * (Ateizm-Deizm kitabı, “Allah Ne Kadar Büyüktür” metni, sunumlar ve senaryo). Dışarıdan cümle eklenmemiştir.
  */

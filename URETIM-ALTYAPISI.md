@@ -1,4 +1,4 @@
-# Merak Bahçesi · Görsel, ses ve video altyapısı
+# Dijital İçerikler · Görsel, ses ve video altyapısı
 
 26 Ekim 2026 güncellemesi. Yeni video çalışmaları, kullanıcının yüklediği eğitim videosu hazırlama kılavuzuna göre yürütülür. Teknik ve pedagojik ölçütler ile sahne kartı [VIDEO-URETIM-STANDARDI.md](VIDEO-URETIM-STANDARDI.md) içindedir.
 

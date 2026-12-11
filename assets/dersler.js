@@ -1,5 +1,5 @@
 /*
- * MERAK BAHÇESİ · DERSLER
+ * DİJİTAL İÇERİKLER · DERSLER
  * -----------------------
  * Videolar sınıflara değil derslere göre ayrılır. Her ders kendi rengiyle görünür.
  * Ana sayfada yalnızca en az bir videosu olan dersler gösterilir.

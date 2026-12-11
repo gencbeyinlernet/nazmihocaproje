@@ -24,7 +24,7 @@ GitHub Free hesabında herkese açık bir depo ve GitHub Pages kullanılabilir. 
 
 Bağımsız bir depo açıldığında `index.html` kökte, `assets` klasörü yanında olmalıdır. Settings → Pages → Deploy from a branch → main → / (root) → Save. Ayrıntılı paylaşım rehberi: `YAYIN-REHBERI.md`.
 
-Bu çalışma için ilk test yayını mevcut nazmihocaproje Pages sitesindeki `/ogretmen-takip-sistemi/` klasörü altında hazırlanmıştır; ana Merak Bahçesi uygulamasına dokunulmaz.
+Bu çalışma için ilk test yayını mevcut nazmihocaproje Pages sitesindeki `/ogretmen-takip-sistemi/` klasörü altında hazırlanmıştır; ana Dijital İçerikler uygulamasına dokunulmaz.
 
 ## Örnek içerikler
 

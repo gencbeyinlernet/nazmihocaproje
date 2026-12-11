@@ -1,5 +1,5 @@
 /*
- * Merak Bahçesi · form sayfaları: İletişim, Görüş ve Öneriler, İçerik Gönder.
+ * Dijital İçerikler · form sayfaları: İletişim, Görüş ve Öneriler, İçerik Gönder.
  * Gönderim yeri assets/iletisim-ayarlari.js dosyasından okunur (e-posta ya da form servisi).
  */
 (() => {
@@ -16,7 +16,7 @@
       title: 'Mesaj gönder', konu: ['Soru', 'Öneri', 'Hata bildirimi', 'Diğer'], subject: 'İletişim'
     },
     gorus: {
-      head: ['mb-contact-head mb-gorus-head', '💡', 'Görüş ve Öneriler', 'Merak Bahçesi’ni birlikte geliştirelim. Görüşünüz bizim için değerli.'],
+      head: ['mb-contact-head mb-gorus-head', '💡', 'Görüş ve Öneriler', 'Dijital İçerikler’i birlikte geliştirelim. Görüşünüz bizim için değerli.'],
       title: 'Görüşünüzü yazın', konu: ['Öneri', 'Görüş', 'Teşekkür', 'Eleştiri'], subject: 'Görüş ve Öneri'
     },
     icerik: {
@@ -83,7 +83,7 @@ ${k === 'icerik' ? `<div class="mb-commission" role="note"><b>📌 Not:</b> Gön
       }
       if (d.mesaj.length < 10) return bad('Lütfen biraz daha açık yazın (en az 10 karakter).', ta);
       if (d.eposta && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.eposta)) return bad('E-posta adresi geçerli görünmüyor.', f.eposta);
-      const subject = `Merak Bahçesi · ${P.subject}${d.konu ? ' · ' + d.konu : ''} (${d.rol})`;
+      const subject = `Dijital İçerikler · ${P.subject}${d.konu ? ' · ' + d.konu : ''} (${d.rol})`;
       const rows = [['Kimden', `${d.ad || '-'} (${d.rol})`], ['Ders', d.ders || '-'], ['Konu', d.konu], ['İçerik türü', d.tur], ['Kaynak', d.kaynak], ['Eser sahibi / izin', d.eser], ['Başlık', d.baslik], ['Bağlantı', d.baglanti], ['Cevap e-postası', d.eposta || '-'], ['Telif/izin onayı', d.telif && 'Evet'], ['Komisyon onayı', d.komisyon && 'Evet']].filter(r => r[1]);
       const body = rows.map(r => r.join(': ')).join('\n') + '\n\n' + d.mesaj;
       const btn = f.querySelector('.mb-send');

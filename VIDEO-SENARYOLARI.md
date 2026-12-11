@@ -1,4 +1,4 @@
-# Merak Bahçesi · 8 haftalık kısa video senaryoları
+# Dijital İçerikler · 8 haftalık kısa video senaryoları
 
 
 > 24 Ekim 2026 güncellemesi: Hazır içeriklere 232 ayrı Türkçe örnek MP3 bağlandı. Öğrenci akışı artık görsel + ses oynatımıdır; aşağıdaki yazılı dökümler öğretmenin senaryo arşividir. Sekiz saniye üretim hedefidir; oynatıcı konuşmayı kesmez. Güncel ses durumu ve değiştirme yolu SESLENDIRME-PLANI.md içindedir.

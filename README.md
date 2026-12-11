@@ -1,4 +1,4 @@
-# Merak Bahçesi
+# Dijital İçerikler
 
 Rize İl Millî Eğitim Müdürlüğü çalışması için Türkçe, herkese açık, mobil uyumlu din kültürü ve değerler eğitimi platformu. Öğretmen takip sistemi ayrı `okultakipburakhoca` deposundadır.
 

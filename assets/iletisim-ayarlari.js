@@ -1,5 +1,5 @@
 /*
- * MERAK BAHÇESİ · İLETİŞİM AYARLARI
+ * DİJİTAL İÇERİKLER · İLETİŞİM AYARLARI
  * ---------------------------------
  * Soru ve mesajların size nasıl ulaşacağını buradan belirleyin.
  *

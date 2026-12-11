@@ -1,5 +1,5 @@
 /*
- * Merakçık · Merak Bahçesi sayfa asistanı
+ * Merakçık · Dijital İçerikler sayfa asistanı
  * Yalnızca sitenin kendi bilgilerinden ve yüklenen kaynaklardan (Ateizm-Deizm kitabı,
  * "Allah Ne Kadar Büyüktür" metni, sunumlar, senaryo ve video anlatımları) cevap verir.
  * Sunucu ya da yapay zekâ servisi kullanmaz; her şey tarayıcıda çalışır.
@@ -22,8 +22,8 @@
 
   // ---- Site hakkında hazır cevaplar --------------------------------------------------------
   const FAQ = [
-    { k: 'merak bahcesi nedir site amac ne ise yarar platform hakkinda', a: () => `Merak Bahçesi; din kültürü ve değerler konularını <b>kısa, görselli ve tek anlatıcılı videolarla</b> anlatan ücretsiz bir eğitim sitesidir. Her video bir soruyla başlar; izle, düşün, sınıfta paylaş. 🌱<br>${link('#k=nedir', 'Merak Bahçesi Nedir?')}` },
-    { k: 'ucretsiz para ucret odeme uyelik kayit', a: () => `Merak Bahçesi <b>tamamen ücretsizdir</b>. Üyelik ya da kayıt gerekmez; öğretmen ve öğrenciler derste ve evde serbestçe kullanabilir. 💚` },
+    { k: 'merak bahcesi nedir site amac ne ise yarar platform hakkinda', a: () => `Dijital İçerikler; din kültürü ve değerler konularını <b>kısa, görselli ve tek anlatıcılı videolarla</b> anlatan ücretsiz bir eğitim sitesidir. Her video bir soruyla başlar; izle, düşün, sınıfta paylaş. 🌱<br>${link('#k=nedir', 'Dijital İçerikler Nedir?')}` },
+    { k: 'ucretsiz para ucret odeme uyelik kayit', a: () => `Dijital İçerikler <b>tamamen ücretsizdir</b>. Üyelik ya da kayıt gerekmez; öğretmen ve öğrenciler derste ve evde serbestçe kullanabilir. 💚` },
     { k: 'ders dersler dersim sinif sinifim sec hangi icerik uniteler', a: () => `Videolar <b>derslere göre</b> ayrılmıştır. Ana sayfadaki <b>“Dersini Seç”</b> bölümünden dersine dokun. 🎒<br>${link('#k=dersler', 'Dersler')}` },
     { k: 'indir indirilir indirme kaydet telefona bilgisayara mp4', a: () => `Her video kartında sarı <b>⬇ İndir</b> düğmesi var. Dokununca video (mp4) cihazına kaydedilir. Video sayfalarında da indirme düğmesi bulunur.` },
     { k: 'paylas paylasma gonder whatsapp link baglanti', a: () => `Video kartındaki mavi <b>↗ Paylaş</b> düğmesine dokun. Telefonda paylaşım menüsü açılır; bilgisayarda bağlantı panoya kopyalanır. 📤` },
@@ -32,7 +32,7 @@
     { k: 'ogretmen ogretmenler alan ders sinifta kullan', a: () => `Öğretmenler için sağ üstte <b>“Öğretmen alanı”</b> var. Videoları derste açabilir, indirip internetsiz gösterebilir ya da öğrencilerle paylaşabilirsiniz.<br>${link('hikayeler/', 'Öğretmen alanı')}` },
     { k: 'altyazi ses sesi duyamiyorum hiz yavas hizli', a: () => `Videolar Türkçe altyazılıdır. Ses gelmiyorsa cihazının sesini ve sessiz modu kontrol et; oynatıcıdaki ayarlardan hızı değiştirebilirsin. 🔊` },
     { k: 'kisa bir dakika animasyon ayrintili anlatim saraydan dunyaya igneden kainata', a: () => `Ekstra içerikler: ${link('#k=short', '1 Dakikada İzle')} ${link('#k=animation', 'Animasyonlar')} ${link('#k=extended', 'Ayrıntılı Anlatımlar')} ${link('#k=common', 'Saraydan Dünyaya')} ${link('igneden-kainata/', 'İğneden Kâinata')}` },
-    { k: 'kimsin adin ne sen kimsin asistan merakcik', a: () => `Ben <b>Merakçık</b>! 🌱 Merak Bahçesi'nin küçük yardımcısıyım. Site hakkında ve Nazmi Bozoğlan'ın kitabı, sunumlar ve video metinleri hakkında sorularını cevaplarım. Cevaplarımı yalnızca bu kaynaklardan veririm.` },
+    { k: 'kimsin adin ne sen kimsin asistan merakcik', a: () => `Ben <b>Merakçık</b>! 🌱 Dijital İçerikler'in küçük yardımcısıyım. Site hakkında ve Nazmi Bozoğlan'ın kitabı, sunumlar ve video metinleri hakkında sorularını cevaplarım. Cevaplarımı yalnızca bu kaynaklardan veririm.` },
     { k: 'kaynak kaynaklar nereden cevap veriyorsun yazar kitabi', a: () => `Cevaplarımı şu kaynaklardan veriyorum: <b>Ateizm-Deizm</b> kitabı (Nazmi Bozoğlan), <b>“Allah Ne Kadar Büyüktür”</b> metni, İnsan ile Güneş ve Scuti sunumları, senaryo metni ve video anlatımları. 📚` }
   ].map(f => ({ ...f, t: new Set(toks(f.k)) }));
   const SMALL = [
@@ -88,7 +88,7 @@
 
   // ---- Arayüz ----------------------------------------------------------------------------
   const FACE = `<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 14c-2-7-9-11-16-9 1 7 7 12 15 11" fill="#43c463"/><path d="M32 14c2-7 9-11 16-9-1 7-7 12-15 11" fill="#2fa84f"/><path d="M32 16v6" stroke="#2f8f45" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="40" r="20" fill="#ffd66b"/><circle cx="32" cy="40" r="20" fill="url(#mbaG)"/><defs><radialGradient id="mbaG" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#ffc53d" stop-opacity=".0"/></radialGradient></defs><ellipse cx="25" cy="38" rx="3.2" ry="4" fill="#3b2a4d"/><ellipse cx="39" cy="38" rx="3.2" ry="4" fill="#3b2a4d"/><circle cx="26.2" cy="36.6" r="1.2" fill="#fff"/><circle cx="40.2" cy="36.6" r="1.2" fill="#fff"/><ellipse cx="20" cy="45" rx="3.4" ry="2.2" fill="#ff8fa3" opacity=".7"/><ellipse cx="44" cy="45" rx="3.4" ry="2.2" fill="#ff8fa3" opacity=".7"/><path d="M27 46c2.6 3 7.4 3 10 0" stroke="#3b2a4d" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>`;
-  const CHIPS = ['Merak Bahçesi nedir?', 'Allah ne kadar büyüktür?', 'Güneş neden patlamıyor?', 'İnsan ile robotun farkı ne?', 'Dünya ne kadar hızlı dönüyor?', 'Yarışmaya nasıl katılırım?', 'Video nasıl indirilir?'];
+  const CHIPS = ['Dijital İçerikler nedir?', 'Allah ne kadar büyüktür?', 'Güneş neden patlamıyor?', 'İnsan ile robotun farkı ne?', 'Dünya ne kadar hızlı dönüyor?', 'Yarışmaya nasıl katılırım?', 'Video nasıl indirilir?'];
 
   function mount() {
     if (document.querySelector('.mba')) return;
@@ -97,7 +97,7 @@
     w.innerHTML = `<div class="mba-hint" hidden>Merhaba! Bir sorun mu var? 🌼</div>
 <button type="button" class="mba-fab" aria-expanded="false" aria-controls="mba-panel" aria-label="Merakçık asistanını aç">${FACE}<span class="mba-fab-dot" aria-hidden="true"></span></button>
 <section class="mba-panel" id="mba-panel" role="dialog" aria-modal="false" aria-labelledby="mba-title" hidden>
- <header class="mba-head"><span class="mba-avatar">${FACE}</span><span><b id="mba-title">Merakçık</b><small>Merak Bahçesi asistanı</small></span><button type="button" class="mba-close" aria-label="Asistanı kapat">✕</button></header>
+ <header class="mba-head"><span class="mba-avatar">${FACE}</span><span><b id="mba-title">Merakçık</b><small>Dijital İçerikler asistanı</small></span><button type="button" class="mba-close" aria-label="Asistanı kapat">✕</button></header>
  <div class="mba-log" aria-live="polite"></div>
  <div class="mba-chips"></div>
  <form class="mba-form"><input type="text" name="q" maxlength="200" autocomplete="off" placeholder="Sorunu yaz…" aria-label="Sorunu yaz"><button type="submit" aria-label="Gönder"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-6 16-3-7z" fill="currentColor"/></svg></button></form>
