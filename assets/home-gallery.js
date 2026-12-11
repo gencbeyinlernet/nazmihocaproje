@@ -212,10 +212,32 @@
 
   // Ana sayfadaki sınıf kutuları ve seri kartları için sayı ve kapak.
   // Kategori sayfası: başlık ana sayfada, burada yalnız o sınıfın/konunun bütün videoları.
+  // Kategori sayfası kartı: başlık üstte, görsel, altta İzle / İndir / Paylaş.
+  function vcard(v, n) {
+    const open = `grid|${esc(v.id)}`, link = window.MerakVideos?.link?.(v.id) || location.href;
+    return `<article class="mb-vcard${isDone(v.id) ? ' is-done' : ''}"><h3>${n}. Bölüm · ${esc(v.title)}</h3>
+      <button type="button" class="mb-vthumb hg-card" data-hg-open="${open}" aria-label="${esc(v.title)} videosunu oynat"><span class="hg-thumb"><img src="${esc(media(v.poster))}" alt="" loading="lazy" width="640" height="360"><span class="mb-yt" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7v10l8-5z"/></svg></span><span class="hg-time">${mmss(v.duration)}</span>${v.visualStyle === 'animation' ? '<span class="hg-badge">Animasyon</span>' : ''}${isDone(v.id) ? '<span class="hg-seen">✓ İzlendi</span>' : ''}</span></button>
+      <button type="button" class="mb-vb mb-vb-watch" data-hg-open="${open}">▶ İzle</button>
+      <div class="mb-vrow"><button type="button" class="mb-vb mb-vb-dl" data-video-download="${esc(media(v.src))}" data-file-name="${esc(v.id)}.mp4">⬇ <span>İndir</span></button><button type="button" class="mb-vb mb-vb-share" data-mb-share="${esc(link)}" data-title="${esc(v.title)}">↗ <span>Paylaş</span></button></div></article>`;
+  }
+  // Sınıf sayfalarında videolar ünite/konu başlıklarına göre ayrılır; diğer sayfalarda tek liste.
   function category(k) {
     chosen = true; filter = k; query = ''; shown = 9999; list = listFor('grid');
-    return `<div data-hg-grid><div class="hg-grid">${list.map(v => card(v, 'grid')).join('')}</div></div>`;
+    let n = 0;
+    if (/^\d+$/.test(k) && k !== '7') {
+      const groups = new Map(); list.forEach(v => { if (!groups.has(v.topic)) groups.set(v.topic, []); groups.get(v.topic).push(v); });
+      return `<nav class="mb-topics" aria-label="Konular">${[...groups.keys()].map((t, i) => `<a href="#" data-mb-topic="mb-t${i}">${esc(t)}</a>`).join('')}</nav>` +
+        [...groups].map(([t, vs], i) => `<section class="mb-topic" id="mb-t${i}"><h2><span>${i + 1}</span>${esc(t)} <small>${vs.length} video</small></h2><div class="mb-vgrid">${vs.map(v => vcard(v, ++n)).join('')}</div></section>`).join('');
+    }
+    return `<div class="mb-vgrid">${list.map(v => vcard(v, ++n)).join('')}</div>`;
   }
+  document.addEventListener('click', async e => {
+    const sh = e.target.closest('[data-mb-share]');
+    if (sh) { e.preventDefault(); const url = sh.dataset.mbShare, label = sh.querySelector('span');
+      try { if (navigator.share) await navigator.share({ title: sh.dataset.title, url }); else { await navigator.clipboard.writeText(url); label.textContent = 'Kopyalandı'; setTimeout(() => label.textContent = 'Paylaş', 2500); } } catch { /* vazgeçildi */ } return; }
+    const tp = e.target.closest('[data-mb-topic]');
+    if (tp) { e.preventDefault(); document.getElementById(tp.dataset.mbTopic)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  });
   function stats() {
     const all = videos(), out = {};
     for (const [k] of GROUPS) { const l = all.filter(v => matches(v, k)); out[k] = { count: l.length, poster: l[0] ? media(l[0].poster) : '' }; }

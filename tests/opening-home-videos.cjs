@@ -13,13 +13,14 @@ require('./helpers/audio-harness.cjs')(async({page,base,errors,missing})=>{
  assert.equal(await page.locator('.mb-page-head h1').innerText(),'6. Sınıf');
  const n=+(await page.locator('.mb-count b').innerText());assert(n>0);assert.equal(await page.locator('.mb-cat .hg-card').count(),n);
  for(const width of [320,390,1440]){await page.setViewportSize({width,height:1000});assert(!await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),'kategori taşma '+width);}
- await page.locator('.mb-cat .hg-card').first().click();await page.waitForSelector('#hg-player[open]');await page.click('[data-hg-close]');
+ assert(await page.locator('.mb-topic').count()>1);assert.equal(await page.locator('.mb-cat .mb-vb-watch').count(),n);await page.locator('.mb-cat .mb-vb-watch').first().click();await page.waitForSelector('#hg-player[open]');await page.click('[data-hg-close]');
  await page.click('.mb-back');await page.waitForSelector('.mb-grade');assert.equal(await page.locator('.mb-page-head').count(),0);
  // Ekstra içerik → kategori
  await page.click('.mb-series-card[href="#k=short"]');await page.waitForSelector('.mb-page-head h1');assert.equal(await page.locator('.mb-page-head h1').innerText(),'1 Dakikada İzle');
  // Yeni videolar
  await page.goto(base+'#k=yeni');await page.waitForSelector('.mb-page-head h1');const yeni=await page.locator('.mb-cat .mb-new-card').count();assert.equal(yeni,4);
- assert((await page.locator('.mb-cat .mb-new-card').first().getAttribute('href')).includes('flow-hazirlik/allah-buyuk/video.html'));
+ assert((await page.locator('.mb-cat .mb-new-card a.mb-vthumb').first().getAttribute('href')).includes('flow-hazirlik/allah-buyuk/video.html'));
+ assert.equal(await page.locator('.mb-cat .mb-vb-dl').count(),4);
  // Bilgi sayfaları
  await page.goto(base+'#k=nedir');await page.waitForSelector('.mb-steps');assert.equal(await page.locator('.mb-steps article').count(),3);
  await page.goto(base+'#k=siniflar');await page.waitForSelector('.mb-grade');assert.equal(await page.locator('.mb-grade').count(),8);
