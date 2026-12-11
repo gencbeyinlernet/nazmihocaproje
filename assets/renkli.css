@@ -675,3 +675,11 @@ body.mb-home-view #journey-question-shortcut,body.mb-home-view #journey-menu-ope
 .mb-contact-form .mb-check input[type=checkbox]{width:20px;height:20px;padding:0;flex:none}
 .mb-sq-head h1,.mb-gorus-head h1,.mb-icerik-head h1,.mb-sq-head>p,.mb-gorus-head>p,.mb-icerik-head>p{color:#fff!important;-webkit-text-fill-color:#fff;background:none}
 @media(max-width:560px){.mb-new-badge{font-size:10px!important;padding:3px 7px!important;top:8px!important;left:8px!important;letter-spacing:.04em}}
+/* Dersler düğmesi diğer menü bağlantılarıyla aynı hizada */
+.guided-app .journey-header button.mb-dd-btn{align-items:center;justify-content:center;min-height:40px;line-height:inherit;font-size:14px;font-weight:800;vertical-align:middle;margin:0}
+.mb-dd{align-items:center;align-self:center}
+@media(max-width:1240px){.guided-app .journey-header button.mb-dd-btn{font-size:13.5px}}
+@media(max-width:760px){.guided-app .journey-header button.mb-dd-btn{font-size:12px;min-height:32px}}
+@media(max-width:560px){.guided-app .journey-header button.mb-dd-btn{font-size:12.5px}}
+@media(max-width:380px){.guided-app .journey-header button.mb-dd-btn{font-size:11.5px}}
+@media(max-width:380px){.guided-app .journey-header button.mb-dd-btn{font-size:12.5px}}
