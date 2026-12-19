@@ -23,8 +23,8 @@ import telaffuz as TELAFFUZ  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 MODEL = 'eleven_v4_turbo'
 FPS, W, H, LEAD, GAP, SCENE_GAP, TAIL = 30, 1280, 720, 0.4, 0.28, 0.55, 1.8
-SUB_STYLE = ('FontName=DejaVu Sans,Fontsize=15,Bold=1,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,'
-             'BackColour=&H80000000,BorderStyle=1,Outline=1.2,Shadow=0.8,MarginV=20,MarginL=40,MarginR=40,Alignment=2')
+SUB_STYLE = ('FontName=Inter SemiBold,Fontsize=13,Bold=0,PrimaryColour=&H00FFFFFF,OutlineColour=&H700F0F0F,'
+             'BackColour=&H700F0F0F,BorderStyle=3,Outline=4,Shadow=0,MarginV=18,MarginL=70,MarginR=70,Alignment=2')
 SETTINGS = {'anlatici': {'stability': 0.5, 'similarity_boost': 0.75},
             'default': {'stability': 0.35, 'similarity_boost': 0.75, 'style': 0.35}}
 CHORUS_DELAYS = [0, 70, 30, 110, 50, 140]
@@ -155,7 +155,20 @@ def main():
         img = out / 'gorseller' / f'{n:02d}-gorsel.jpg'
         Image.open(a.images / s['image']).convert('RGB').resize((W * 2, H * 2), Image.Resampling.LANCZOS).save(img, quality=90)
         f0, f1 = frames[i], frames[i + 1]
-        render_scene(enc.stdin, img, f1 - f0, zoom_in=bool(n % 2))
+        if s.get('clip'):
+            # Konuşan klip (ağız-mimik): klibin sesi, sahnedeki ilgili satırın başlangıcına hizalanır.
+            k = next(j for j, ln in enumerate(sc['lines']) if ln['speaker'] == s.get('clipSpeaker', ln['speaker']) and ln['speaker'] != 'anlatici')
+            t0 = sc['lines'][k]['start'] - s.get('clipLead', 0.0)
+            fdir = out / '.klip' / f'{n:02d}'
+            if not fdir.exists():
+                fdir.mkdir(parents=True)
+                run('ffmpeg', '-y', '-i', str(a.images / s['clip']), '-vf', f'fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}', '-q:v', '2', str(fdir / '%05d.jpg'))
+            cf = sorted(fdir.glob('*.jpg'))
+            for f in range(f0, f1):
+                j = min(max(round((f / FPS - t0) * FPS), 0), len(cf) - 1)
+                enc.stdin.write(Image.open(cf[j]).convert('RGB').tobytes())
+        else:
+            render_scene(enc.stdin, img, f1 - f0, zoom_in=bool(n % 2))
         st, en = f0 / FPS, f1 / FPS
         sound = out / 'sesler' / f'{n:02d}-sahne.mp3'
         run('ffmpeg', '-y', '-ss', f'{st:.3f}', '-to', f'{en:.3f}', '-i', str(master), '-c:a', 'libmp3lame', '-b:a', '128k', str(sound))

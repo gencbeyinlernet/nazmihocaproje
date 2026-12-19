@@ -1,0 +1,84 @@
+/* Profesyonel görünüm katmanı: tek yazı tipi (Inter), ölçülü punto ve kalınlıklar, sade kart ve düğmeler.
+   renkli.css'ten sonra yüklenir; yalnız görünümü değiştirir. */
+@font-face{font-family:'Inter';font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/inter-latin-ext-wght-normal.woff2) format('woff2-variations'),url(fonts/inter-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter';font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/inter-latin-wght-normal.woff2) format('woff2-variations'),url(fonts/inter-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--mb-font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--pro-ink:#0f172a;--pro-text:#334155;--pro-muted:#64748b;--pro-line:#e2e8f0;--pro-bg:#f8fafc;--pro-brand:#4338ca;--pro-brand-d:#3730a3;--pro-radius:14px;--pro-shadow:0 1px 2px rgba(15,23,42,.06),0 4px 16px rgba(15,23,42,.06)}
+html body,html body button,html body input,html body select,html body textarea{font-family:var(--mb-font)!important;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body.guided-app{background:var(--pro-bg)!important;color:var(--pro-text);font-size:16px;line-height:1.6}
+
+/* Başlıklar: ölçülü kalınlık, sıkı ama abartısız harf aralığı */
+body.guided-app h1,body.guided-app h2,body.guided-app h3,body.guided-app h4{color:var(--pro-ink);font-weight:700!important;letter-spacing:-.02em!important;line-height:1.2}
+body.guided-app h1{font-size:clamp(28px,3.6vw,40px)}
+body.guided-app .mb-section-head h2,body.guided-app .mb-series h2{font-size:clamp(22px,2.4vw,28px)!important;font-weight:700!important}
+body.guided-app b,body.guided-app strong{font-weight:650}
+
+/* Üst bant ve menü */
+.mb-notice{background:var(--pro-ink)!important;font-size:13px!important;font-weight:500!important;letter-spacing:0!important;padding:7px 12px!important}
+.mb-notice b{background:rgba(255,255,255,.12)!important;color:#fff!important;font-weight:600!important;letter-spacing:.04em!important}
+.journey-header{box-shadow:0 1px 0 var(--pro-line)!important;background:rgba(255,255,255,.92)!important;backdrop-filter:saturate(1.4) blur(10px)}
+.mb-wordmark{font-weight:700!important;letter-spacing:-.02em!important;color:var(--pro-ink)!important}
+.mb-wordmark b{color:var(--pro-brand)!important;font-weight:700!important}
+.mb-nav-link{font-size:14.5px!important;font-weight:500!important;color:var(--pro-text)!important;letter-spacing:0!important}
+.mb-nav-link.is-active{background:#eef2ff!important;color:var(--pro-brand-d)!important;box-shadow:none!important;font-weight:600!important}
+.journey-teacher-link{background:var(--pro-ink)!important;font-weight:600!important;font-size:14px!important;box-shadow:none!important}
+
+/* Büyük logo: tek renk, sade */
+.guided-app .hx-intro h1.mb-big-logo{font-size:clamp(32px,4.6vw,52px)!important;font-weight:800!important;letter-spacing:-.035em!important;color:var(--pro-ink)!important;margin:6px 0 20px!important}
+.mb-big-logo span{color:inherit!important}
+.mb-big-logo .mb-logo-acc{color:var(--pro-brand)!important}
+.mb-tagline{font-size:17px!important;color:var(--pro-muted)!important;font-weight:400!important}
+
+/* Banner */
+.mb-banner{border-radius:18px!important;box-shadow:var(--pro-shadow)!important}
+.mb-slide-text b{font-weight:700!important;letter-spacing:-.02em!important}
+.mb-slide-text em{background:rgba(255,255,255,.16)!important;backdrop-filter:blur(6px);color:#fff!important;font-weight:600!important;letter-spacing:.06em!important;font-size:12px!important}
+.mb-slide-text i{font-weight:600!important;color:var(--pro-ink)!important}
+
+/* Bilgi kutuları */
+.mb-info,.mb-purpose{box-shadow:none!important;border:1px solid var(--pro-line)!important;background:#fff!important;border-radius:var(--pro-radius)!important}
+.mb-info b,.mb-purpose b{font-weight:600!important;letter-spacing:.05em!important;font-size:12px!important;color:var(--pro-brand)!important}
+
+/* Ders kartları: düz renk, 3B gölge yok */
+.mb-kademe h3 span{background:transparent!important;color:var(--pro-muted)!important;padding:0!important;font-size:13px!important;font-weight:600!important;letter-spacing:.08em!important;text-transform:uppercase}
+.mb-ders{background:#fff!important;color:var(--pro-ink)!important;border:1px solid var(--pro-line)!important;border-top:4px solid var(--c)!important;box-shadow:var(--pro-shadow)!important;border-radius:var(--pro-radius)!important;transform:none!important;min-height:0!important}
+.mb-ders::before,.mb-ders::after{display:none!important}
+.mb-ders:hover{border-color:var(--c)!important;box-shadow:0 8px 24px rgba(15,23,42,.10)!important}
+.mb-ders-ic{background:color-mix(in srgb,var(--c) 12%,#fff)!important;border-radius:10px!important}
+.mb-ders-ad{color:var(--pro-ink)!important;font-weight:650!important;font-size:16px!important;letter-spacing:-.01em!important;text-shadow:none!important}
+.mb-ders-n{background:transparent!important;color:var(--pro-muted)!important;font-weight:500!important;font-size:13.5px!important;padding:0!important}
+
+/* Hızlı bağlantılar ve bantlar */
+.mb-quick a{background:#fff!important;border:1px solid var(--pro-line)!important;box-shadow:var(--pro-shadow)!important;border-radius:var(--pro-radius)!important}
+.mb-quick a b{font-weight:650!important;color:var(--pro-ink)!important}
+.mb-quick a small{color:var(--pro-muted)!important}
+.mb-quiz-banner,.mb-contact-banner{box-shadow:var(--pro-shadow)!important;border-radius:18px!important}
+.mb-quiz-banner b,.mb-contact-banner b{font-weight:700!important;letter-spacing:-.01em!important}
+
+/* Video kartları */
+.mb-vcard{background:#fff!important;border:1px solid var(--pro-line)!important;border-radius:16px!important;box-shadow:var(--pro-shadow)!important;padding:0 0 14px!important;overflow:hidden;display:flex!important;flex-direction:column}
+.mb-vcard>h3{order:2;font-size:16.5px!important;font-weight:650!important;letter-spacing:-.01em!important;margin:14px 16px 10px!important;color:var(--pro-ink)!important;line-height:1.35!important}
+.mb-vcard>.mb-vthumb{order:1;margin:0!important;border-radius:0!important}
+.mb-vcard>.mb-vthumb .hg-thumb,.mb-vcard>.mb-vthumb img{border-radius:0!important}
+.mb-vcard>.mb-vb-watch{order:3}.mb-vcard>.mb-vrow{order:4}.mb-vcard>.mb-vb-quiz{order:5}.mb-vcard>.mb-kaynak-not{order:6}
+.mb-vcard>.mb-vb,.mb-vcard>.mb-vrow,.mb-vcard>.mb-kaynak-not{margin-left:16px!important;margin-right:16px!important}
+.mb-new-badge{background:rgba(15,23,42,.72)!important;box-shadow:none!important;animation:none!important;font-size:11px!important;font-weight:600!important;letter-spacing:.06em!important;padding:4px 9px!important;backdrop-filter:blur(4px)}
+.mb-yt{background:rgba(255,255,255,.92)!important;border-radius:50%!important;width:56px!important;height:56px!important;box-shadow:0 4px 14px rgba(0,0,0,.25)!important}
+.mb-yt svg{fill:var(--pro-ink)!important}
+.hg-time{font-weight:600!important;background:rgba(15,23,42,.78)!important}
+.mb-vb{box-shadow:none!important;border-radius:10px!important;font-weight:600!important;font-size:14.5px!important;letter-spacing:0!important;transform:none!important;min-height:42px}
+.mb-vb-watch{background:var(--pro-brand)!important;color:#fff!important;border:0!important}
+.mb-vb-watch:hover{background:var(--pro-brand-d)!important}
+.mb-vb-dl,.mb-vb-share{background:#fff!important;color:var(--pro-text)!important;border:1px solid var(--pro-line)!important}
+.mb-vb-dl:hover,.mb-vb-share:hover{background:#f1f5f9!important}
+.mb-vb-quiz{background:#f8fafc!important;color:var(--pro-muted)!important;border:1px dashed var(--pro-line)!important;font-weight:500!important}
+.mb-kaynak-not{font-size:12.5px!important;background:#fffbeb!important;border:1px solid #fde68a!important;color:#78350f!important;border-radius:10px!important}
+
+/* Sayfa başlıkları ve altbilgi */
+.mb-page-head h1{font-weight:700!important}
+.mb-count b{font-weight:700!important}
+.mb-footer{font-size:14px!important;color:var(--pro-muted)!important}
+.mb-foot-pill{font-weight:500!important}
+.mb-vcard>h3{min-height:0!important;height:auto!important}
+.mb-quiz-banner{background:linear-gradient(120deg,#1e1b4b,#3730a3)!important}
+.mb-quiz-banner-go{box-shadow:none!important;font-weight:600!important}
+.mb-contact-banner{background:#fff!important;border:1px solid var(--pro-line)!important}
