@@ -7,3 +7,4 @@
 - **Sesler (ElevenLabs):** Anlatıcı: george, İş adamı: daniel, Vatandaş: charlie.
 - **Görseller:** 9 sahne, gerçekçi fotoğraf tarzı, yazısız.
 - **Üretim:** `python3 scripts/build-dialog-video.py --site flow-hazirlik/is-adami --images <görseller> --out <çıktı>/is-adami`
+- **Konuşan klip (2. sahne):** İş adamının repliği, Weave üzerinden HeyGen Avatar 5 (hazır gerçek insan avatarı “Fernando”) ile ağız-mimikli üretildi; ses ElevenLabs Daniel. Diğer sahneler gerçek fotoğraf tarzı görsellerdir (1, 3, 4: Weave Nano Banana 2.1; 5–9: mevcut video görselleri, 8: klipten kare).

@@ -1,0 +1,288 @@
+{
+  "id": "is-adami",
+  "title": "İş Adamının Teklifi",
+  "order": 10,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "28aa34e67fc8709796e11f3e1ff0b79f64ccc6875be43e273dcb240bfab58d43",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ],
+    "İş adamı": [
+      "Daniel"
+    ],
+    "Vatandaş": [
+      "Charlie"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "is-adami-diyalog.mp4",
+  "fps": 30,
+  "frameCount": 2534,
+  "durationSeconds": 84.46666666666667,
+  "masterAudioSha256": "c332008807ea3f32579020e91c1602c3c420b67132526eef243db26fc0a30cab",
+  "videoSha256": "78e0c1604af9f42293ac4f0032b860c64b2cdfa02f041c58cf5e9bcb0b06daa4",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Nasıl ki bir iş adamı, aç, susuz, uyuşturucu müptelası hasta, perişan, evsiz, işsiz, bir vatandaşı muhatap alıp, ona:",
+      "chapter": "İş Adamının Teklifi",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Nasıl ki bir iş adamı, aç, susuz, uyuşturucu müptelası hasta, perişan, evsiz, işsiz, bir vatandaşı muhatap alıp, ona:",
+          "startSeconds": 0.4,
+          "endSeconds": 10.554
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 325,
+      "startSeconds": 0.0,
+      "endSeconds": 10.833333333333334,
+      "durationSeconds": 10.833333333333334,
+      "imageSha256": "01f413d8546be444d65d64ecbe67e80fadc18dc3115a999cf767e243e9539dec",
+      "audioDurationSeconds": 10.872
+    },
+    {
+      "number": 2,
+      "speaker": "İş adamı / Anlatıcı",
+      "text": "Gel seni tedavi ettireyim, sana ev, iş, aş, araba vereyim, seni evlendireyim. şeklinde bir teklifte bulunsa;",
+      "chapter": "İş Adamının Teklifi",
+      "lines": [
+        {
+          "speaker": "İş adamı",
+          "role": "isadami",
+          "text": "Gel seni tedavi ettireyim, sana ev, iş, aş, araba vereyim, seni evlendireyim.",
+          "startSeconds": 11.104,
+          "endSeconds": 17.351
+        },
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "şeklinde bir teklifte bulunsa;",
+          "startSeconds": 17.631,
+          "endSeconds": 19.446
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 325,
+      "endFrame": 592,
+      "startSeconds": 10.833333333333334,
+      "endSeconds": 19.733333333333334,
+      "durationSeconds": 8.9,
+      "imageSha256": "f37f5895496327fc08f8546236998e603e18ada4926ed4ed759d7ffccaab11b0",
+      "audioDurationSeconds": 8.928
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı / Vatandaş",
+      "text": "o vatandaş da iş adamına; Sen kimsin ki bana böyle bir teklifte bulunuyorsun haddini bil.",
+      "chapter": "İş Adamının Teklifi",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "o vatandaş da iş adamına;",
+          "startSeconds": 19.996,
+          "endSeconds": 21.707
+        },
+        {
+          "speaker": "Vatandaş",
+          "role": "vatandas",
+          "text": "Sen kimsin ki bana böyle bir teklifte bulunuyorsun haddini bil.",
+          "startSeconds": 21.987,
+          "endSeconds": 25.452
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 592,
+      "endFrame": 772,
+      "startSeconds": 19.733333333333334,
+      "endSeconds": 25.733333333333334,
+      "durationSeconds": 6.0,
+      "imageSha256": "41a658bcd611c120e45a3039112932581215007c3ef368565c5298509b1fcd5e",
+      "audioDurationSeconds": 6.024
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "şeklinde ahmakane bir söz sarf edip iş adamını muhatap almasa ne büyük bir aptallık, ne büyük bir ahmaklık yaptığını aklı başında olan her insan anlamaz mı?",
+      "chapter": "İş Adamının Teklifi",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "şeklinde ahmakane bir söz sarf edip iş adamını muhatap almasa ne büyük bir aptallık, ne büyük bir ahmaklık yaptığını aklı başında olan her insan anlamaz mı?",
+          "startSeconds": 26.002,
+          "endSeconds": 35.817
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 772,
+      "endFrame": 1083,
+      "startSeconds": 25.733333333333334,
+      "endSeconds": 36.1,
+      "durationSeconds": 10.366666666666667,
+      "imageSha256": "7ee6a83a3985bad194784b6e418a0e1eaa8cb0da439c92874e0c6613c5a1b747",
+      "audioDurationSeconds": 10.392
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Aynen öyle de; Allah da beni muhatap alıp beni ve benim için bütün âlemi yaratmasıyla birlikte;",
+      "chapter": "İş Adamının Teklifi",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Aynen öyle de; Allah da beni muhatap alıp beni ve benim için bütün âlemi yaratmasıyla birlikte;",
+          "startSeconds": 36.367,
+          "endSeconds": 43.089
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 1083,
+      "endFrame": 1301,
+      "startSeconds": 36.1,
+      "endSeconds": 43.36666666666667,
+      "durationSeconds": 7.266666666666666,
+      "imageSha256": "405b5a595986609fad8a6c34e9ade802450f0ee6fdeddbba24736bddd7227a57",
+      "audioDurationSeconds": 7.296
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "dünyada da rahat huzurlu mutlu bir yaşam sürmem için, bir kısım kanunlar, kurallar, emirler ve yasaklar koyması, bu kanunlara, kurallara, emirlere ve yasaklara uymam hâlinde;",
+      "chapter": "İş Adamının Teklifi",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "dünyada da rahat huzurlu mutlu bir yaşam sürmem için, bir kısım kanunlar, kurallar, emirler ve yasaklar koyması, bu kanunlara, kurallara, emirlere ve yasaklara uymam hâlinde;",
+          "startSeconds": 43.639,
+          "endSeconds": 56.348
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1301,
+      "endFrame": 1699,
+      "startSeconds": 43.36666666666667,
+      "endSeconds": 56.63333333333333,
+      "durationSeconds": 13.266666666666666,
+      "imageSha256": "7a78a5f6347322285d42f50f5e25f799e6c389eb6551ae248655e068752ef268",
+      "audioDurationSeconds": 13.296
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "kısa bir dünya hayatı için yarattığı nimetlerin çok daha güzelini; Cennet’te ebedi olarak vereceğini vadetmesine rağmen;",
+      "chapter": "İş Adamının Teklifi",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "kısa bir dünya hayatı için yarattığı nimetlerin çok daha güzelini; Cennet’te ebedi olarak vereceğini vadetmesine rağmen;",
+          "startSeconds": 56.898,
+          "endSeconds": 64.852
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1699,
+      "endFrame": 1954,
+      "startSeconds": 56.63333333333333,
+      "endSeconds": 65.13333333333334,
+      "durationSeconds": 8.500000000000007,
+      "imageSha256": "c5f77cdf59538440cee9b1bbd9ff61275c86401d0942ba2c1ab83212291d2c69",
+      "audioDurationSeconds": 8.544
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "Ben O Yüce Yaratıcı’yı bırakıp, muhatap almayarak, sadece ve sadece parayı, pulu, malı, mülkü, mevkii, makamı muhatap alıp bunların peşinde koşarsam;",
+      "chapter": "İş Adamının Teklifi",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ben O Yüce Yaratıcı’yı bırakıp, muhatap almayarak, sadece ve sadece parayı, pulu, malı, mülkü, mevkii, makamı muhatap alıp bunların peşinde koşarsam;",
+          "startSeconds": 65.402,
+          "endSeconds": 77.06
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 1954,
+      "endFrame": 2320,
+      "startSeconds": 65.13333333333334,
+      "endSeconds": 77.33333333333333,
+      "durationSeconds": 12.199999999999989,
+      "imageSha256": "f37f5895496327fc08f8546236998e603e18ada4926ed4ed759d7ffccaab11b0",
+      "audioDurationSeconds": 12.24
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "ne büyük nankörlük, ne büyük ahmaklık, ne büyük delilik yapmış olmaz mıyım?",
+      "chapter": "İş Adamının Teklifi",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "ne büyük nankörlük, ne büyük ahmaklık, ne büyük delilik yapmış olmaz mıyım?",
+          "startSeconds": 77.61,
+          "endSeconds": 82.671
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 2320,
+      "endFrame": 2534,
+      "startSeconds": 77.33333333333333,
+      "endSeconds": 84.46666666666667,
+      "durationSeconds": 7.13333333333334,
+      "imageSha256": "8ebd30734c3f6f2b39a0d9827a70634d8f68117a86cfafe1792bcf0d69982316",
+      "audioDurationSeconds": 7.176
+    }
+  ]
+}

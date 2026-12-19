@@ -41,6 +41,7 @@ window.MERAK_DERSLER = {
     { id: 'lise-matematik', kademe: 'lise', ad: 'Matematik', renk: '#1c7ed6', ikon: '➗' }
   ],
   kaynakVideolar: {
+    'is-adami': ['din-ortaokul', 'din-lise'],
     'allah-buyuk': ['din-ortaokul', 'din-lise'],
     'tebesir': ['biyoloji'],
     'insan': ['fen', 'biyoloji'],
