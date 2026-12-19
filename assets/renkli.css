@@ -692,3 +692,4 @@ body.mb-home-view #journey-question-shortcut,body.mb-home-view #journey-menu-ope
 .mb-dd-caret{display:inline-block;width:6px;height:6px;margin:0 0 3px 3px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .2s;font-style:normal;flex:none}
 .mb-dd-btn.is-open .mb-dd-caret{transform:rotate(-135deg);margin:3px 0 0 3px}
 .mb-dd-btn.is-open:not(.is-active){background:#efecff;color:#4b3fd6}
+.mb-kaynak-not{margin:8px 2px 0;padding:7px 10px;border-radius:10px;background:#fff7d6;border:1px dashed #e0b400;color:#5a4500;font-size:13px;line-height:1.4}.mb-kaynak-not b{font-weight:800}
