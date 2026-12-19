@@ -4,19 +4,19 @@ require('./helpers/audio-harness.cjs')(async({page,base,errors,missing})=>{
  await page.goto(base);await page.waitForSelector('.mb-ders');
  assert.equal(await page.locator('[data-intro-player]').count(),0,'öne çıkan videolar kaldırıldı');
  assert.equal(await page.locator('.home-gallery').count(),0,'ana sayfada galeri yok');
- assert.equal(await page.locator('.mb-ders').count(),7);assert.equal(await page.locator('.mb-series-card').count(),6);assert.equal(await page.locator('.mb-purpose').count(),1,'akıllı tahta amaç notu');
+ assert.equal(await page.locator('.mb-ders').count(),7);assert.equal(await page.locator('#videolar .mb-vcard').count(),8);assert.equal(await page.locator('.mb-purpose').count(),1,'akıllı tahta amaç notu');
  assert(await page.locator('.mb-banner .mb-slide').count()>=3);assert.equal(await page.locator('.mb-slide.is-on').count(),1);
  const first=await page.locator('.mb-slide.is-on').getAttribute('href');await page.click('.mb-arrow.is-next');assert.notEqual(await page.locator('.mb-slide.is-on').getAttribute('href'),first);
  for(const width of [320,390,768,1440]){await page.setViewportSize({width,height:1000});assert(!await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),'taşma '+width);}
  // Sınıf kutusu → kategori sayfası
  await page.click('.mb-ders[href="#k=ders-din-ortaokul"]');await page.waitForSelector('.mb-page-head h1');
  assert.equal(await page.locator('.mb-page-head h1').innerText(),'Din Kültürü ve Ahlak Bilgisi');
- const n=+(await page.locator('.mb-count b').innerText());assert(n>100);
+ const n=+(await page.locator('.mb-count b').innerText());assert.equal(n,1);
  for(const width of [320,390,1440]){await page.setViewportSize({width,height:1000});assert(!await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1),'kategori taşma '+width);}
- assert(await page.locator('.mb-topic').count()>1);assert(await page.locator('.mb-cat .mb-vb-watch').count()>=n);await page.locator('.mb-topic button.mb-vb-watch').first().click();await page.waitForSelector('#hg-player[open]');await page.click('[data-hg-close]');
+ assert.equal(await page.locator('.mb-cat .mb-new-card').count(),1);
  await page.click('.mb-back');await page.waitForSelector('.mb-ders');assert.equal(await page.locator('.mb-page-head').count(),0);
- // Ekstra içerik → kategori
- await page.click('.mb-series-card[href="#k=short"]');await page.waitForSelector('.mb-page-head h1');assert.equal(await page.locator('.mb-page-head h1').innerText(),'1 Dakikada İzle');
+ // Tüm videolar: yalnız kaynak videolar
+ await page.goto(base+'#k=all');await page.waitForSelector('.mb-page-head h1');assert.equal(await page.locator('.mb-cat .mb-vcard').count(),8);
  // Yeni videolar
  await page.goto(base+'#k=yeni');await page.waitForSelector('.mb-page-head h1');const yeni=await page.locator('.mb-cat .mb-new-card').count();assert.equal(yeni,5);
  assert((await page.locator('.mb-cat .mb-new-card a.mb-vthumb').first().getAttribute('href')).includes('flow-hazirlik/tebesir/video.html'));
