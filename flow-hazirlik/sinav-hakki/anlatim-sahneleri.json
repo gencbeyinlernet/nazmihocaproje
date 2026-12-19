@@ -1,0 +1,345 @@
+{
+ "meta": {
+  "id": "sinav-hakki",
+  "title": "İnsan Sınav İçin Yaratıldı",
+  "fullTitle": "İnsan Sınav İçin Yaratıldı",
+  "order": 13,
+  "videoFile": "sinav-hakki-diyalog.mp4",
+  "message": "",
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir. Konuşmada okunmayan ayet künyeleri: Hac 22/4, Nahl 16/63; bölüm numarası \"1.3.1.\" okunmadı.",
+  "kaynak": "Ateizm-Deizm kitabı (Nazmi Bozoğlan), s. 167–170 — bölüm: 1.3. Allah, insanları imtihan…",
+  "planNo": "K19",
+  "voices": {
+   "anlatici": "Anlatıcı",
+   "fisilti": "Fısıltı",
+   "insan": "Aldanan insan",
+   "ogrenci": "Öğrenci",
+   "ogretmen": "Öğretmen",
+   "siginan": "Sığınan kişi"
+  },
+  "roles": {
+   "anlatici": "george",
+   "fisilti": "charlie",
+   "insan": "will",
+   "ogrenci": "liam",
+   "ogretmen": "daniel",
+   "siginan": "will"
+  }
+ },
+ "segments": [
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "01.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Bütün insanların girdiği, bir defaya mahsus, tekrarı, bütünlemesi, ne zaman biteceği belli olmayan, % 100 kazanmamız gerekli olan bir sınav;"
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "02.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Kazandığımızda cenneti kazandıracak, cehennemden kurtaracak; kaybettiğimizde cenneti kaybettirecek, cehennemi kazandıracak sınav elbette en büyük sınavdır."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "03.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Cenab-ı Hak Kur’an-ı Kerimi’nin İnsân Suresi’nin 2. ayetinde:"
+    },
+    {
+     "speaker": "anlatici",
+     "text": "Hakikatte biz insanı katışık bir nutfeden yarattık; imtihan edelim diye onu işitir ve görür kıldık."
+    },
+    {
+     "speaker": "anlatici",
+     "text": "buyuruyor."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "04.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Görüldüğü gibi ayette açık ve sarih olarak Allah insanları imtihan için yarattığını kitabında belirtiyor:"
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "05.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Şeytan insanın kulağına fısıldıyor:"
+    },
+    {
+     "speaker": "fisilti",
+     "text": "İmtihan olmak isteme."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "06.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Şeytana aldanan insan da:"
+    },
+    {
+     "speaker": "insan",
+     "text": "Ben imtihan olmak istemiyordum."
+    },
+    {
+     "speaker": "anlatici",
+     "text": "der."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "07.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "“Ben imtihan olmak istemiyorum.” cümlesini değerlendirmeden önce şeytanla ilgili şu ayetleri gözden geçirelim;"
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "08.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Şeytan hakkında, “Her kim onu dost edinirse, mutlaka o kimseyi saptırır ve onu cehennem azabına sürükler.” diye yazılmıştır."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "09.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Allah’a andolsun, senden önceki çeşitli topluluklara da mutlaka elçiler göndermiştik; fakat şeytan onlara yaptıklarını allayıp pulladı. Bugün de şeytan öylelerinin velisidir(dostudur). Onlar için dehşetli bir azap vardır."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "10.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "İnsanların sınav olmama hakkı var mıdır?"
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "11.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Okulda"
+    },
+    {
+     "speaker": "ogrenci",
+     "text": "Ben sınav olmak istemiyorum."
+    },
+    {
+     "speaker": "anlatici",
+     "text": "diyen bir öğrenciye;"
+    },
+    {
+     "speaker": "ogretmen",
+     "text": "Öyleyse bu okula niye geldin, sınav olmak istemeyen birinin okulda işi yoktur; istediğin yere gidebilirsin."
+    },
+    {
+     "speaker": "anlatici",
+     "text": "denir."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "12.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Ülkemize iltica(sığınan) eden ve ülkemizin de sığınma hakkını kabul ettiği birisi; devletimizin kurallarına uymak zorundadır."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "13.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Şayet"
+    },
+    {
+     "speaker": "siginan",
+     "text": "Ben devletinizin kurallarına uymam, hiçe sayarım."
+    },
+    {
+     "speaker": "anlatici",
+     "text": "der, kurallara uymazsa; devletimiz o insanı hemen sınır dışı eder."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "14.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "İmtihan için yaratılan Dünya Okulu’na, gitmek ister misin? sorusu sorulmadan dünyaya gönderilen insana; “Sınav olmak ister misin?” sorusu da sorulmayacak, sınır dışı da edilmeyecektir."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "15.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Çünkü başka dünya yoktur ki sınır dışı edilsin. Bu dünya okulunun sahibi o kimseyi sınav yapacaktır. Sınav olmama hakkı da yoktur."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "16.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Sınav soruları da Allah’ın emirleri ve yasaklarıdır. Allah emirlerini yerine getirip yasaklarından kaçan kullarının sınavı kazanacağını bildirmiştir."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "17.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Allah; bu emirleri yapma veya yapmama, yasaklarından kaçınma veya kaçınmama özgürlüğü verdiği gibi sınav olmak istemiyorum deme özgürlüğünü hatta Allah’ı inkâr etme veya şirk(ortak) koşma özgürlüğünü de kullarına vermiştir."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "18.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Ancak; nasıl ki günah işleme özgürlüğü vermiş ama kullarının günah işlemesine rızası olmadığı gibi sınav olmak istemiyorum söylemine de, kendisinin inkâr edilmesine de, şirk koşulmasına da rızası yoktur. Bu hususlar da Allah’ın yasakları arasındadır."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "19.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Ali isminde bir insan, mağazadan satın aldığı bir gömleği, isterse birisine hediye eder, isterse keser, isterse yakar, isterse satar, isterse çöpe atar. Kimse ona karışamaz çünkü gömleğin sahibi Ali’dir. Ali mülkünde istediği gibi tasarruf eder."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "20.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Gömleği yakmak, kesmek, satmak, çöpe atmak, hediye etmek Ali’nin hakkıdır. Kimse onu, gömleği yakmasından, kesmesinden, satmasından, çöpe atmasından, hediye etmesinden dolayı sorgulayamaz, sorgulama hakkı da yoktur. Çünkü gömleğin sahibi Ali’dir."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "21.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Veya Ali bir robot yapmış olsun. Ali robotu yaptığı gibi, robotu kırma, parçalama, yakma, yok etme hakkına sahiptir."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "22.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Kimse Ali’ye robotu niçin kırdın, parçaladın, yaktın, yok ettin diye hesap sorma hakkına sahip değildir. Çünkü robotun sahibi Ali’dir. Robot Ali’nin mülküdür. Ali mülkünde istediği gibi tasarruf eder."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "23.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Aynen öyle de; İnsanlar, cinler, melekler bütün kâinat ve içindekiler Allah’ın mülküdür."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "24.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Allah; bütün insanları, cinleri, melekleri, bütün kâinatı ve içindekileri yoktan var ettiği gibi yakma, yok etme, öldürme, sınav yapma hakkına da sahiptir."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "25.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "İnsanları, cinleri, ömür boyu kötülük yapsa dahi cennete koyma, ömür boyu iyilik yapsa, alnını secdeden kaldırmasa dahi, cehenneme koymak Allah’ın hakkıdır. Kimse Allah’ı bu icraatlarından dolayı sorgulayamaz."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "26.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Çünkü yoktan var eden yaratan, mülkün(insanların, cinlerin, meleklerin, bütün kâinat ve içindekilerin) sahibi Allah’tır. Hepsi, her şey Allah’ın mülküdür, mülk sahibi mülkünde istediği gibi tasarruf eder."
+    }
+   ]
+  },
+  {
+   "chapter": "İnsan Sınav İçin Yaratıldı",
+   "image": "27.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Allah istediğini yakar, istediğini yok eder, istediğini imtihan eder (insanları ve cinleri imtihan ettiği gibi ); imtihan etmek istemediğini de imtihan etmez (melekler gibi), mülk sahibi mülkünde isteği gibi tasarruf eder."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "meta": {
+  "id": "is-adami",
+  "title": "İş Adamının Teklifi",
+  "fullTitle": "İş Adamının Teklifi",
+  "order": 10,
+  "videoFile": "is-adami-diyalog.mp4",
+  "message": "",
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "kaynak": "Ateizm-Deizm kitabı (Nazmi Bozoğlan), s. 53 — bölüm: 5. Deistlerin…",
+  "planNo": "K16",
+  "voices": {
+   "anlatici": "Anlatıcı",
+   "isadami": "İş adamı",
+   "vatandas": "Vatandaş"
+  },
+  "roles": {
+   "anlatici": "george",
+   "isadami": "daniel",
+   "vatandas": "charlie"
+  }
+ },
+ "segments": [
+  {
+   "chapter": "İş Adamının Teklifi",
+   "image": "01.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Nasıl ki bir iş adamı, aç, susuz, uyuşturucu müptelası hasta, perişan, evsiz, işsiz, bir vatandaşı muhatap alıp, ona:"
+    }
+   ]
+  },
+  {
+   "chapter": "İş Adamının Teklifi",
+   "image": "02.jpg",
+   "lines": [
+    {
+     "speaker": "isadami",
+     "text": "Gel seni tedavi ettireyim, sana ev, iş, aş, araba vereyim, seni evlendireyim."
+    },
+    {
+     "speaker": "anlatici",
+     "text": "şeklinde bir teklifte bulunsa;"
+    }
+   ]
+  },
+  {
+   "chapter": "İş Adamının Teklifi",
+   "image": "03.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "o vatandaş da iş adamına;"
+    },
+    {
+     "speaker": "vatandas",
+     "text": "Sen kimsin ki bana böyle bir teklifte bulunuyorsun haddini bil."
+    }
+   ]
+  },
+  {
+   "chapter": "İş Adamının Teklifi",
+   "image": "04.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "şeklinde ahmakane bir söz sarf edip iş adamını muhatap almasa ne büyük bir aptallık, ne büyük bir ahmaklık yaptığını aklı başında olan her insan anlamaz mı?"
+    }
+   ]
+  },
+  {
+   "chapter": "İş Adamının Teklifi",
+   "image": "05.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Aynen öyle de; Allah da beni muhatap alıp beni ve benim için bütün âlemi yaratmasıyla birlikte;"
+    }
+   ]
+  },
+  {
+   "chapter": "İş Adamının Teklifi",
+   "image": "06.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "dünyada da rahat huzurlu mutlu bir yaşam sürmem için, bir kısım kanunlar, kurallar, emirler ve yasaklar koyması, bu kanunlara, kurallara, emirlere ve yasaklara uymam hâlinde;"
+    }
+   ]
+  },
+  {
+   "chapter": "İş Adamının Teklifi",
+   "image": "07.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "kısa bir dünya hayatı için yarattığı nimetlerin çok daha güzelini; Cennet’te ebedi olarak vereceğini vadetmesine rağmen;"
+    }
+   ]
+  },
+  {
+   "chapter": "İş Adamının Teklifi",
+   "image": "08.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Ben O Yüce Yaratıcı’yı bırakıp, muhatap almayarak, sadece ve sadece parayı, pulu, malı, mülkü, mevkii, makamı muhatap alıp bunların peşinde koşarsam;"
+    }
+   ]
+  },
+  {
+   "chapter": "İş Adamının Teklifi",
+   "image": "09.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "ne büyük nankörlük, ne büyük ahmaklık, ne büyük delilik yapmış olmaz mıyım?"
+    }
+   ]
+  }
+ ]
+}

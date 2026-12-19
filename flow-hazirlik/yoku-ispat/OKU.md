@@ -1,0 +1,7 @@
+# Yoku İspat Zor, Varı İspat Kolay
+
+- **Kaynak:** Ateizm-Deizm kitabı, s. 84 (1.16) (plan no K11, `KAYNAK-VIDEO-PLANI.md`).
+- **Metin:** Kaynaktan kelimesi kelimesine alındı; bölüm başlığı ilk sahnede okunur. Dışarıdan cümle eklenmedi.
+- **Ses (ElevenLabs):** Anlatıcı George.
+- **Görseller:** 9 sahne, gerçek fotoğraf tarzı, yazısız.
+- **Üretim:** `python3 scripts/build-dialog-video.py --site flow-hazirlik/yoku-ispat --images <görseller> --out <çıktı>/yoku-ispat`

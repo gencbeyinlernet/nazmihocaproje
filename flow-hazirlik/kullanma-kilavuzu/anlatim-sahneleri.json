@@ -1,0 +1,190 @@
+{
+ "meta": {
+  "id": "kullanma-kilavuzu",
+  "title": "En İyi Kullanma Kılavuzu",
+  "fullTitle": "En İyi Kullanma Kılavuzu",
+  "order": 12,
+  "videoFile": "kullanma-kilavuzu-diyalog.mp4",
+  "message": "",
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "kaynak": "Ateizm-Deizm kitabı (Nazmi Bozoğlan), s. 186–187 — bölüm: 1.3.8.…",
+  "planNo": "K22",
+  "voices": {
+   "anlatici": "Anlatıcı",
+   "ogretmen": "Öğretmen",
+   "koro": "Öğrenciler"
+  },
+  "roles": {
+   "anlatici": "george",
+   "ogretmen": "daniel",
+   "koro": [
+    "liam",
+    "jessica",
+    "laura",
+    "will"
+   ]
+  }
+ },
+ "segments": [
+  {
+   "chapter": "En İyi Kullanma Kılavuzu",
+   "image": "01.jpg",
+   "lines": [
+    {
+     "speaker": "ogretmen",
+     "text": "Bir uçak, helikopter hakkında en iyi kullanma kılavuzunu kim yazar?"
+    }
+   ]
+  },
+  {
+   "chapter": "En İyi Kullanma Kılavuzu",
+   "image": "02.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "sorusuna; elbette o uçağı, helikopteri yapan ustası yazar diyeceksiniz."
+    }
+   ]
+  },
+  {
+   "chapter": "En İyi Kullanma Kılavuzu",
+   "image": "03.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Bir ressamın, uçak, helikopter hakkında yazdığı kullanma kılavuzuna göre uçağı, helikopteri kullanmaya kalkarsanız. Elbette o uçağı, o helikopteri düşürürsünüz."
+    }
+   ]
+  },
+  {
+   "chapter": "En İyi Kullanma Kılavuzu",
+   "image": "04.jpg",
+   "lines": [
+    {
+     "speaker": "ogretmen",
+     "text": "Buradan ne çıkıyor?"
+    },
+    {
+     "speaker": "anlatici",
+     "text": "Her sanat eseri hakkında en iyi kullanma kılavuzunu o eserin, sanatkârı yazar."
+    }
+   ]
+  },
+  {
+   "chapter": "En İyi Kullanma Kılavuzu",
+   "image": "05.jpg",
+   "lines": [
+    {
+     "speaker": "ogretmen",
+     "text": "İnsanlar kimin sanat eseridir?"
+    },
+    {
+     "speaker": "koro",
+     "text": "Allah’ın!"
+    }
+   ]
+  },
+  {
+   "chapter": "En İyi Kullanma Kılavuzu",
+   "image": "06.jpg",
+   "lines": [
+    {
+     "speaker": "ogretmen",
+     "text": "Öyleyse insanlar hakkında en iyi kullanma kılavuzunu kim yazar?"
+    },
+    {
+     "speaker": "koro",
+     "text": "Allah yazar."
+    }
+   ]
+  },
+  {
+   "chapter": "En İyi Kullanma Kılavuzu",
+   "image": "07.jpg",
+   "lines": [
+    {
+     "speaker": "ogretmen",
+     "text": "Yazmış mıdır?"
+    },
+    {
+     "speaker": "koro",
+     "text": "Yazmıştır…!"
+    }
+   ]
+  },
+  {
+   "chapter": "En İyi Kullanma Kılavuzu",
+   "image": "08.jpg",
+   "lines": [
+    {
+     "speaker": "ogretmen",
+     "text": "Nedir o kılavuzun adı?"
+    },
+    {
+     "speaker": "koro",
+     "text": "Kuran’ı Kerim..."
+    }
+   ]
+  },
+  {
+   "chapter": "En İyi Kullanma Kılavuzu",
+   "image": "09.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Öyleyse hayatını; sanatkârının -yani Allah’ın- insan hakkında yazdığı kullanma kılavuzu olan Kur’an-ı Kerim’e göre tanzim eden insanlar, elbette dünyada da ebedi hayatta da rahat, huzurlu, mutlu olacaklardır."
+    }
+   ]
+  },
+  {
+   "chapter": "En İyi Kullanma Kılavuzu",
+   "image": "10.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Sanatkârımızın kullanma kılavuzuna göre değil de nefis, şeytan ve çevremizin yazdığı kullanma kılavuzuna göre hayatımızı tanzim edersek, sonumuz elbette hüsran olacaktır."
+    }
+   ]
+  },
+  {
+   "chapter": "En İyi Kullanma Kılavuzu",
+   "image": "11.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Evimize aldığımız bir elektronik eşyanın tehlike arz etmemesi, bozulmaması, uzun ömürlü olması, garanti kapsamı dışına çıkmaması için hemen kullanma kılavuzunu çıkarır, bu kılavuzu dikkatlice okuruz."
+    }
+   ]
+  },
+  {
+   "chapter": "En İyi Kullanma Kılavuzu",
+   "image": "12.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Acaba vücudumuzun dünyevi ve ebedi sağlığı için sanatkârımızın yazdığı kullanma kılavuzumuz olan Kur’an-ı Kerim’i, mealini, tefsirini kaç defa okuduk?"
+    }
+   ]
+  },
+  {
+   "chapter": "En İyi Kullanma Kılavuzu",
+   "image": "13.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Acaba kendi bedenimiz, evimize aldığımız elektronik eşyalardan daha mı değersiz de kendi bedenimizin kullanma kılavuzunu okumuyoruz…?"
+    }
+   ]
+  },
+  {
+   "chapter": "En İyi Kullanma Kılavuzu",
+   "image": "14.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Bu kullanma kılavuzumuz aynı zamanda imtihan kitabımız, imtihan sorularımız bu kitaptan çıkıyor."
+    }
+   ]
+  }
+ ]
+}

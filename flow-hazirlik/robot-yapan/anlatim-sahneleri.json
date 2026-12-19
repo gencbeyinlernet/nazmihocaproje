@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "id": "robot-yapan",
+  "title": "Robot mu Akıllı, Robotu Yapan mı?",
+  "fullTitle": "Robot mu Akıllı, Robotu Yapan mı?",
+  "order": 9,
+  "videoFile": "robot-yapan-diyalog.mp4",
+  "message": "",
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "kaynak": "Ateizm-Deizm kitabı (Nazmi Bozoğlan), s. 50–51 — bölüm: 5. Deistlerin…",
+  "planNo": "K15",
+  "voices": {
+   "anlatici": "Anlatıcı",
+   "marangoz": "Marangoz çırağı",
+   "itiraz": "İtiraz eden",
+   "soran": "Öğretmen",
+   "koro": "Öğrenciler"
+  },
+  "roles": {
+   "anlatici": "george",
+   "marangoz": "will",
+   "itiraz": "charlie",
+   "soran": "matilda",
+   "koro": [
+    "liam",
+    "jessica",
+    "laura",
+    "will"
+   ]
+  }
+ },
+ "segments": [
+  {
+   "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+   "image": "01.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Hiç akıl kabul eder mi ki, yapanı insan olan ve insanoğlu tarafından programlanan bir robot; insandan daha akıllı, daha mantıklı olsun, insandan daha iyi düşünsün."
+    }
+   ]
+  },
+  {
+   "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+   "image": "02.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Aynen öyle de yaratanı Allah olan insan da elbette Allah’tan daha akıllı, daha mantıklı olamaz, daha iyi düşünemez."
+    }
+   ]
+  },
+  {
+   "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+   "image": "03.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Marangozluk mesleğini öğrenmek için bir marangoza giren insan ilk defa bir masa yapsa, bu kişi dese:"
+    }
+   ]
+  },
+  {
+   "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+   "image": "04.jpg",
+   "lines": [
+    {
+     "speaker": "marangoz",
+     "text": "Bakın bu masayı ilk defa yaptım. Aynısından ikinci masayı da yapabilirim."
+    }
+   ]
+  },
+  {
+   "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+   "image": "05.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Birisinin çıkıp"
+    },
+    {
+     "speaker": "itiraz",
+     "text": "Birinciyi yaptın ama ikinciyi yapamazsın!"
+    },
+    {
+     "speaker": "anlatici",
+     "text": "şeklinde bir iddiada bulunabilmesi için aklını kaybetmesi lazımdır."
+    }
+   ]
+  },
+  {
+   "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+   "image": "06.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Çünkü birincisini yapan ikincisini daha kolay yapacaktır. Zira bu işte daha da ustalaşmıştır."
+    }
+   ]
+  },
+  {
+   "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+   "image": "07.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Aynen öyle de; Allah’a; insanları yaratmak zor olsaydı, ilk yaratmak zor olurdu."
+    }
+   ]
+  },
+  {
+   "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+   "image": "08.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Hz. Âdem de dâhil olmak üzere, binlerce yıl, milyarlarca insanı imtihan için yoktan var etmiş, öldürdükten sonra da ikinci kez tekrar diriltecek, yaptıklarının hesabını soracak, imtihanı kazananı cennetine; kaybedeni, cehennemine koyacaktır."
+    }
+   ]
+  },
+  {
+   "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+   "image": "09.jpg",
+   "lines": [
+    {
+     "speaker": "soran",
+     "text": "Robot mu daha akıllı, robotu yapan mı?"
+    },
+    {
+     "speaker": "anlatici",
+     "text": "sorusuna elbette"
+    },
+    {
+     "speaker": "koro",
+     "text": "Robotu yapan."
+    },
+    {
+     "speaker": "anlatici",
+     "text": "diyeceksiniz."
+    }
+   ]
+  },
+  {
+   "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+   "image": "10.jpg",
+   "lines": [
+    {
+     "speaker": "soran",
+     "text": "İnsan mı daha mantıklı düşünür, Allah mı?"
+    },
+    {
+     "speaker": "anlatici",
+     "text": "sorusuna elbette"
+    },
+    {
+     "speaker": "koro",
+     "text": "Allah!"
+    },
+    {
+     "speaker": "anlatici",
+     "text": "diyeceksiniz."
+    }
+   ]
+  }
+ ]
+}

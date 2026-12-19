@@ -1,0 +1,51 @@
+{
+ "meta": {
+  "id": "ateizm-nedir",
+  "title": "Ateizm Nedir?",
+  "fullTitle": "Ateizm Nedir?",
+  "order": 21,
+  "videoFile": "ateizm-nedir-tek-anlatici.mp4",
+  "message": "",
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "kaynak": "Ateizm-Deizm kitabı, s. 57 (Birinci Bölüm, 1. Ateizm nedir?)",
+  "planNo": "K1",
+  "voices": {
+   "anlatici": "Anlatıcı"
+  },
+  "roles": {
+   "anlatici": "george"
+  }
+ },
+ "segments": [
+  {
+   "chapter": "Ateizm Nedir?",
+   "image": "01.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Ateizm nedir? Allah’ın varlığını inkâr eden felsefi görüş demektir."
+    }
+   ]
+  },
+  {
+   "chapter": "Ateizm Nedir?",
+   "image": "02.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Ateizm, Allah’ın varlığını inkâr ederek, kâinatın ve içindekilerin, tesadüfen, kendi kendine meydana geldiğini kabul ve iddia eden görüş demektir."
+    }
+   ]
+  },
+  {
+   "chapter": "Ateizm Nedir?",
+   "image": "03.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Kâinatın ve içindekilerin, tesadüfen kendi kendine meydana geldiği iddiasını inceleyelim;"
+    }
+   ]
+  }
+ ]
+}

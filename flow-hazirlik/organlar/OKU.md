@@ -1,0 +1,7 @@
+# Organlarımız Kendi Kendine mi Çalışıyor?
+
+- **Kaynak:** Ateizm-Deizm kitabı, s. 79–81 (1.13) — okunmayan künye: Kehf 37 (plan no K8, `KAYNAK-VIDEO-PLANI.md`).
+- **Metin:** Kaynaktan kelimesi kelimesine alındı; bölüm başlığı ilk sahnede okunur. Dışarıdan cümle eklenmedi.
+- **Ses (ElevenLabs):** Anlatıcı George.
+- **Görseller:** 27 sahne, gerçek fotoğraf tarzı, yazısız.
+- **Üretim:** `python3 scripts/build-dialog-video.py --site flow-hazirlik/organlar --images <görseller> --out <çıktı>/organlar`

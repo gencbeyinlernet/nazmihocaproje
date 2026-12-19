@@ -1,0 +1,101 @@
+{
+ "meta": {
+  "id": "bahce-duvari",
+  "title": "Bir Bahçe Duvarı Ustasız Olur mu?",
+  "fullTitle": "Bir Bahçe Duvarı Ustasız Olur mu?",
+  "order": 22,
+  "videoFile": "bahce-duvari-tek-anlatici.mp4",
+  "message": "",
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "kaynak": "Ateizm-Deizm kitabı, s. 59–60 (1.2)",
+  "planNo": "K2",
+  "voices": {
+   "anlatici": "Anlatıcı"
+  },
+  "roles": {
+   "anlatici": "george"
+  }
+ },
+ "segments": [
+  {
+   "chapter": "Bir Bahçe Duvarı Ustasız Olur mu?",
+   "image": "01.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Bir bahçe duvarı ustasız, tesadüfen, kendi kendine meydana gelebilir mi?"
+    }
+   ]
+  },
+  {
+   "chapter": "Bir Bahçe Duvarı Ustasız Olur mu?",
+   "image": "02.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Bahçe duvarının meydana gelebilmesi iki şekilde olur: 1. Aklı, şuuru, gücü, kuvveti olan, duvar örme sanatını, ilmini bilen ve malzemeleri olan birisi tarafından yapılması lazım."
+    }
+   ]
+  },
+  {
+   "chapter": "Bir Bahçe Duvarı Ustasız Olur mu?",
+   "image": "03.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "2. Her bir tuğlanın hem kendi kendini, hem diğer tuğlaları tanıyacak; hem kendinin, hem diğer tuğlaların nereye yerleşeceğini bilecek; bir akla, ilme sahip olması lazım olduğu gibi,"
+    }
+   ]
+  },
+  {
+   "chapter": "Bir Bahçe Duvarı Ustasız Olur mu?",
+   "image": "04.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "sırası geldiğinde de bir hamleyle sıçrayıp yerine yerleşmesi lazım ki duvar tesadüfen kendi kendine meydana gelebilsin."
+    }
+   ]
+  },
+  {
+   "chapter": "Bir Bahçe Duvarı Ustasız Olur mu?",
+   "image": "05.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Oysa hiçbir tuğlanın başında ne böyle bir akıl, ne böyle bir ilim, ne de böyle bir güç, kuvvet, kudret vardır."
+    }
+   ]
+  },
+  {
+   "chapter": "Bir Bahçe Duvarı Ustasız Olur mu?",
+   "image": "06.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Bir bahçe duvarının dahi tesadüfen kendi kendine meydana geldiği iddiasına inanabilmemiz için aklımızı kaybetmemiz gerekir."
+    }
+   ]
+  },
+  {
+   "chapter": "Bir Bahçe Duvarı Ustasız Olur mu?",
+   "image": "07.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Bir bahçe duvarının yapımı dahi; aklı, şuuru, duvar örme ilmi olan bir ustanın varlığına işaret ediyorsa;"
+    }
+   ]
+  },
+  {
+   "chapter": "Bir Bahçe Duvarı Ustasız Olur mu?",
+   "image": "08.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "koca dünyayı; yoktan var eden, bitkilerle, ağaçlarla, otlarla, çiçeklerle döşeyen ustanın; ne büyük usta, ne büyük sanatkâr, ne büyük bir yaratıcı olduğuna işaret etmez mi?"
+    }
+   ]
+  }
+ ]
+}

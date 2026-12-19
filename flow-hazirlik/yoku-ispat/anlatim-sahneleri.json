@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "id": "yoku-ispat",
+  "title": "Yoku İspat Zor, Varı İspat Kolay",
+  "fullTitle": "Yoku İspat Zor, Varı İspat Kolay",
+  "order": 29,
+  "videoFile": "yoku-ispat-tek-anlatici.mp4",
+  "message": "",
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "kaynak": "Ateizm-Deizm kitabı, s. 84 (1.16)",
+  "planNo": "K11",
+  "voices": {
+   "anlatici": "Anlatıcı"
+  },
+  "roles": {
+   "anlatici": "george"
+  }
+ },
+ "segments": [
+  {
+   "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+   "image": "01.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Yoku ispat zor, varı ispat kolaydır."
+    }
+   ]
+  },
+  {
+   "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+   "image": "02.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Reşat Altını. Bir evde reşat altınının yokluğunu ispat etmek için evin her tarafı;"
+    }
+   ]
+  },
+  {
+   "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+   "image": "03.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "halıların altı, çekmeceler, yatakların, yorganların içi vs. göstermek gerekir ki reşat altınının yokluğu ispat edilebilinsin."
+    }
+   ]
+  },
+  {
+   "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+   "image": "04.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "O evde reşat altınının varlığını ispat ise çok kolay reşat altınını bulunduğu yerden çıkarır gösterirsiniz, yeterli olur."
+    }
+   ]
+  },
+  {
+   "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+   "image": "05.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Acaba Allah’ı, cennet ve cehennemi inkâr edenler bu kadar geniş kâinatı aradılar, Allah’ı, cennet ve cehennemi bulamadılar da mı inkâr etmektedirler."
+    }
+   ]
+  },
+  {
+   "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+   "image": "06.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Evet bir iğne dahi ustasız olamaz, bir sanatkârı, bir yapanı var."
+    }
+   ]
+  },
+  {
+   "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+   "image": "07.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Böyle geniş mükemmel bir kâinatta, Güneş’teki, yıldızlardaki, Dünya’daki, galaksilerdeki mükemmel nizam;"
+    }
+   ]
+  },
+  {
+   "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+   "image": "08.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "bitkilerdeki, hayvanlardaki, insanlardaki mükemmel sanat, mükemmel bir sanatkâra, sonsuz bir güç, kuvvet, kudret sahibine Allah’a işaret ediyor."
+    }
+   ]
+  },
+  {
+   "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+   "image": "09.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Peki, her şeyi Allah yarattı, (haşa) Allah’ı kim yarattı?"
+    }
+   ]
+  }
+ ]
+}

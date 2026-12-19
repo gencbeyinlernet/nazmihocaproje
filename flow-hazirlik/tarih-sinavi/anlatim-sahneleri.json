@@ -1,0 +1,117 @@
+{
+ "meta": {
+  "id": "tarih-sinavi",
+  "title": "Soruları Önceden Verilen Sınav",
+  "fullTitle": "Soruları Önceden Verilen Sınav",
+  "order": 11,
+  "videoFile": "tarih-sinavi-diyalog.mp4",
+  "message": "",
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "kaynak": "Ateizm-Deizm kitabı (Nazmi Bozoğlan), s. 188 — bölüm: 1.3.10.…",
+  "planNo": "K23",
+  "voices": {
+   "anlatici": "Anlatıcı",
+   "ogretmen": "Tarih öğretmeni",
+   "kul": "Genç"
+  },
+  "roles": {
+   "anlatici": "george",
+   "ogretmen": "daniel",
+   "kul": "will"
+  }
+ },
+ "segments": [
+  {
+   "chapter": "Soruları Önceden Verilen Sınav",
+   "image": "01.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Mesela; lise 12. sınıfların tarih derslerine giren bir tarih öğretmeni öğretim yılı sonu 100 tane soru ve bu soruların cevaplarını hazırlıyor."
+    }
+   ]
+  },
+  {
+   "chapter": "Soruları Önceden Verilen Sınav",
+   "image": "02.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Soruları da cevapları da öğrencilere veriyor."
+    }
+   ]
+  },
+  {
+   "chapter": "Soruları Önceden Verilen Sınav",
+   "image": "03.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Öğrencilere şöyle diyor;"
+    },
+    {
+     "speaker": "ogretmen",
+     "text": "Yazılıda bu yüz sorunun tamamını soracağım. 51’ini yapan dersi geçecek."
+    }
+   ]
+  },
+  {
+   "chapter": "Soruları Önceden Verilen Sınav",
+   "image": "04.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Buna rağmen öğrenciler tembellik yapıp soruların cevaplarına çalışmayıp sınıfta kalırsa suç öğretmenin mi?"
+    }
+   ]
+  },
+  {
+   "chapter": "Soruları Önceden Verilen Sınav",
+   "image": "05.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Aynen öyle de Allah da kullarını sınav yapıyor, sınavda soracağı soruları da cevaplarını da veriyor."
+    }
+   ]
+  },
+  {
+   "chapter": "Soruları Önceden Verilen Sınav",
+   "image": "06.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Buna rağmen kul nefis ve şeytanın yönlendirmesiyle; içinde soruların ve cevaplarının olduğu Allah’ın gönderdiği kitabı açıp okumayıp,"
+    },
+    {
+     "speaker": "kul",
+     "text": "Bana göre böyle doğru!"
+    },
+    {
+     "speaker": "anlatici",
+     "text": "diyerek soruları cevaplarsa, sınav sonucunu tahmin etmek zor olmasa gerektir."
+    }
+   ]
+  },
+  {
+   "chapter": "Soruları Önceden Verilen Sınav",
+   "image": "07.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Dolayısıyla kul sınavı kazanmak istiyorsa, Allah’ın istediği şekilde sorulara cevap vermek, davranışlar sergilemek zorundadır."
+    }
+   ]
+  },
+  {
+   "chapter": "Soruları Önceden Verilen Sınav",
+   "image": "08.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Yani kul, kendi kafasına, heva ve hevesine göre değil, Allah’ın istediği şekilde Müslüman olmak zorundadır."
+    }
+   ]
+  }
+ ]
+}

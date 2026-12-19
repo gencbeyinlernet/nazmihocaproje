@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "id": "sefkatli-sultan",
+  "title": "Şefkatli Sultan",
+  "fullTitle": "Şefkatli Sultan",
+  "order": 20,
+  "videoFile": "sefkatli-sultan-tek-anlatici.mp4",
+  "message": "",
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir. Yazım düzeltmesi: “edebebilirsiniz” → “edebilirsiniz”. Metnin sonundaki “Cumanın feyzi bereketi üzerinize olsun Nazmi Bozoğlan” imza satırı okunmadı.",
+  "kaynak": "5. kaynak (“Şefkatli Sultan” metni)",
+  "planNo": "Ş1",
+  "voices": {
+   "anlatici": "Anlatıcı"
+  },
+  "roles": {
+   "anlatici": "george"
+  }
+ },
+ "segments": [
+  {
+   "chapter": "Şefkatli Sultan",
+   "image": "01.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Dünyanın en zengin Tıp profesörü bir Babanız olsa Siz de ona itaatli bir evlat olsanız o Babanız sizin için yapmayacağı şey yoktur."
+    }
+   ]
+  },
+  {
+   "chapter": "Şefkatli Sultan",
+   "image": "02.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Ancak sizin sağlığınıza zararlı hiçbir şeyi ona yaptıramazsınız."
+    }
+   ]
+  },
+  {
+   "chapter": "Şefkatli Sultan",
+   "image": "03.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "O zengin ve bilge babanızdan sağlığınız için iyi olacak her şey isteyebilirsiniz. Oda gereğini yapar."
+    }
+   ]
+  },
+  {
+   "chapter": "Şefkatli Sultan",
+   "image": "04.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Aynen öyle de bütün varlıkların ve kainatın gerçek sahibi ve sultanı olan Allah"
+    }
+   ]
+  },
+  {
+   "chapter": "Şefkatli Sultan",
+   "image": "05.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "anne babalarınızın sinelerine size karşı şefkat duygusu koyup size hizmet ettiren O zatı Zülcelal elbette size çok şefkatlidir."
+    }
+   ]
+  },
+  {
+   "chapter": "Şefkatli Sultan",
+   "image": "06.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Sizin her an bütün organlarınızı hücrelerinizi çalıştıran Allah sizin içinizden geçirdiğinizi bilmektedir."
+    }
+   ]
+  },
+  {
+   "chapter": "Şefkatli Sultan",
+   "image": "07.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Öyleyse O şefkatli Sultana her derdinizi sıkıntınızı arzularınızı arz edebilirsiniz."
+    }
+   ]
+  },
+  {
+   "chapter": "Şefkatli Sultan",
+   "image": "08.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "O şefkatli Sultan faydanıza olan hususlara hikmeti iktiza ederse dünyada da ahirette de verecektir."
+    }
+   ]
+  },
+  {
+   "chapter": "Şefkatli Sultan",
+   "image": "09.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Yıldızların Galaksilerin sahibine gerçekten dayanan insan her türlü hastalık bela musibeti çok rahat atlatır."
+    }
+   ]
+  }
+ ]
+}

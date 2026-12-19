@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "id": "elementler",
+  "title": "Her Şey 118 Elementten",
+  "fullTitle": "Her Şey 118 Elementten",
+  "order": 23,
+  "videoFile": "elementler-tek-anlatici.mp4",
+  "message": "",
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "kaynak": "Ateizm-Deizm kitabı, s. 60–61 (1.3)",
+  "planNo": "K3",
+  "voices": {
+   "anlatici": "Anlatıcı"
+  },
+  "roles": {
+   "anlatici": "george"
+  }
+ },
+ "segments": [
+  {
+   "chapter": "Her Şey 118 Elementten",
+   "image": "01.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Dünyamız, evren, canlı ve cansız bütün varlıklar 118 elementten yapılmıştır."
+    }
+   ]
+  },
+  {
+   "chapter": "Her Şey 118 Elementten",
+   "image": "02.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Element: Aynı cins atomlardan oluşan, fiziksel ya da kimyasal yollarla kendinden daha basit ve farklı maddelere ayrılamayan saf maddelere element denir."
+    }
+   ]
+  },
+  {
+   "chapter": "Her Şey 118 Elementten",
+   "image": "03.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Su bir element değildir. Ancak hidrojen ve oksijen ismindeki iki elementin birleşmesinden meydana gelir."
+    }
+   ]
+  },
+  {
+   "chapter": "Her Şey 118 Elementten",
+   "image": "04.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Suyun elektrolizinden(ayrıştırılmasından) hidrojen ve oksijen elementleri elde edilir."
+    }
+   ]
+  },
+  {
+   "chapter": "Her Şey 118 Elementten",
+   "image": "05.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Demir, altın, gümüş birer elementtir."
+    }
+   ]
+  },
+  {
+   "chapter": "Her Şey 118 Elementten",
+   "image": "06.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Dünyamız ve evrende canlı, cansız (Güneş, Ay, yıldızlar, gezegenler, insanlar, hayvanlar, bitkiler, dağlar, denizler) bütün varlıklar bilim adamlarının tespitine göre aşağıda tabloda gösterilen 118 elementten yapılmıştır."
+    }
+   ]
+  },
+  {
+   "chapter": "Her Şey 118 Elementten",
+   "image": "07.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Akılsız, şuursuz, cansız bu elementlerin tesadüfen bir araya gelip akıl, şuur, can sahibi insanı; ayrıca Güneş’i, Ay’ı, yıldızları, gezegenleri, insanları, hayvanları, bitkileri, dağları, denizleri yaptığına inanmamız için aklımızı kaybetmemiz gerekir."
+    }
+   ]
+  },
+  {
+   "chapter": "Her Şey 118 Elementten",
+   "image": "08.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Akılsız, şuursuz, cansız 118 elementi yoktan var edip sonra bu elementlerden; akıl, şuur, can sahibi insanları; Güneş’in, Ay’ın, yıldızların, gezegenlerin, hayvanların, bitkilerin, dağların, denizlerin yapılması"
+    }
+   ]
+  },
+  {
+   "chapter": "Her Şey 118 Elementten",
+   "image": "09.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Allah’ın ne büyük bir sanatkâr, ne büyük güç, kuvvet, kudret sahibi, olduğuna işaret etmez mi?"
+    }
+   ]
+  }
+ ]
+}

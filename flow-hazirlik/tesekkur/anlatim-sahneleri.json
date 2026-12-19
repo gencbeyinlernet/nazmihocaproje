@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "id": "tesekkur",
+  "title": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+  "fullTitle": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+  "order": 28,
+  "videoFile": "tesekkur-tek-anlatici.mp4",
+  "message": "",
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir. Yazım düzeltmesi: “milyorlarca” → “milyonlarca”, fazla virgül silindi.",
+  "kaynak": "Ateizm-Deizm kitabı, s. 83 (1.15)",
+  "planNo": "K10",
+  "voices": {
+   "anlatici": "Anlatıcı"
+  },
+  "roles": {
+   "anlatici": "george"
+  }
+ },
+ "segments": [
+  {
+   "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+   "image": "01.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Teşekkür etmesini bilmeyene iyilik yapılmaz."
+    }
+   ]
+  },
+  {
+   "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+   "image": "02.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "“Bir fincan kahvenin kırk yıl hatırı sayılır.” atasözümüz var."
+    }
+   ]
+  },
+  {
+   "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+   "image": "03.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Her bir nimet, her bir ikram, her bir iyilik; bir teşekkürü gerektirir. Teşekkür etmeyen vefasız, nankörlere de bir daha iyilik yapmazsınız, ikramda bulunmazsınız."
+    }
+   ]
+  },
+  {
+   "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+   "image": "04.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Aynen öyle de her nefes almak bir nimet bir teşekkür, bir şükrü gerektirir. Her nefesi vermek; bir nimettir, bir teşekkürü, bir şükrü gerektirir."
+    }
+   ]
+  },
+  {
+   "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+   "image": "05.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Nefesi verdin, geri alamadın veya aldın, geri veremedin sonucu ölümdür. Dolayısıyla Allah, insanı her an ölümden kurtarmaktadır."
+    }
+   ]
+  },
+  {
+   "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+   "image": "06.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Aynı şekilde kalbimizi biz çalıştırmıyoruz, Allah çalıştırıyor, çalıştırmazsa sonuç ölümdür. Bütün organlarımızı çalıştıran da biz değiliz."
+    }
+   ]
+  },
+  {
+   "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+   "image": "07.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Güneşi yakmadığında, atmosferin gaz oranını dengede tutmadığında, insanlar için yiyecek ve içecekleri yaratmadığında, sonuç yine ölümdür."
+    }
+   ]
+  },
+  {
+   "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+   "image": "08.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "İnsanları her an binlerce, milyonlarca ölümden kurtaran Allah’a şükür etmek gerekmez mi?"
+    }
+   ]
+  },
+  {
+   "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+   "image": "09.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Teşekkür etmemek, şükretmemek vefasızlıktır, nankörlüktür. Vefasızlık, nankörlük tövbeyi gerektirir."
+    }
+   ]
+  }
+ ]
+}

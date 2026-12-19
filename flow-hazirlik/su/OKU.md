@@ -1,0 +1,7 @@
+# Hayatımızın Devamı İçin Su
+
+- **Kaynak:** Ateizm-Deizm kitabı, s. 71–75 (1.9) — okunmayan künyeler: A’râf 7/57, Nahl 16/14, Mülk 67/30, Hûd 11/44 (plan no K6, `KAYNAK-VIDEO-PLANI.md`).
+- **Metin:** Kaynaktan kelimesi kelimesine alındı; bölüm başlığı ilk sahnede okunur. Dışarıdan cümle eklenmedi.
+- **Ses (ElevenLabs):** Anlatıcı George.
+- **Görseller:** 28 sahne, gerçek fotoğraf tarzı, yazısız.
+- **Üretim:** `python3 scripts/build-dialog-video.py --site flow-hazirlik/su --images <görseller> --out <çıktı>/su`
