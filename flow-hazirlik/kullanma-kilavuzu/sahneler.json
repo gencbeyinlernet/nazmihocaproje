@@ -1,0 +1,447 @@
+{
+  "id": "kullanma-kilavuzu",
+  "title": "En İyi Kullanma Kılavuzu",
+  "order": 12,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "97eb9cc7bffd6f4e614559b79e1eb53bb848678216a07e87e58951b7a1e96ccb",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ],
+    "Öğretmen": [
+      "Daniel"
+    ],
+    "Öğrenciler": [
+      "Liam",
+      "Jessica",
+      "Laura",
+      "Will"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "kullanma-kilavuzu-diyalog.mp4",
+  "fps": 30,
+  "frameCount": 3389,
+  "durationSeconds": 112.96666666666667,
+  "masterAudioSha256": "79f7cfd9675994df07454f8894896d9d69911a4169cff4cb44fdcc5f6ae5def3",
+  "videoSha256": "46cf200147b6e2c4181d97e2dfeffc49ce9b86a7ef7e309ae1fcd6997cc271b1",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Öğretmen",
+      "text": "Bir uçak, helikopter hakkında en iyi kullanma kılavuzunu kim yazar?",
+      "chapter": "En İyi Kullanma Kılavuzu",
+      "lines": [
+        {
+          "speaker": "Öğretmen",
+          "role": "ogretmen",
+          "text": "Bir uçak, helikopter hakkında en iyi kullanma kılavuzunu kim yazar?",
+          "startSeconds": 0.4,
+          "endSeconds": 4.647
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 148,
+      "startSeconds": 0.0,
+      "endSeconds": 4.933333333333334,
+      "durationSeconds": 4.933333333333334,
+      "imageSha256": "995247a59ea66c86ba3bd1c24a2f3898fd7f66d2d611c37e326a2e4782848fd9",
+      "audioDurationSeconds": 4.968
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "sorusuna; elbette o uçağı, helikopteri yapan ustası yazar diyeceksiniz.",
+      "chapter": "En İyi Kullanma Kılavuzu",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "sorusuna; elbette o uçağı, helikopteri yapan ustası yazar diyeceksiniz.",
+          "startSeconds": 5.197,
+          "endSeconds": 10.318
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 148,
+      "endFrame": 318,
+      "startSeconds": 4.933333333333334,
+      "endSeconds": 10.6,
+      "durationSeconds": 5.666666666666666,
+      "imageSha256": "ddb3409cb983eda0532736719e0c706342401cd769daade8a1984ae6be1fe0b4",
+      "audioDurationSeconds": 5.712
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Bir ressamın, uçak, helikopter hakkında yazdığı kullanma kılavuzuna göre uçağı, helikopteri kullanmaya kalkarsanız. Elbette o uçağı, o helikopteri düşürürsünüz.",
+      "chapter": "En İyi Kullanma Kılavuzu",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bir ressamın, uçak, helikopter hakkında yazdığı kullanma kılavuzuna göre uçağı, helikopteri kullanmaya kalkarsanız. Elbette o uçağı, o helikopteri düşürürsünüz.",
+          "startSeconds": 10.868,
+          "endSeconds": 21.808
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 318,
+      "endFrame": 662,
+      "startSeconds": 10.6,
+      "endSeconds": 22.066666666666666,
+      "durationSeconds": 11.466666666666667,
+      "imageSha256": "51e8e01b3bdb86342f44089a5c748e57ed45adc81c8137ceceda325a8598476a",
+      "audioDurationSeconds": 11.496
+    },
+    {
+      "number": 4,
+      "speaker": "Öğretmen / Anlatıcı",
+      "text": "Buradan ne çıkıyor? Her sanat eseri hakkında en iyi kullanma kılavuzunu o eserin, sanatkârı yazar.",
+      "chapter": "En İyi Kullanma Kılavuzu",
+      "lines": [
+        {
+          "speaker": "Öğretmen",
+          "role": "ogretmen",
+          "text": "Buradan ne çıkıyor?",
+          "startSeconds": 22.358,
+          "endSeconds": 23.494
+        },
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Her sanat eseri hakkında en iyi kullanma kılavuzunu o eserin, sanatkârı yazar.",
+          "startSeconds": 23.774,
+          "endSeconds": 29.037
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 662,
+      "endFrame": 879,
+      "startSeconds": 22.066666666666666,
+      "endSeconds": 29.3,
+      "durationSeconds": 7.233333333333334,
+      "imageSha256": "c8322b57863c6fed23cfd1a8132797ee3f0988937d56391849e3112e6cbf1544",
+      "audioDurationSeconds": 7.272
+    },
+    {
+      "number": 5,
+      "speaker": "Öğretmen / Öğrenciler",
+      "text": "İnsanlar kimin sanat eseridir? Allah’ın!",
+      "chapter": "En İyi Kullanma Kılavuzu",
+      "lines": [
+        {
+          "speaker": "Öğretmen",
+          "role": "ogretmen",
+          "text": "İnsanlar kimin sanat eseridir?",
+          "startSeconds": 29.587,
+          "endSeconds": 31.809
+        },
+        {
+          "speaker": "Öğrenciler",
+          "role": "koro",
+          "text": "Allah’ın!",
+          "startSeconds": 32.089,
+          "endSeconds": 32.997
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 879,
+      "endFrame": 998,
+      "startSeconds": 29.3,
+      "endSeconds": 33.266666666666666,
+      "durationSeconds": 3.966666666666665,
+      "imageSha256": "7b12088f96655bb701c870c23544d252fdfec52e31490c068df24629bee603e5",
+      "audioDurationSeconds": 4.008
+    },
+    {
+      "number": 6,
+      "speaker": "Öğretmen / Öğrenciler",
+      "text": "Öyleyse insanlar hakkında en iyi kullanma kılavuzunu kim yazar? Allah yazar.",
+      "chapter": "En İyi Kullanma Kılavuzu",
+      "lines": [
+        {
+          "speaker": "Öğretmen",
+          "role": "ogretmen",
+          "text": "Öyleyse insanlar hakkında en iyi kullanma kılavuzunu kim yazar?",
+          "startSeconds": 33.547,
+          "endSeconds": 37.71
+        },
+        {
+          "speaker": "Öğrenciler",
+          "role": "koro",
+          "text": "Allah yazar.",
+          "startSeconds": 37.99,
+          "endSeconds": 39.172
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 998,
+      "endFrame": 1183,
+      "startSeconds": 33.266666666666666,
+      "endSeconds": 39.43333333333333,
+      "durationSeconds": 6.166666666666664,
+      "imageSha256": "4492e56f38dd957e24b8916cbd5eeb434b342a845f9f4b660ba02a486356333e",
+      "audioDurationSeconds": 6.192
+    },
+    {
+      "number": 7,
+      "speaker": "Öğretmen / Öğrenciler",
+      "text": "Yazmış mıdır? Yazmıştır…!",
+      "chapter": "En İyi Kullanma Kılavuzu",
+      "lines": [
+        {
+          "speaker": "Öğretmen",
+          "role": "ogretmen",
+          "text": "Yazmış mıdır?",
+          "startSeconds": 39.722,
+          "endSeconds": 40.554
+        },
+        {
+          "speaker": "Öğrenciler",
+          "role": "koro",
+          "text": "Yazmıştır…!",
+          "startSeconds": 40.834,
+          "endSeconds": 41.807
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1183,
+      "endFrame": 1262,
+      "startSeconds": 39.43333333333333,
+      "endSeconds": 42.06666666666667,
+      "durationSeconds": 2.63333333333334,
+      "imageSha256": "f1aa884521dd5c7b4d9e22c7ec58b5040616c01d5bd0803f7b8efa77a7dea030",
+      "audioDurationSeconds": 2.664
+    },
+    {
+      "number": 8,
+      "speaker": "Öğretmen / Öğrenciler",
+      "text": "Nedir o kılavuzun adı? Kuran’ı Kerim...",
+      "chapter": "En İyi Kullanma Kılavuzu",
+      "lines": [
+        {
+          "speaker": "Öğretmen",
+          "role": "ogretmen",
+          "text": "Nedir o kılavuzun adı?",
+          "startSeconds": 42.357,
+          "endSeconds": 43.587
+        },
+        {
+          "speaker": "Öğrenciler",
+          "role": "koro",
+          "text": "Kuran’ı Kerim...",
+          "startSeconds": 43.867,
+          "endSeconds": 44.906
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 1262,
+      "endFrame": 1355,
+      "startSeconds": 42.06666666666667,
+      "endSeconds": 45.166666666666664,
+      "durationSeconds": 3.0999999999999943,
+      "imageSha256": "887aaf2a09d0241353e6788c4bcffcdc1c34525d7df01dd053a5ee485c734187",
+      "audioDurationSeconds": 3.144
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "Öyleyse hayatını; sanatkârının -yani Allah’ın- insan hakkında yazdığı kullanma kılavuzu olan Kur’an-ı Kerim’e göre tanzim eden insanlar, elbette dünyada da ebedi hayatta da rahat, huzurlu, mutlu olacaklardır.",
+      "chapter": "En İyi Kullanma Kılavuzu",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Öyleyse hayatını; sanatkârının -yani Allah’ın- insan hakkında yazdığı kullanma kılavuzu olan Kur’an-ı Kerim’e göre tanzim eden insanlar, elbette dünyada da ebedi hayatta da rahat, huzurlu, mutlu olacaklardır.",
+          "startSeconds": 45.456,
+          "endSeconds": 60.02
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 1355,
+      "endFrame": 1809,
+      "startSeconds": 45.166666666666664,
+      "endSeconds": 60.3,
+      "durationSeconds": 15.133333333333333,
+      "imageSha256": "02aef21e887fbeeceac8fe3c64d3507d25f2b94c2bd0ac6fbf62b6b54ea63311",
+      "audioDurationSeconds": 15.168
+    },
+    {
+      "number": 10,
+      "speaker": "Anlatıcı",
+      "text": "Sanatkârımızın kullanma kılavuzuna göre değil de nefis, şeytan ve çevremizin yazdığı kullanma kılavuzuna göre hayatımızı tanzim edersek, sonumuz elbette hüsran olacaktır.",
+      "chapter": "En İyi Kullanma Kılavuzu",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Sanatkârımızın kullanma kılavuzuna göre değil de nefis, şeytan ve çevremizin yazdığı kullanma kılavuzuna göre hayatımızı tanzim edersek, sonumuz elbette hüsran olacaktır.",
+          "startSeconds": 60.57,
+          "endSeconds": 71.614
+        }
+      ],
+      "sourceImage": "10.jpg",
+      "imageFile": "gorseller/10-gorsel.jpg",
+      "image": "gorseller/10-gorsel.jpg",
+      "audioFile": "sesler/10-sahne.mp3",
+      "speechTextFile": "10-seslendirme.txt",
+      "startFrame": 1809,
+      "endFrame": 2157,
+      "startSeconds": 60.3,
+      "endSeconds": 71.9,
+      "durationSeconds": 11.600000000000009,
+      "imageSha256": "13af3e2b862ad2b361848573383d0f02dc20b89c216a0c99b06180ed2741ed2d",
+      "audioDurationSeconds": 11.64
+    },
+    {
+      "number": 11,
+      "speaker": "Anlatıcı",
+      "text": "Evimize aldığımız bir elektronik eşyanın tehlike arz etmemesi, bozulmaması, uzun ömürlü olması, garanti kapsamı dışına çıkmaması için hemen kullanma kılavuzunu çıkarır, bu kılavuzu dikkatlice okuruz.",
+      "chapter": "En İyi Kullanma Kılavuzu",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Evimize aldığımız bir elektronik eşyanın tehlike arz etmemesi, bozulmaması, uzun ömürlü olması, garanti kapsamı dışına çıkmaması için hemen kullanma kılavuzunu çıkarır, bu kılavuzu dikkatlice okuruz.",
+          "startSeconds": 72.164,
+          "endSeconds": 85.266
+        }
+      ],
+      "sourceImage": "11.jpg",
+      "imageFile": "gorseller/11-gorsel.jpg",
+      "image": "gorseller/11-gorsel.jpg",
+      "audioFile": "sesler/11-sahne.mp3",
+      "speechTextFile": "11-seslendirme.txt",
+      "startFrame": 2157,
+      "endFrame": 2566,
+      "startSeconds": 71.9,
+      "endSeconds": 85.53333333333333,
+      "durationSeconds": 13.633333333333326,
+      "imageSha256": "7988881aac975ee17d7cda1aca252353d6a3c49fab89d37434945217e851f324",
+      "audioDurationSeconds": 13.68
+    },
+    {
+      "number": 12,
+      "speaker": "Anlatıcı",
+      "text": "Acaba vücudumuzun dünyevi ve ebedi sağlığı için sanatkârımızın yazdığı kullanma kılavuzumuz olan Kur’an-ı Kerim’i, mealini, tefsirini kaç defa okuduk?",
+      "chapter": "En İyi Kullanma Kılavuzu",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Acaba vücudumuzun dünyevi ve ebedi sağlığı için sanatkârımızın yazdığı kullanma kılavuzumuz olan Kur’an-ı Kerim’i, mealini, tefsirini kaç defa okuduk?",
+          "startSeconds": 85.816,
+          "endSeconds": 95.951
+        }
+      ],
+      "sourceImage": "12.jpg",
+      "imageFile": "gorseller/12-gorsel.jpg",
+      "image": "gorseller/12-gorsel.jpg",
+      "audioFile": "sesler/12-sahne.mp3",
+      "speechTextFile": "12-seslendirme.txt",
+      "startFrame": 2566,
+      "endFrame": 2887,
+      "startSeconds": 85.53333333333333,
+      "endSeconds": 96.23333333333333,
+      "durationSeconds": 10.700000000000003,
+      "imageSha256": "eb0de12c52abad65526e6925ef33ebe7751c595caec2c539340d1ccad59152f3",
+      "audioDurationSeconds": 10.728
+    },
+    {
+      "number": 13,
+      "speaker": "Anlatıcı",
+      "text": "Acaba kendi bedenimiz, evimize aldığımız elektronik eşyalardan daha mı değersiz de kendi bedenimizin kullanma kılavuzunu okumuyoruz…?",
+      "chapter": "En İyi Kullanma Kılavuzu",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Acaba kendi bedenimiz, evimize aldığımız elektronik eşyalardan daha mı değersiz de kendi bedenimizin kullanma kılavuzunu okumuyoruz…?",
+          "startSeconds": 96.501,
+          "endSeconds": 104.727
+        }
+      ],
+      "sourceImage": "13.jpg",
+      "imageFile": "gorseller/13-gorsel.jpg",
+      "image": "gorseller/13-gorsel.jpg",
+      "audioFile": "sesler/13-sahne.mp3",
+      "speechTextFile": "13-seslendirme.txt",
+      "startFrame": 2887,
+      "endFrame": 3150,
+      "startSeconds": 96.23333333333333,
+      "endSeconds": 105.0,
+      "durationSeconds": 8.766666666666666,
+      "imageSha256": "aa47dad5ea5d19683548c3bb28dc7851a7259499d02171dca158db79ac9387f5",
+      "audioDurationSeconds": 8.808
+    },
+    {
+      "number": 14,
+      "speaker": "Anlatıcı",
+      "text": "Bu kullanma kılavuzumuz aynı zamanda imtihan kitabımız, imtihan sorularımız bu kitaptan çıkıyor.",
+      "chapter": "En İyi Kullanma Kılavuzu",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu kullanma kılavuzumuz aynı zamanda imtihan kitabımız, imtihan sorularımız bu kitaptan çıkıyor.",
+          "startSeconds": 105.277,
+          "endSeconds": 111.164
+        }
+      ],
+      "sourceImage": "14.jpg",
+      "imageFile": "gorseller/14-gorsel.jpg",
+      "image": "gorseller/14-gorsel.jpg",
+      "audioFile": "sesler/14-sahne.mp3",
+      "speechTextFile": "14-seslendirme.txt",
+      "startFrame": 3150,
+      "endFrame": 3389,
+      "startSeconds": 105.0,
+      "endSeconds": 112.96666666666667,
+      "durationSeconds": 7.966666666666669,
+      "imageSha256": "4c2ba3fb62bf86855a2ba5895b492856b9e7e44ca6da6f6518031bb5cbece791",
+      "audioDurationSeconds": 7.992
+    }
+  ]
+}

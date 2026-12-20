@@ -1,0 +1,538 @@
+{
+  "id": "merhamet",
+  "title": "Allah’tan Daha Merhametli Olunamaz",
+  "order": 44,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; bölüm başlığı ilk sahnede okunur, ayet künyeleri okunmaz. Dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "e2be2393ba9757f6fa6179c9d67ea4610531b3262cf2e4cee28fb407b5f0197a",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "merhamet-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 7310,
+  "durationSeconds": 243.66666666666666,
+  "masterAudioSha256": "303b3a48c95a45827c134384058b126d805114145bafbb92cd9fc9be2e39ceb4",
+  "videoSha256": "16d0a7bb38363a44dc618af02303a795cc3c694ec98d553969e4c9ae8b6e3a96",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Allah’ın yarattığı ve kalbine merhamet koyduğu hiçbir insan; Allah’tan daha merhametli olamaz.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Allah’ın yarattığı ve kalbine merhamet koyduğu hiçbir insan; Allah’tan daha merhametli olamaz.",
+          "startSeconds": 0.4,
+          "endSeconds": 6.716
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 210,
+      "startSeconds": 0.0,
+      "endSeconds": 7.0,
+      "durationSeconds": 7.0,
+      "imageSha256": "a369674e93ba8f58475c42e603fe461bc14e39f31a070fc4a754966991594637",
+      "audioDurationSeconds": 7.032
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "İnsanın başındaki aklı başına, kalbindeki o merhameti kalbine yerleştiren Allah’tır. İnsanların kafasına akıl koymasaydı, insanlar deli olurdu. Kalbine merhamet duygusu koymasaydı, hiç kimseye merhamet etmezdi.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İnsanın başındaki aklı başına, kalbindeki o merhameti kalbine yerleştiren Allah’tır. İnsanların kafasına akıl koymasaydı, insanlar deli olurdu. Kalbine merhamet duygusu koymasaydı, hiç kimseye merhamet etmezdi.",
+          "startSeconds": 7.266,
+          "endSeconds": 22.076
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 210,
+      "endFrame": 671,
+      "startSeconds": 7.0,
+      "endSeconds": 22.366666666666667,
+      "durationSeconds": 15.366666666666667,
+      "imageSha256": "02aef21e887fbeeceac8fe3c64d3507d25f2b94c2bd0ac6fbf62b6b54ea63311",
+      "audioDurationSeconds": 15.408
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Allah insanlara; iyiliği, iyilik yapmayı emrediyor. Kötülüğü, kötülük yapmayı yasakladığı gibi kötülerle, kötülüklerle mücadeleyi, zalimin karşısında, mazlumun yanında, haksızlığın karşısında, haklının yanında durmayı emrediyor.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Allah insanlara; iyiliği, iyilik yapmayı emrediyor. Kötülüğü, kötülük yapmayı yasakladığı gibi kötülerle, kötülüklerle mücadeleyi, zalimin karşısında, mazlumun yanında, haksızlığın karşısında, haklının yanında durmayı emrediyor.",
+          "startSeconds": 22.626,
+          "endSeconds": 39.281
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 671,
+      "endFrame": 1187,
+      "startSeconds": 22.366666666666667,
+      "endSeconds": 39.56666666666667,
+      "durationSeconds": 17.200000000000003,
+      "imageSha256": "600828a8a1fed27efad714534360da8b42b27c77a231756192e5fc91ac2f1acc",
+      "audioDurationSeconds": 17.232
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Kötülerin, zalimlerin hakkını ve haddini bildirmemizi emrediyor. Bu ve benzeri hususlarla insanı imtihan ettiğini bildiriyor.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kötülerin, zalimlerin hakkını ve haddini bildirmemizi emrediyor. Bu ve benzeri hususlarla insanı imtihan ettiğini bildiriyor.",
+          "startSeconds": 39.831,
+          "endSeconds": 48.018
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 1187,
+      "endFrame": 1449,
+      "startSeconds": 39.56666666666667,
+      "endSeconds": 48.3,
+      "durationSeconds": 8.733333333333327,
+      "imageSha256": "217683a8acf318b974512bc006d73ae7af9845f25523ef39226e84c759793a4b",
+      "audioDurationSeconds": 8.76
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Kötülerle, kötülüklerle mücadele esnasında, zalimin karşısında, mazlumun yanında, haksızlığın karşısında, haklının yanında dururken zarar görüp ölen kişilere şehitlik makamı vereceğini vadediyor.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kötülerle, kötülüklerle mücadele esnasında, zalimin karşısında, mazlumun yanında, haksızlığın karşısında, haklının yanında dururken zarar görüp ölen kişilere şehitlik makamı vereceğini vadediyor.",
+          "startSeconds": 48.568,
+          "endSeconds": 62.565
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 1449,
+      "endFrame": 1885,
+      "startSeconds": 48.3,
+      "endSeconds": 62.833333333333336,
+      "durationSeconds": 14.533333333333339,
+      "imageSha256": "41ff349fcacd95f017a68661b21ddcd4ee938f6fb5d957083731e3e0070b5dc0",
+      "audioDurationSeconds": 14.568
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Bu mücadeleyi yapan iyi insanlara, bu sınavı kazananlara cenneti vadediyor. Sınavı kaybeden kötüleri, zalimleri ise cehennemle cezalandıracağını vadediyor.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu mücadeleyi yapan iyi insanlara, bu sınavı kazananlara cenneti vadediyor. Sınavı kaybeden kötüleri, zalimleri ise cehennemle cezalandıracağını vadediyor.",
+          "startSeconds": 63.115,
+          "endSeconds": 73.814
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1885,
+      "endFrame": 2223,
+      "startSeconds": 62.833333333333336,
+      "endSeconds": 74.1,
+      "durationSeconds": 11.266666666666659,
+      "imageSha256": "b002bbfea6d5eecc563e105168c215035f01e50cd7268530c216dec927ac8c33",
+      "audioDurationSeconds": 11.304
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Nasıl ki sınav olan öğrencilere sınav sorularının cevapları verilirse o sınav sınavlıktan çıkar, sınav yapılmamış olur.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Nasıl ki sınav olan öğrencilere sınav sorularının cevapları verilirse o sınav sınavlıktan çıkar, sınav yapılmamış olur.",
+          "startSeconds": 74.364,
+          "endSeconds": 82.16
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 2223,
+      "endFrame": 2473,
+      "startSeconds": 74.1,
+      "endSeconds": 82.43333333333334,
+      "durationSeconds": 8.333333333333343,
+      "imageSha256": "4c2ba3fb62bf86855a2ba5895b492856b9e7e44ca6da6f6518031bb5cbece791",
+      "audioDurationSeconds": 8.376
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "Aynen öyle de kötülerle, kötülüklerle mücadele etmekle kötülerin, zalimlerin hakkını ve haddini bildirmekle emrolunan ve bununla sınav olan insan; bu mücadeleyi, kötülerin, zalimlerin hakkını ve haddini bildirmeyi Allah’tan beklemek ve Allah’tan istemek sınav soruların cevaplarını istemek gibidir.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Aynen öyle de kötülerle, kötülüklerle mücadele etmekle kötülerin, zalimlerin hakkını ve haddini bildirmekle emrolunan ve bununla sınav olan insan; bu mücadeleyi, kötülerin, zalimlerin hakkını ve haddini bildirmeyi Allah’tan beklemek ve Allah’tan istemek sınav soruların cevaplarını istemek gibidir.",
+          "startSeconds": 82.71,
+          "endSeconds": 102.728
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 2473,
+      "endFrame": 3090,
+      "startSeconds": 82.43333333333334,
+      "endSeconds": 103.0,
+      "durationSeconds": 20.566666666666663,
+      "imageSha256": "04baab749d58254bd8592122ed5ab15e2fed2f00a50ef45ca50608c8eb3cc218",
+      "audioDurationSeconds": 20.592
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "Bu kötülerin, zalimlerin kaslarını, kalbini çalıştıran Allah dilerse o zalimin kaslarını çalıştırmaz o zalim felç olur. Kalbini çalıştırmaz ve o zalim anında ölür.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu kötülerin, zalimlerin kaslarını, kalbini çalıştıran Allah dilerse o zalimin kaslarını çalıştırmaz o zalim felç olur. Kalbini çalıştırmaz ve o zalim anında ölür.",
+          "startSeconds": 103.278,
+          "endSeconds": 115.613
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 3090,
+      "endFrame": 3477,
+      "startSeconds": 103.0,
+      "endSeconds": 115.9,
+      "durationSeconds": 12.900000000000006,
+      "imageSha256": "a8fa0a4f94032e148168c6e6ff011db320e8c45dae418ee2177bcfbb20840b20",
+      "audioDurationSeconds": 12.936
+    },
+    {
+      "number": 10,
+      "speaker": "Anlatıcı",
+      "text": "‘Bir uçak, helikopter hakkında en iyi kullanma kılavuzunu kim yazar?’ sorusuna; “Elbette o uçağı, helikopteri yapan ustası yazar diyeceksiniz.” Bir ressamın uçak, helikopter hakkında yazdığı kullanma kılavuzuna göre uçağı, helikopteri kullanmaya kalkarsanız elbette o uçağı, o helikopteri düşürürsünüz.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "‘Bir uçak, helikopter hakkında en iyi kullanma kılavuzunu kim yazar?’ sorusuna; “Elbette o uçağı, helikopteri yapan ustası yazar diyeceksiniz.” Bir ressamın uçak, helikopter hakkında yazdığı kullanma kılavuzuna göre uçağı, helikopteri kullanmaya kalkarsanız elbette o uçağı, o helikopteri düşürürsünüz.",
+          "startSeconds": 116.163,
+          "endSeconds": 135.625
+        }
+      ],
+      "sourceImage": "10.jpg",
+      "imageFile": "gorseller/10-gorsel.jpg",
+      "image": "gorseller/10-gorsel.jpg",
+      "audioFile": "sesler/10-sahne.mp3",
+      "speechTextFile": "10-seslendirme.txt",
+      "startFrame": 3477,
+      "endFrame": 4077,
+      "startSeconds": 115.9,
+      "endSeconds": 135.9,
+      "durationSeconds": 20.0,
+      "imageSha256": "995247a59ea66c86ba3bd1c24a2f3898fd7f66d2d611c37e326a2e4782848fd9",
+      "audioDurationSeconds": 20.04
+    },
+    {
+      "number": 11,
+      "speaker": "Anlatıcı",
+      "text": "Buradan ne çıkıyor? Her sanat eseri hakkında en iyi kullanma kılavuzunu o sanatın sanatkârı yazar.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Buradan ne çıkıyor? Her sanat eseri hakkında en iyi kullanma kılavuzunu o sanatın sanatkârı yazar.",
+          "startSeconds": 136.175,
+          "endSeconds": 142.771
+        }
+      ],
+      "sourceImage": "11.jpg",
+      "imageFile": "gorseller/11-gorsel.jpg",
+      "image": "gorseller/11-gorsel.jpg",
+      "audioFile": "sesler/11-sahne.mp3",
+      "speechTextFile": "11-seslendirme.txt",
+      "startFrame": 4077,
+      "endFrame": 4291,
+      "startSeconds": 135.9,
+      "endSeconds": 143.03333333333333,
+      "durationSeconds": 7.133333333333326,
+      "imageSha256": "51e8e01b3bdb86342f44089a5c748e57ed45adc81c8137ceceda325a8598476a",
+      "audioDurationSeconds": 7.176
+    },
+    {
+      "number": 12,
+      "speaker": "Anlatıcı",
+      "text": "İnsan da Cenab-ı Hakk’ın sanat eseri olduğuna göre insan hakkında en iyi kullanma kılavuzunu sanatkarı olan Allah yazacaktır ve yazmıştır. O kullanma kılavuzu, Kur’an-ı Kerim’dir.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İnsan da Cenab-ı Hakk’ın sanat eseri olduğuna göre insan hakkında en iyi kullanma kılavuzunu sanatkarı olan Allah yazacaktır ve yazmıştır. O kullanma kılavuzu, Kur’an-ı Kerim’dir.",
+          "startSeconds": 143.321,
+          "endSeconds": 155.049
+        }
+      ],
+      "sourceImage": "12.jpg",
+      "imageFile": "gorseller/12-gorsel.jpg",
+      "image": "gorseller/12-gorsel.jpg",
+      "audioFile": "sesler/12-sahne.mp3",
+      "speechTextFile": "12-seslendirme.txt",
+      "startFrame": 4291,
+      "endFrame": 4660,
+      "startSeconds": 143.03333333333333,
+      "endSeconds": 155.33333333333334,
+      "durationSeconds": 12.300000000000011,
+      "imageSha256": "887aaf2a09d0241353e6788c4bcffcdc1c34525d7df01dd053a5ee485c734187",
+      "audioDurationSeconds": 12.336
+    },
+    {
+      "number": 13,
+      "speaker": "Anlatıcı",
+      "text": "İnsanlar sanatkarlarının kendileri hakkında yazdığı kullanma kılavuzuna göre hayatlarını tanzim ederlerse elbette dünyada da ebedi hayatta da rahat, huzurlu, mutlu olacaklardır.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İnsanlar sanatkarlarının kendileri hakkında yazdığı kullanma kılavuzuna göre hayatlarını tanzim ederlerse elbette dünyada da ebedi hayatta da rahat, huzurlu, mutlu olacaklardır.",
+          "startSeconds": 155.599,
+          "endSeconds": 167.72
+        }
+      ],
+      "sourceImage": "13.jpg",
+      "imageFile": "gorseller/13-gorsel.jpg",
+      "image": "gorseller/13-gorsel.jpg",
+      "audioFile": "sesler/13-sahne.mp3",
+      "speechTextFile": "13-seslendirme.txt",
+      "startFrame": 4660,
+      "endFrame": 5040,
+      "startSeconds": 155.33333333333334,
+      "endSeconds": 168.0,
+      "durationSeconds": 12.666666666666657,
+      "imageSha256": "ab8558f84f0e1ac4af06bf7d0c3b5fd20ccd65ac65a4780678872a869cdd0afc",
+      "audioDurationSeconds": 12.696
+    },
+    {
+      "number": 14,
+      "speaker": "Anlatıcı",
+      "text": "Sanatkarımız olan Allah kötülerin, zalimlerin hakkını ve haddini bildirmemizi emrediyor. Mazlumun ve masumun, masum çocukların korunmasını ve kollanmasını emrediyor.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Sanatkarımız olan Allah kötülerin, zalimlerin hakkını ve haddini bildirmemizi emrediyor. Mazlumun ve masumun, masum çocukların korunmasını ve kollanmasını emrediyor.",
+          "startSeconds": 168.27,
+          "endSeconds": 179.712
+        }
+      ],
+      "sourceImage": "14.jpg",
+      "imageFile": "gorseller/14-gorsel.jpg",
+      "image": "gorseller/14-gorsel.jpg",
+      "audioFile": "sesler/14-sahne.mp3",
+      "speechTextFile": "14-seslendirme.txt",
+      "startFrame": 5040,
+      "endFrame": 5400,
+      "startSeconds": 168.0,
+      "endSeconds": 180.0,
+      "durationSeconds": 12.0,
+      "imageSha256": "26621d0f42f5921033b87e0fcacf61b6c920d11fdf0d141d025ee1d6a526179f",
+      "audioDurationSeconds": 12.024
+    },
+    {
+      "number": 15,
+      "speaker": "Anlatıcı",
+      "text": "Bu hususta yol ve yöntemleri, emir ve yasaklarını da o gönderdiği kullanma kılavuzu olan Kur’an-ı Kerim’de bildirmiştir. Mesela o kılavuzda kasıtlı olarak insan öldürenin cezası ölümdür.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu hususta yol ve yöntemleri, emir ve yasaklarını da o gönderdiği kullanma kılavuzu olan Kur’an-ı Kerim’de bildirmiştir. Mesela o kılavuzda kasıtlı olarak insan öldürenin cezası ölümdür.",
+          "startSeconds": 180.262,
+          "endSeconds": 192.795
+        }
+      ],
+      "sourceImage": "15.jpg",
+      "imageFile": "gorseller/15-gorsel.jpg",
+      "image": "gorseller/15-gorsel.jpg",
+      "audioFile": "sesler/15-sahne.mp3",
+      "speechTextFile": "15-seslendirme.txt",
+      "startFrame": 5400,
+      "endFrame": 5792,
+      "startSeconds": 180.0,
+      "endSeconds": 193.06666666666666,
+      "durationSeconds": 13.066666666666663,
+      "imageSha256": "eb0de12c52abad65526e6925ef33ebe7751c595caec2c539340d1ccad59152f3",
+      "audioDurationSeconds": 13.104
+    },
+    {
+      "number": 16,
+      "speaker": "Anlatıcı",
+      "text": "Küçücük çocuklara tecavüz edip öldürenin cezası ölümdür. Ancak bu cezayı uygulama yetkisi devlete aittir. Kardeşi öldürülen bir şahsın katili öldürme yetkisi yoktur.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Küçücük çocuklara tecavüz edip öldürenin cezası ölümdür. Ancak bu cezayı uygulama yetkisi devlete aittir. Kardeşi öldürülen bir şahsın katili öldürme yetkisi yoktur.",
+          "startSeconds": 193.345,
+          "endSeconds": 204.655
+        }
+      ],
+      "sourceImage": "16.jpg",
+      "imageFile": "gorseller/16-gorsel.jpg",
+      "image": "gorseller/16-gorsel.jpg",
+      "audioFile": "sesler/16-sahne.mp3",
+      "speechTextFile": "16-seslendirme.txt",
+      "startFrame": 5792,
+      "endFrame": 6148,
+      "startSeconds": 193.06666666666666,
+      "endSeconds": 204.93333333333334,
+      "durationSeconds": 11.866666666666674,
+      "imageSha256": "d9c803c118c054cf4c92bb33de6338998928a8cfa382475a6a3cd0e6ca777dfc",
+      "audioDurationSeconds": 11.904
+    },
+    {
+      "number": 17,
+      "speaker": "Anlatıcı",
+      "text": "İşte bu kurallar uygulansa terörist faaliyetler, katliamlar, tecavüzler bu yoğunlukta olmazdı. Ayrıca terörist faaliyetlerin, katliamların, tecavüzlerin bu kadar fazla olmasının sebebi sadece kötüler değildir.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İşte bu kurallar uygulansa terörist faaliyetler, katliamlar, tecavüzler bu yoğunlukta olmazdı. Ayrıca terörist faaliyetlerin, katliamların, tecavüzlerin bu kadar fazla olmasının sebebi sadece kötüler değildir.",
+          "startSeconds": 205.205,
+          "endSeconds": 219.553
+        }
+      ],
+      "sourceImage": "17.jpg",
+      "imageFile": "gorseller/17-gorsel.jpg",
+      "image": "gorseller/17-gorsel.jpg",
+      "audioFile": "sesler/17-sahne.mp3",
+      "speechTextFile": "17-seslendirme.txt",
+      "startFrame": 6148,
+      "endFrame": 6595,
+      "startSeconds": 204.93333333333334,
+      "endSeconds": 219.83333333333334,
+      "durationSeconds": 14.900000000000006,
+      "imageSha256": "38c9366bab55993c22de4d0682e88988c68f6deb86bffbf3b195db75682cab6b",
+      "audioDurationSeconds": 14.928
+    },
+    {
+      "number": 18,
+      "speaker": "Anlatıcı",
+      "text": "Kötülerin, zalimlerin karşısındaki iyilerin üzerlerine düşen görevleri yeterince yapmamasından kaynaklanmaktadır.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kötülerin, zalimlerin karşısındaki iyilerin üzerlerine düşen görevleri yeterince yapmamasından kaynaklanmaktadır.",
+          "startSeconds": 220.103,
+          "endSeconds": 227.119
+        }
+      ],
+      "sourceImage": "18.jpg",
+      "imageFile": "gorseller/18-gorsel.jpg",
+      "image": "gorseller/18-gorsel.jpg",
+      "audioFile": "sesler/18-sahne.mp3",
+      "speechTextFile": "18-seslendirme.txt",
+      "startFrame": 6595,
+      "endFrame": 6822,
+      "startSeconds": 219.83333333333334,
+      "endSeconds": 227.4,
+      "durationSeconds": 7.566666666666663,
+      "imageSha256": "ea1eda7974f0fcf12dabfd7726bf3008d21faa607c30d14865190e8c4c979d55",
+      "audioDurationSeconds": 7.608
+    },
+    {
+      "number": 19,
+      "speaker": "Anlatıcı",
+      "text": "İyiler kötülerin karşısında birlik olup onlarla her türlü mücadeleyi yapma, kötülere zalimlere hak ettikleri cezayı verdirme boyutuyla mücadele ettikleri takdirde elbette bu zulümler, bu kötülüklerin önü alınacaktır.",
+      "chapter": "Allah’tan Daha Merhametli Olunamaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İyiler kötülerin karşısında birlik olup onlarla her türlü mücadeleyi yapma, kötülere zalimlere hak ettikleri cezayı verdirme boyutuyla mücadele ettikleri takdirde elbette bu zulümler, bu kötülüklerin önü alınacaktır.",
+          "startSeconds": 227.669,
+          "endSeconds": 241.854
+        }
+      ],
+      "sourceImage": "19.jpg",
+      "imageFile": "gorseller/19-gorsel.jpg",
+      "image": "gorseller/19-gorsel.jpg",
+      "audioFile": "sesler/19-sahne.mp3",
+      "speechTextFile": "19-seslendirme.txt",
+      "startFrame": 6822,
+      "endFrame": 7310,
+      "startSeconds": 227.4,
+      "endSeconds": 243.66666666666666,
+      "durationSeconds": 16.26666666666665,
+      "imageSha256": "6aae9ac8bb980640ec4895d01a8b9068a4cd85735362383fd1d1f93c87ced6ad",
+      "audioDurationSeconds": 16.296
+    }
+  ]
+}

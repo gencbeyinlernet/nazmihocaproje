@@ -1,0 +1,754 @@
+{
+  "id": "organlar",
+  "title": "Organlarımız Kendi Kendine mi Çalışıyor?",
+  "order": 26,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "6ff928553bde641635b5db5ccf14dcc8424167d1bee0bc2f7e65f84e72b4e99f",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "organlar-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 9157,
+  "durationSeconds": 305.23333333333335,
+  "masterAudioSha256": "878c056baeba71ade405e0dcbbfe3f7b5700d0b7d0ab2f5a2b9f70c5d56ea688",
+  "videoSha256": "7047caab3a5b42116761373e451b8b5ace57a45b149560ac6011c9e7b6d4c36a",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Hayatımızın devamı için organlarımızın çalışmasına ihtiyacımız vardır.",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hayatımızın devamı için organlarımızın çalışmasına ihtiyacımız vardır.",
+          "startSeconds": 0.4,
+          "endSeconds": 4.636
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 147,
+      "startSeconds": 0.0,
+      "endSeconds": 4.9,
+      "durationSeconds": 4.9,
+      "imageSha256": "a8fa0a4f94032e148168c6e6ff011db320e8c45dae418ee2177bcfbb20840b20",
+      "audioDurationSeconds": 4.944
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Mükemmel birer sanat eseri olan organlarımızı kim icat ve imal etmiş vücudumuza montaj etmiş yerleştirmiştir?",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Mükemmel birer sanat eseri olan organlarımızı kim icat ve imal etmiş vücudumuza montaj etmiş yerleştirmiştir?",
+          "startSeconds": 5.186,
+          "endSeconds": 12.214
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 147,
+      "endFrame": 375,
+      "startSeconds": 4.9,
+      "endSeconds": 12.5,
+      "durationSeconds": 7.6,
+      "imageSha256": "c3350f45ec5de13b8d2d70af8840b31a703fb680b4a61ea3a5f62518af7675bb",
+      "audioDurationSeconds": 7.632
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Bu mükemmel organlar kimin sanat eseri; akılsız, şuursuz, cansız elementlerin mi veya anne babaların mı?",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu mükemmel organlar kimin sanat eseri; akılsız, şuursuz, cansız elementlerin mi veya anne babaların mı?",
+          "startSeconds": 12.764,
+          "endSeconds": 20.757
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 375,
+      "endFrame": 631,
+      "startSeconds": 12.5,
+      "endSeconds": 21.033333333333335,
+      "durationSeconds": 8.533333333333335,
+      "imageSha256": "a369674e93ba8f58475c42e603fe461bc14e39f31a070fc4a754966991594637",
+      "audioDurationSeconds": 8.568
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Bu organlarımızı biz mi çalıştırıyoruz yahut bu organlarımız kendi kendilerine mi çalışıyorlar? Şimdi bakalım hangi organlarımızı biz çalıştırıyoruz. Hangi organlarımız bizim irademiz dışında çalıştırılıyor.",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu organlarımızı biz mi çalıştırıyoruz yahut bu organlarımız kendi kendilerine mi çalışıyorlar? Şimdi bakalım hangi organlarımızı biz çalıştırıyoruz. Hangi organlarımız bizim irademiz dışında çalıştırılıyor.",
+          "startSeconds": 21.307,
+          "endSeconds": 34.41
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 631,
+      "endFrame": 1041,
+      "startSeconds": 21.033333333333335,
+      "endSeconds": 34.7,
+      "durationSeconds": 13.666666666666668,
+      "imageSha256": "d4080b420251cd5b7796ba5dfcfa43e4755efee19e65dd03f58459c35ebabee2",
+      "audioDurationSeconds": 13.704
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Elimize, kolumuza, ayaklarımıza, dilimize, gözlerimize hükmedebiliyoruz. Bunların kumandası bizim elimize verilmiş kumanda ediyoruz.",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Elimize, kolumuza, ayaklarımıza, dilimize, gözlerimize hükmedebiliyoruz. Bunların kumandası bizim elimize verilmiş kumanda ediyoruz.",
+          "startSeconds": 34.96,
+          "endSeconds": 44.371
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 1041,
+      "endFrame": 1339,
+      "startSeconds": 34.7,
+      "endSeconds": 44.63333333333333,
+      "durationSeconds": 9.93333333333333,
+      "imageSha256": "1ca42ffed05fb293a2f3d24711b446b4044a3f416dab2ef6acacfabe483f869c",
+      "audioDurationSeconds": 9.96
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Bazen felç hastalığı ile bazı organlarımızın kumandası sürekli veya geçici geri elimizden alındığı oluyor.",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bazen felç hastalığı ile bazı organlarımızın kumandası sürekli veya geçici geri elimizden alındığı oluyor.",
+          "startSeconds": 44.921,
+          "endSeconds": 51.929
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1339,
+      "endFrame": 1566,
+      "startSeconds": 44.63333333333333,
+      "endSeconds": 52.2,
+      "durationSeconds": 7.56666666666667,
+      "imageSha256": "8d5f62dd3e9fa84055d932325e596ed543435c104443c69c232aadf2309b646a",
+      "audioDurationSeconds": 7.608
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Yorgunluk çöktüğünde gözlerimize de hükmedemiyoruz, göz kapaklarımız kapanıyor.",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Yorgunluk çöktüğünde gözlerimize de hükmedemiyoruz, göz kapaklarımız kapanıyor.",
+          "startSeconds": 52.479,
+          "endSeconds": 57.349
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1566,
+      "endFrame": 1729,
+      "startSeconds": 52.2,
+      "endSeconds": 57.63333333333333,
+      "durationSeconds": 5.43333333333333,
+      "imageSha256": "04baab749d58254bd8592122ed5ab15e2fed2f00a50ef45ca50608c8eb3cc218",
+      "audioDurationSeconds": 5.472
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "Kalbimizi, midemizi, ciğerlerimizi, bağırsaklarımızı, beynimizi, kulağımızı vs. çalıştıran biz miyiz? Elbette hayır… Çünkü kumandası bizim elimizde değil. Peki, kimin elinde?",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kalbimizi, midemizi, ciğerlerimizi, bağırsaklarımızı, beynimizi, kulağımızı vs. çalıştıran biz miyiz? Elbette hayır… Çünkü kumandası bizim elimizde değil. Peki, kimin elinde?",
+          "startSeconds": 57.899,
+          "endSeconds": 71.262
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 1729,
+      "endFrame": 2146,
+      "startSeconds": 57.63333333333333,
+      "endSeconds": 71.53333333333333,
+      "durationSeconds": 13.899999999999999,
+      "imageSha256": "d8ec0d2bc1e8453aa6dcf45a16204ad1d807c6dc97b973df9e9780e1bf78f206",
+      "audioDurationSeconds": 13.944
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "Elbette 70 kilogramlık bir insanın vücudundaki:",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Elbette 70 kilogramlık bir insanın vücudundaki:",
+          "startSeconds": 71.812,
+          "endSeconds": 75.127
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 2146,
+      "endFrame": 2262,
+      "startSeconds": 71.53333333333333,
+      "endSeconds": 75.4,
+      "durationSeconds": 3.8666666666666742,
+      "imageSha256": "d9c803c118c054cf4c92bb33de6338998928a8cfa382475a6a3cd0e6ca777dfc",
+      "audioDurationSeconds": 3.912
+    },
+    {
+      "number": 10,
+      "speaker": "Anlatıcı",
+      "text": "“43 kg oksijen, 16 kg karbon, 7 kg hidrojen, 1,8 kg azot, 1 kg kalsiyum, 780 g fosfor, diğer 420 g (potasyum, sülfür, sodyum, magnezyum, bakır, çinko, selenyum, molibden, flor, klor, iyot, manganez, kobalt, demir, lityum, stronsiyum, alüminyum, silisyum, kurşun, vanadat, arsenik, brom) \" gibi maddelerle",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "“43 kg oksijen, 16 kg karbon, 7 kg hidrojen, 1,8 kg azot, 1 kg kalsiyum, 780 g fosfor, diğer 420 g (potasyum, sülfür, sodyum, magnezyum, bakır, çinko, selenyum, molibden, flor, klor, iyot, manganez, kobalt, demir, lityum, stronsiyum, alüminyum, silisyum, kurşun, vanadat, arsenik, brom) \" gibi maddelerle",
+          "startSeconds": 75.677,
+          "endSeconds": 105.951
+        }
+      ],
+      "sourceImage": "10.jpg",
+      "imageFile": "gorseller/10-gorsel.jpg",
+      "image": "gorseller/10-gorsel.jpg",
+      "audioFile": "sesler/10-sahne.mp3",
+      "speechTextFile": "10-seslendirme.txt",
+      "startFrame": 2262,
+      "endFrame": 3187,
+      "startSeconds": 75.4,
+      "endSeconds": 106.23333333333333,
+      "durationSeconds": 30.83333333333333,
+      "imageSha256": "bf32fa576cbd2e68ce8a143c731f3148fde4fc525128bbf1f24ba28573fe7af0",
+      "audioDurationSeconds": 30.864
+    },
+    {
+      "number": 11,
+      "speaker": "Anlatıcı",
+      "text": "İnsanın kaşını, gözünü, kulağını, yüzünü, kalbini, elini, ayağını, bütün organlarını yapan kim ise elbette kumandası da O’nun elindedir.”",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İnsanın kaşını, gözünü, kulağını, yüzünü, kalbini, elini, ayağını, bütün organlarını yapan kim ise elbette kumandası da O’nun elindedir.”",
+          "startSeconds": 106.501,
+          "endSeconds": 117.237
+        }
+      ],
+      "sourceImage": "11.jpg",
+      "imageFile": "gorseller/11-gorsel.jpg",
+      "image": "gorseller/11-gorsel.jpg",
+      "audioFile": "sesler/11-sahne.mp3",
+      "speechTextFile": "11-seslendirme.txt",
+      "startFrame": 3187,
+      "endFrame": 3525,
+      "startSeconds": 106.23333333333333,
+      "endSeconds": 117.5,
+      "durationSeconds": 11.266666666666666,
+      "imageSha256": "add412c736e6ae714765bd50c7829ad293208920acd79cd91e84a9ad02b663b0",
+      "audioDurationSeconds": 11.304
+    },
+    {
+      "number": 12,
+      "speaker": "Anlatıcı",
+      "text": "İşte bu durum; akılsız, şuursuz elementlerle organlarımızı yapan, yaratan, yaşatan, çalıştıran güç, kudret, ilim sahibi bir yaratıcının varlığına işaret etmez mi...?",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İşte bu durum; akılsız, şuursuz elementlerle organlarımızı yapan, yaratan, yaşatan, çalıştıran güç, kudret, ilim sahibi bir yaratıcının varlığına işaret etmez mi...?",
+          "startSeconds": 117.787,
+          "endSeconds": 129.806
+        }
+      ],
+      "sourceImage": "12.jpg",
+      "imageFile": "gorseller/12-gorsel.jpg",
+      "image": "gorseller/12-gorsel.jpg",
+      "audioFile": "sesler/12-sahne.mp3",
+      "speechTextFile": "12-seslendirme.txt",
+      "startFrame": 3525,
+      "endFrame": 3902,
+      "startSeconds": 117.5,
+      "endSeconds": 130.06666666666666,
+      "durationSeconds": 12.566666666666663,
+      "imageSha256": "e1628e2cc3d86db0fa195489ef620e308e99c117f6d5488c48bd853daf3e2237",
+      "audioDurationSeconds": 12.6
+    },
+    {
+      "number": 13,
+      "speaker": "Anlatıcı",
+      "text": "Ham maddesi et olan ve bana özel takılan parmaklarımla bütün işlerimi gördüğüm gibi parmağımın ucundaki mühür yani parmak izim beni bütün insanlardan ayırt edebiliyor,",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ham maddesi et olan ve bana özel takılan parmaklarımla bütün işlerimi gördüğüm gibi parmağımın ucundaki mühür yani parmak izim beni bütün insanlardan ayırt edebiliyor,",
+          "startSeconds": 130.356,
+          "endSeconds": 141.406
+        }
+      ],
+      "sourceImage": "13.jpg",
+      "imageFile": "gorseller/13-gorsel.jpg",
+      "image": "gorseller/13-gorsel.jpg",
+      "audioFile": "sesler/13-sahne.mp3",
+      "speechTextFile": "13-seslendirme.txt",
+      "startFrame": 3902,
+      "endFrame": 4250,
+      "startSeconds": 130.06666666666666,
+      "endSeconds": 141.66666666666666,
+      "durationSeconds": 11.599999999999994,
+      "imageSha256": "09d757e00756b26f56855004fb4306b595bd71304afdbb393f4d43b9c5d0efe4",
+      "audioDurationSeconds": 11.64
+    },
+    {
+      "number": 14,
+      "speaker": "Anlatıcı",
+      "text": "vücudumdaki damarlar Dünya’yı 2,5 defa sarabilecek uzunluktadır.",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "vücudumdaki damarlar Dünya’yı 2,5 defa sarabilecek uzunluktadır.",
+          "startSeconds": 141.956,
+          "endSeconds": 147.102
+        }
+      ],
+      "sourceImage": "14.jpg",
+      "imageFile": "gorseller/14-gorsel.jpg",
+      "image": "gorseller/14-gorsel.jpg",
+      "audioFile": "sesler/14-sahne.mp3",
+      "speechTextFile": "14-seslendirme.txt",
+      "startFrame": 4250,
+      "endFrame": 4421,
+      "startSeconds": 141.66666666666666,
+      "endSeconds": 147.36666666666667,
+      "durationSeconds": 5.700000000000017,
+      "imageSha256": "76f1e074ceca3d841c268c6cb8879741f8dabe8b3e4e4053eaf63ed8d285ea2a",
+      "audioDurationSeconds": 5.736
+    },
+    {
+      "number": 15,
+      "speaker": "Anlatıcı",
+      "text": "Hepsinin de ham maddesi et olmasına rağmen ve bana takılan; göz, burun, kulak, kalp, akciğerler, karaciğer, mide, bağırsaklar, beyin, dalak, böbrek, safra kesesi, diş vb.. organlar ve bunlara yüklenen görevler hepsi birbirinden farklıdır.",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hepsinin de ham maddesi et olmasına rağmen ve bana takılan; göz, burun, kulak, kalp, akciğerler, karaciğer, mide, bağırsaklar, beyin, dalak, böbrek, safra kesesi, diş vb.. organlar ve bunlara yüklenen görevler hepsi birbirinden farklıdır.",
+          "startSeconds": 147.652,
+          "endSeconds": 166.941
+        }
+      ],
+      "sourceImage": "15.jpg",
+      "imageFile": "gorseller/15-gorsel.jpg",
+      "image": "gorseller/15-gorsel.jpg",
+      "audioFile": "sesler/15-sahne.mp3",
+      "speechTextFile": "15-seslendirme.txt",
+      "startFrame": 4421,
+      "endFrame": 5016,
+      "startSeconds": 147.36666666666667,
+      "endSeconds": 167.2,
+      "durationSeconds": 19.833333333333314,
+      "imageSha256": "cc1387fc3736938d0450e8084e4864227e1a66db3028423214abd65f6f213085",
+      "audioDurationSeconds": 19.872
+    },
+    {
+      "number": 16,
+      "speaker": "Anlatıcı",
+      "text": "Hepsi akılsız şuursuz et parçası, ama akılsız şuursuz bu et parçalarına bu farklı görevleri yükleyen Zat, elbette Güneş’e, yıldızlara, kâinata, sözü ve hükmü geçen Zat olabilir. Akılsız şuursuz tabiat değil…!",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hepsi akılsız şuursuz et parçası, ama akılsız şuursuz bu et parçalarına bu farklı görevleri yükleyen Zat, elbette Güneş’e, yıldızlara, kâinata, sözü ve hükmü geçen Zat olabilir. Akılsız şuursuz tabiat değil…!",
+          "startSeconds": 167.491,
+          "endSeconds": 183.517
+        }
+      ],
+      "sourceImage": "16.jpg",
+      "imageFile": "gorseller/16-gorsel.jpg",
+      "image": "gorseller/16-gorsel.jpg",
+      "audioFile": "sesler/16-sahne.mp3",
+      "speechTextFile": "16-seslendirme.txt",
+      "startFrame": 5016,
+      "endFrame": 5514,
+      "startSeconds": 167.2,
+      "endSeconds": 183.8,
+      "durationSeconds": 16.600000000000023,
+      "imageSha256": "a95440f1cb736d30d7fa45b951276360a0637f19bce3f9a689c37e12b6a36218",
+      "audioDurationSeconds": 16.632
+    },
+    {
+      "number": 17,
+      "speaker": "Anlatıcı",
+      "text": "Ham maddesi et olan ve bana takılan bu organlardan birisi çalışmadığında ortaya çıkacak facialara veya tedavi edilmesindeki maliyetlere bakacak olursak;",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ham maddesi et olan ve bana takılan bu organlardan birisi çalışmadığında ortaya çıkacak facialara veya tedavi edilmesindeki maliyetlere bakacak olursak;",
+          "startSeconds": 184.067,
+          "endSeconds": 193.777
+        }
+      ],
+      "sourceImage": "17.jpg",
+      "imageFile": "gorseller/17-gorsel.jpg",
+      "image": "gorseller/17-gorsel.jpg",
+      "audioFile": "sesler/17-sahne.mp3",
+      "speechTextFile": "17-seslendirme.txt",
+      "startFrame": 5514,
+      "endFrame": 5822,
+      "startSeconds": 183.8,
+      "endSeconds": 194.06666666666666,
+      "durationSeconds": 10.266666666666652,
+      "imageSha256": "4da441c6cebf293b004266206c72f638e176614d348bd833a6b4a29d1eeca987",
+      "audioDurationSeconds": 10.296
+    },
+    {
+      "number": 18,
+      "speaker": "Anlatıcı",
+      "text": "Örneğin; protez bacak, protez el, protez ayak taktırmak, böbrek, kalp, karaciğer nakli, 32 dişi implant yaptırmak oldukça yüksek bir maliyet çıkaracaktır.",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Örneğin; protez bacak, protez el, protez ayak taktırmak, böbrek, kalp, karaciğer nakli, 32 dişi implant yaptırmak oldukça yüksek bir maliyet çıkaracaktır.",
+          "startSeconds": 194.327,
+          "endSeconds": 206.639
+        }
+      ],
+      "sourceImage": "18.jpg",
+      "imageFile": "gorseller/18-gorsel.jpg",
+      "image": "gorseller/18-gorsel.jpg",
+      "audioFile": "sesler/18-sahne.mp3",
+      "speechTextFile": "18-seslendirme.txt",
+      "startFrame": 5822,
+      "endFrame": 6207,
+      "startSeconds": 194.06666666666666,
+      "endSeconds": 206.9,
+      "durationSeconds": 12.833333333333343,
+      "imageSha256": "c1b36588372d83ccdd345bce2fe236ee8f7fa05c5640bd7723402e90ef771d69",
+      "audioDurationSeconds": 12.864
+    },
+    {
+      "number": 19,
+      "speaker": "Anlatıcı",
+      "text": "İnsanların büyük çoğunluğu bu maliyetlerin altından kalkamazlar. İşte bu organların ustası, sanatkârı, yapanı, yaratanı bizden hiçbir ücret almamıştır.",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İnsanların büyük çoğunluğu bu maliyetlerin altından kalkamazlar. İşte bu organların ustası, sanatkârı, yapanı, yaratanı bizden hiçbir ücret almamıştır.",
+          "startSeconds": 207.189,
+          "endSeconds": 217.908
+        }
+      ],
+      "sourceImage": "19.jpg",
+      "imageFile": "gorseller/19-gorsel.jpg",
+      "image": "gorseller/19-gorsel.jpg",
+      "audioFile": "sesler/19-sahne.mp3",
+      "speechTextFile": "19-seslendirme.txt",
+      "startFrame": 6207,
+      "endFrame": 6545,
+      "startSeconds": 206.9,
+      "endSeconds": 218.16666666666666,
+      "durationSeconds": 11.266666666666652,
+      "imageSha256": "d35b0ffb1e322bf1328d521dbe111e32e2be41aa6c67abaf3c51668a299a5102",
+      "audioDurationSeconds": 11.304
+    },
+    {
+      "number": 20,
+      "speaker": "Anlatıcı",
+      "text": "Ham maddesi et olan ve bana takılan böbrek 100-200 gram ağırlığında ve bir avuç içi kadar yer kaplıyor.",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ham maddesi et olan ve bana takılan böbrek 100-200 gram ağırlığında ve bir avuç içi kadar yer kaplıyor.",
+          "startSeconds": 218.458,
+          "endSeconds": 225.641
+        }
+      ],
+      "sourceImage": "20.jpg",
+      "imageFile": "gorseller/20-gorsel.jpg",
+      "image": "gorseller/20-gorsel.jpg",
+      "audioFile": "sesler/20-sahne.mp3",
+      "speechTextFile": "20-seslendirme.txt",
+      "startFrame": 6545,
+      "endFrame": 6777,
+      "startSeconds": 218.16666666666666,
+      "endSeconds": 225.9,
+      "durationSeconds": 7.7333333333333485,
+      "imageSha256": "aa47dad5ea5d19683548c3bb28dc7851a7259499d02171dca158db79ac9387f5",
+      "audioDurationSeconds": 7.776
+    },
+    {
+      "number": 21,
+      "speaker": "Anlatıcı",
+      "text": "Bir de böbrek kadar güzel çalışmayan, çok fazla yer kaplayan, taşınması zor, kilolarca ağırlıkta, elektriksiz çalışmayan, diyaliz makinesi var.",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bir de böbrek kadar güzel çalışmayan, çok fazla yer kaplayan, taşınması zor, kilolarca ağırlıkta, elektriksiz çalışmayan, diyaliz makinesi var.",
+          "startSeconds": 226.191,
+          "endSeconds": 236.195
+        }
+      ],
+      "sourceImage": "21.jpg",
+      "imageFile": "gorseller/21-gorsel.jpg",
+      "image": "gorseller/21-gorsel.jpg",
+      "audioFile": "sesler/21-sahne.mp3",
+      "speechTextFile": "21-seslendirme.txt",
+      "startFrame": 6777,
+      "endFrame": 7094,
+      "startSeconds": 225.9,
+      "endSeconds": 236.46666666666667,
+      "durationSeconds": 10.566666666666663,
+      "imageSha256": "d1a358272825ee8e9467a021be1144124214830ec516dbbc8c9c5dd1c69d309a",
+      "audioDurationSeconds": 10.608
+    },
+    {
+      "number": 22,
+      "speaker": "Anlatıcı",
+      "text": "Aklı başında olan hiçbir insana böyle bir diyaliz makinesinin dahi kendi kendine meydana geldiğini kabul ettiremezsiniz.",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Aklı başında olan hiçbir insana böyle bir diyaliz makinesinin dahi kendi kendine meydana geldiğini kabul ettiremezsiniz.",
+          "startSeconds": 236.745,
+          "endSeconds": 243.614
+        }
+      ],
+      "sourceImage": "22.jpg",
+      "imageFile": "gorseller/22-gorsel.jpg",
+      "image": "gorseller/22-gorsel.jpg",
+      "audioFile": "sesler/22-sahne.mp3",
+      "speechTextFile": "22-seslendirme.txt",
+      "startFrame": 7094,
+      "endFrame": 7317,
+      "startSeconds": 236.46666666666667,
+      "endSeconds": 243.9,
+      "durationSeconds": 7.433333333333337,
+      "imageSha256": "7988881aac975ee17d7cda1aca252353d6a3c49fab89d37434945217e851f324",
+      "audioDurationSeconds": 7.464
+    },
+    {
+      "number": 23,
+      "speaker": "Anlatıcı",
+      "text": "Aynen öyle de; insana anne karnında iken takılan böbreğin de kendi kendine meydana geldiğini aklı başında olan hiçbir insana kabul ettiremezsiniz.",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Aynen öyle de; insana anne karnında iken takılan böbreğin de kendi kendine meydana geldiğini aklı başında olan hiçbir insana kabul ettiremezsiniz.",
+          "startSeconds": 244.164,
+          "endSeconds": 253.359
+        }
+      ],
+      "sourceImage": "23.jpg",
+      "imageFile": "gorseller/23-gorsel.jpg",
+      "image": "gorseller/23-gorsel.jpg",
+      "audioFile": "sesler/23-sahne.mp3",
+      "speechTextFile": "23-seslendirme.txt",
+      "startFrame": 7317,
+      "endFrame": 7609,
+      "startSeconds": 243.9,
+      "endSeconds": 253.63333333333333,
+      "durationSeconds": 9.73333333333332,
+      "imageSha256": "8ce4f860362340ae61094369d81e8f9dbd00670645ee4abe87316aefb703f3fa",
+      "audioDurationSeconds": 9.768
+    },
+    {
+      "number": 24,
+      "speaker": "Anlatıcı",
+      "text": "İşte insan bedeni; yeryüzündeki en karmaşık makinedir. Hayatımız boyunca bu makine ile görür, işitir, nefes alır, yürür, konuşur, zevk alırız.",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İşte insan bedeni; yeryüzündeki en karmaşık makinedir. Hayatımız boyunca bu makine ile görür, işitir, nefes alır, yürür, konuşur, zevk alırız.",
+          "startSeconds": 253.909,
+          "endSeconds": 265.251
+        }
+      ],
+      "sourceImage": "24.jpg",
+      "imageFile": "gorseller/24-gorsel.jpg",
+      "image": "gorseller/24-gorsel.jpg",
+      "audioFile": "sesler/24-sahne.mp3",
+      "speechTextFile": "24-seslendirme.txt",
+      "startFrame": 7609,
+      "endFrame": 7966,
+      "startSeconds": 253.63333333333333,
+      "endSeconds": 265.53333333333336,
+      "durationSeconds": 11.900000000000034,
+      "imageSha256": "38c9366bab55993c22de4d0682e88988c68f6deb86bffbf3b195db75682cab6b",
+      "audioDurationSeconds": 11.928
+    },
+    {
+      "number": 25,
+      "speaker": "Anlatıcı",
+      "text": "Bedenimiz kemikleri, kasları, damarları, iç organları ile mükemmel bir düzen ve tasarıma sahiptir.",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bedenimiz kemikleri, kasları, damarları, iç organları ile mükemmel bir düzen ve tasarıma sahiptir.",
+          "startSeconds": 265.801,
+          "endSeconds": 272.98
+        }
+      ],
+      "sourceImage": "25.jpg",
+      "imageFile": "gorseller/25-gorsel.jpg",
+      "image": "gorseller/25-gorsel.jpg",
+      "audioFile": "sesler/25-sahne.mp3",
+      "speechTextFile": "25-seslendirme.txt",
+      "startFrame": 7966,
+      "endFrame": 8198,
+      "startSeconds": 265.53333333333336,
+      "endSeconds": 273.26666666666665,
+      "durationSeconds": 7.733333333333292,
+      "imageSha256": "a27e226b235e920b2a79daca8cb54e4c7b128098e36f0103c12a60b8c3bdf349",
+      "audioDurationSeconds": 7.776
+    },
+    {
+      "number": 26,
+      "speaker": "Anlatıcı",
+      "text": "İşte bu tasarımın detayına inildiğinde ise daha da şaşırtıcı gerçekler ile karşılaşılır: Birbirinden farklı gibi görünen vücut parçalarının tamamı aynı malzeme olan hücrelerden oluşturulmuştur. Hücreler de elementlerden oluşturulmuştur.",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İşte bu tasarımın detayına inildiğinde ise daha da şaşırtıcı gerçekler ile karşılaşılır: Birbirinden farklı gibi görünen vücut parçalarının tamamı aynı malzeme olan hücrelerden oluşturulmuştur. Hücreler de elementlerden oluşturulmuştur.",
+          "startSeconds": 273.53,
+          "endSeconds": 288.405
+        }
+      ],
+      "sourceImage": "26.jpg",
+      "imageFile": "gorseller/26-gorsel.jpg",
+      "image": "gorseller/26-gorsel.jpg",
+      "audioFile": "sesler/26-sahne.mp3",
+      "speechTextFile": "26-seslendirme.txt",
+      "startFrame": 8198,
+      "endFrame": 8660,
+      "startSeconds": 273.26666666666665,
+      "endSeconds": 288.6666666666667,
+      "durationSeconds": 15.400000000000034,
+      "imageSha256": "4d1780955e0e8ebe92b0dd4c6628674a67f1be9b692ad765025bafb6148f6f41",
+      "audioDurationSeconds": 15.432
+    },
+    {
+      "number": 27,
+      "speaker": "Anlatıcı",
+      "text": "Bu durum Kuran’da şöyle anlatılır: “Arkadaşı ona cevap vererek dedi ki: \"Seni topraktan, sonra bir damla döl suyundan yaratan, sonra da seni (eksiksiz) bir insan şeklinde düzenleyen Allah'ı inkâr mı ediyorsun?\"",
+      "chapter": "Organlarımız Kendi Kendine mi Çalışıyor?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu durum Kuran’da şöyle anlatılır: “Arkadaşı ona cevap vererek dedi ki: \"Seni topraktan, sonra bir damla döl suyundan yaratan, sonra da seni (eksiksiz) bir insan şeklinde düzenleyen Allah'ı inkâr mı ediyorsun?\"",
+          "startSeconds": 288.955,
+          "endSeconds": 303.429
+        }
+      ],
+      "sourceImage": "27.jpg",
+      "imageFile": "gorseller/27-gorsel.jpg",
+      "image": "gorseller/27-gorsel.jpg",
+      "audioFile": "sesler/27-sahne.mp3",
+      "speechTextFile": "27-seslendirme.txt",
+      "startFrame": 8660,
+      "endFrame": 9157,
+      "startSeconds": 288.6666666666667,
+      "endSeconds": 305.23333333333335,
+      "durationSeconds": 16.566666666666663,
+      "imageSha256": "da661d164d74d03c0ef158dc28e1578a7476030a5fe3b6d42e7932eaffcc9e61",
+      "audioDurationSeconds": 16.608
+    }
+  ]
+}

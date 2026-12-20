@@ -1,0 +1,457 @@
+{
+  "id": "padisahin-sarayi",
+  "title": "Padişahın Sarayı",
+  "order": 31,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "406a893e2101703aacf95566b0b94439379b24c3bd7f153dd31b330e2d4774d7",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "padisahin-sarayi-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 4506,
+  "durationSeconds": 150.2,
+  "masterAudioSha256": "5e92a5658335999c1ae03a7bf4c67b513a9e78a77e522afe27e7e9748067cafd",
+  "videoSha256": "08aaea859cc1e1cdef73a14846480871fd0d1ea3797fc0e83e6d8c8d79ea4f6f",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Hiç akıl kabul eder mi ki bir padişah bir saray yapsın içerisine her türlü yiyecek içecek, giyecek, hizmetçi, asker koysun ve sizin emrinize versin.",
+      "chapter": "Padişahın Sarayı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hiç akıl kabul eder mi ki bir padişah bir saray yapsın içerisine her türlü yiyecek içecek, giyecek, hizmetçi, asker koysun ve sizin emrinize versin.",
+          "startSeconds": 0.4,
+          "endSeconds": 10.821
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 333,
+      "startSeconds": 0.0,
+      "endSeconds": 11.1,
+      "durationSeconds": 11.1,
+      "imageSha256": "4b2b53987f51455e2fb320432a97eb35f9e72f52f485b20c9e1b1dc736268e6e",
+      "audioDurationSeconds": 11.136
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Sarayın ve sizin her türlü istek ve ihtiyacınızı her zaman karşılasın da;",
+      "chapter": "Padişahın Sarayı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Sarayın ve sizin her türlü istek ve ihtiyacınızı her zaman karşılasın da;",
+          "startSeconds": 11.371,
+          "endSeconds": 16.203
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 333,
+      "endFrame": 494,
+      "startSeconds": 11.1,
+      "endSeconds": 16.466666666666665,
+      "durationSeconds": 5.366666666666665,
+      "imageSha256": "99dfc33ade066a089472004994509470e9e623caa439cf3bb32c669a84c0cc1a",
+      "audioDurationSeconds": 5.4
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Sizden hiçbir beklentisi olmasın… Size hiçbir görev yüklemesin… Sizin uyacağınız hiçbir kanun kural koymasın… Sizi başıboş bıraksın… Sizi boşu boşuna oraya yerleştirmiş olsun...!",
+      "chapter": "Padişahın Sarayı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Sizden hiçbir beklentisi olmasın… Size hiçbir görev yüklemesin… Sizin uyacağınız hiçbir kanun kural koymasın… Sizi başıboş bıraksın… Sizi boşu boşuna oraya yerleştirmiş olsun...!",
+          "startSeconds": 16.753,
+          "endSeconds": 28.787
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 494,
+      "endFrame": 872,
+      "startSeconds": 16.466666666666665,
+      "endSeconds": 29.066666666666666,
+      "durationSeconds": 12.600000000000001,
+      "imageSha256": "fce95fb55dd487fa118ad9f1066fde60fb923fb2598dea66719928e0fa4e246f",
+      "audioDurationSeconds": 12.624
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Saraydaki görevlilere kanunlar, kurallar koysun, kendini onlara ifade etsin, görevlerini tebliğ etsin de;",
+      "chapter": "Padişahın Sarayı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Saraydaki görevlilere kanunlar, kurallar koysun, kendini onlara ifade etsin, görevlerini tebliğ etsin de;",
+          "startSeconds": 29.337,
+          "endSeconds": 36.276
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 872,
+      "endFrame": 1097,
+      "startSeconds": 29.066666666666666,
+      "endSeconds": 36.56666666666667,
+      "durationSeconds": 7.5000000000000036,
+      "imageSha256": "4f69da0e4d23b63699d837f873984e8a2513baee89e10123cfdb605cbc76a760",
+      "audioDurationSeconds": 7.536
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Size hiçbir kanun kural koymasın… Size kendini ifade etmekten aciz olsun… Size görevinizi tebliğ edecek bir elçi göndermesin veya gönderemesin…",
+      "chapter": "Padişahın Sarayı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Size hiçbir kanun kural koymasın… Size kendini ifade etmekten aciz olsun… Size görevinizi tebliğ edecek bir elçi göndermesin veya gönderemesin…",
+          "startSeconds": 36.826,
+          "endSeconds": 47.468
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 1097,
+      "endFrame": 1432,
+      "startSeconds": 36.56666666666667,
+      "endSeconds": 47.733333333333334,
+      "durationSeconds": 11.166666666666664,
+      "imageSha256": "acb06875f5ca1539a8d7144bdd1f8cfc8035ef5400da78b7b9cc9ab38f213adf",
+      "audioDurationSeconds": 11.208
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Size görevinizi tebliğ etmesin veya edemesin veya etmekten aciz olsun...! Öyle mi?",
+      "chapter": "Padişahın Sarayı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Size görevinizi tebliğ etmesin veya edemesin veya etmekten aciz olsun...! Öyle mi?",
+          "startSeconds": 48.018,
+          "endSeconds": 54.186
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1432,
+      "endFrame": 1634,
+      "startSeconds": 47.733333333333334,
+      "endSeconds": 54.46666666666667,
+      "durationSeconds": 6.733333333333334,
+      "imageSha256": "40b2601f1fd66c1de018cb9bb57fef8e5cf0566dfc510cbb51fbc4a94327436e",
+      "audioDurationSeconds": 6.768
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Aynen öyle de; Yüce Yaratıcı; Dünya’yı insana bir saray yapsın, insana cisim gömleğini giydirsin,",
+      "chapter": "Padişahın Sarayı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Aynen öyle de; Yüce Yaratıcı; Dünya’yı insana bir saray yapsın, insana cisim gömleğini giydirsin,",
+          "startSeconds": 54.736,
+          "endSeconds": 61.895
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1634,
+      "endFrame": 1865,
+      "startSeconds": 54.46666666666667,
+      "endSeconds": 62.166666666666664,
+      "durationSeconds": 7.699999999999996,
+      "imageSha256": "99d1a62354643ee3d47043c1713761838c3ea5da656095de1461d413f3ef4370",
+      "audioDurationSeconds": 7.728
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "ayı yıldızları birer kandil, güneşi; bir lamba, bir soba, sebzeleri, meyveleri pişiren bir ocak yapsın,",
+      "chapter": "Padişahın Sarayı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "ayı yıldızları birer kandil, güneşi; bir lamba, bir soba, sebzeleri, meyveleri pişiren bir ocak yapsın,",
+          "startSeconds": 62.445,
+          "endSeconds": 70.434
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 1865,
+      "endFrame": 2121,
+      "startSeconds": 62.166666666666664,
+      "endSeconds": 70.7,
+      "durationSeconds": 8.533333333333339,
+      "imageSha256": "3acbb3c615bbb120ab4def4f53c6e4d7caaaa13bb8e76aab81960b4227c4e61e",
+      "audioDurationSeconds": 8.568
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "her yıl kamyonlarla, tırlarla, trenlerle, gemilerle taşınan meyve, sebze, tahılları topraktan sizin için yapsın, yaratsın,",
+      "chapter": "Padişahın Sarayı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "her yıl kamyonlarla, tırlarla, trenlerle, gemilerle taşınan meyve, sebze, tahılları topraktan sizin için yapsın, yaratsın,",
+          "startSeconds": 70.984,
+          "endSeconds": 80.233
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 2121,
+      "endFrame": 2415,
+      "startSeconds": 70.7,
+      "endSeconds": 80.5,
+      "durationSeconds": 9.799999999999997,
+      "imageSha256": "b85f71c26ed108bcd75dbadfebbe9c30496de7ccc12ef07ce0c8bd184b9f3ef8",
+      "audioDurationSeconds": 9.84
+    },
+    {
+      "number": 10,
+      "speaker": "Anlatıcı",
+      "text": "hayvanları insan için yaratsın, insan için yaşatsın, insanı kâinatın efendisi yapsın, da;",
+      "chapter": "Padişahın Sarayı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "hayvanları insan için yaratsın, insan için yaşatsın, insanı kâinatın efendisi yapsın, da;",
+          "startSeconds": 80.783,
+          "endSeconds": 87.813
+        }
+      ],
+      "sourceImage": "10.jpg",
+      "imageFile": "gorseller/10-gorsel.jpg",
+      "image": "gorseller/10-gorsel.jpg",
+      "audioFile": "sesler/10-sahne.mp3",
+      "speechTextFile": "10-seslendirme.txt",
+      "startFrame": 2415,
+      "endFrame": 2643,
+      "startSeconds": 80.5,
+      "endSeconds": 88.1,
+      "durationSeconds": 7.599999999999994,
+      "imageSha256": "0a097c2a4de99f775c13e80d3a38318d5efa9658b2f884acfa1f138aa834c61a",
+      "audioDurationSeconds": 7.632
+    },
+    {
+      "number": 11,
+      "speaker": "Anlatıcı",
+      "text": "İnsandan hiçbir beklentisi olmasın… İnsana hiçbir görev yüklemesin… İnsanın uyacağı hiçbir kanun kural koymasın… İnsanı başıboş bıraksın… İnsanı boşu boşuna Dünya’ya yerleştirmiş olsun..!",
+      "chapter": "Padişahın Sarayı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İnsandan hiçbir beklentisi olmasın… İnsana hiçbir görev yüklemesin… İnsanın uyacağı hiçbir kanun kural koymasın… İnsanı başıboş bıraksın… İnsanı boşu boşuna Dünya’ya yerleştirmiş olsun..!",
+          "startSeconds": 88.363,
+          "endSeconds": 101.148
+        }
+      ],
+      "sourceImage": "11.jpg",
+      "imageFile": "gorseller/11-gorsel.jpg",
+      "image": "gorseller/11-gorsel.jpg",
+      "audioFile": "sesler/11-sahne.mp3",
+      "speechTextFile": "11-seslendirme.txt",
+      "startFrame": 2643,
+      "endFrame": 3043,
+      "startSeconds": 88.1,
+      "endSeconds": 101.43333333333334,
+      "durationSeconds": 13.333333333333343,
+      "imageSha256": "6d2f66790bdcb11553efe91f0cca2cc712669e743bb59cb30c5d98fe00222397",
+      "audioDurationSeconds": 13.368
+    },
+    {
+      "number": 12,
+      "speaker": "Anlatıcı",
+      "text": "Bütün dağlara taşlara, ağaçlara, kuşlara, hayvanlara bitkilere, güneşe yıldızlara kadar kanunlar, kurallar koysun, kendini onlara ifade etsin, onlara görevlerini tebliğ etsin;",
+      "chapter": "Padişahın Sarayı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bütün dağlara taşlara, ağaçlara, kuşlara, hayvanlara bitkilere, güneşe yıldızlara kadar kanunlar, kurallar koysun, kendini onlara ifade etsin, onlara görevlerini tebliğ etsin;",
+          "startSeconds": 101.698,
+          "endSeconds": 115.319
+        }
+      ],
+      "sourceImage": "12.jpg",
+      "imageFile": "gorseller/12-gorsel.jpg",
+      "image": "gorseller/12-gorsel.jpg",
+      "audioFile": "sesler/12-sahne.mp3",
+      "speechTextFile": "12-seslendirme.txt",
+      "startFrame": 3043,
+      "endFrame": 3468,
+      "startSeconds": 101.43333333333334,
+      "endSeconds": 115.6,
+      "durationSeconds": 14.166666666666657,
+      "imageSha256": "d8d902d7520a1a22d324240a7f97ac9d2f32ed9be1a607ebac0e17695b41b6f2",
+      "audioDurationSeconds": 14.208
+    },
+    {
+      "number": 13,
+      "speaker": "Anlatıcı",
+      "text": "onlar da hiç itirazsız, yerli yerinde, zamanında, görevlerini eksiksiz kusursuz yapsın da;",
+      "chapter": "Padişahın Sarayı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "onlar da hiç itirazsız, yerli yerinde, zamanında, görevlerini eksiksiz kusursuz yapsın da;",
+          "startSeconds": 115.869,
+          "endSeconds": 122.926
+        }
+      ],
+      "sourceImage": "13.jpg",
+      "imageFile": "gorseller/13-gorsel.jpg",
+      "image": "gorseller/13-gorsel.jpg",
+      "audioFile": "sesler/13-sahne.mp3",
+      "speechTextFile": "13-seslendirme.txt",
+      "startFrame": 3468,
+      "endFrame": 3696,
+      "startSeconds": 115.6,
+      "endSeconds": 123.2,
+      "durationSeconds": 7.6000000000000085,
+      "imageSha256": "78b6ee8c489e83c000e4b0f9b3384f7d376b51162833e8fbe25608a0a0132ccf",
+      "audioDurationSeconds": 7.632
+    },
+    {
+      "number": 14,
+      "speaker": "Anlatıcı",
+      "text": "İnsana hiçbir kanun kural koymasın… Kendini en iyi şekilde ifade edecek insanoğlunu yaratsın da Yüce Yaratıcı kendisini ifade etmekten aciz olsun…",
+      "chapter": "Padişahın Sarayı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İnsana hiçbir kanun kural koymasın… Kendini en iyi şekilde ifade edecek insanoğlunu yaratsın da Yüce Yaratıcı kendisini ifade etmekten aciz olsun…",
+          "startSeconds": 123.476,
+          "endSeconds": 133.361
+        }
+      ],
+      "sourceImage": "14.jpg",
+      "imageFile": "gorseller/14-gorsel.jpg",
+      "image": "gorseller/14-gorsel.jpg",
+      "audioFile": "sesler/14-sahne.mp3",
+      "speechTextFile": "14-seslendirme.txt",
+      "startFrame": 3696,
+      "endFrame": 4009,
+      "startSeconds": 123.2,
+      "endSeconds": 133.63333333333333,
+      "durationSeconds": 10.433333333333323,
+      "imageSha256": "38c9366bab55993c22de4d0682e88988c68f6deb86bffbf3b195db75682cab6b",
+      "audioDurationSeconds": 10.464
+    },
+    {
+      "number": 15,
+      "speaker": "Anlatıcı",
+      "text": "İnsana görevini tebliğ edecek bir elçi göndermesin veya gönderemesin… İnsana görevini tebliğ etmesin veya edemesin veya etmekten aciz olsun…! Öyle mi?",
+      "chapter": "Padişahın Sarayı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İnsana görevini tebliğ edecek bir elçi göndermesin veya gönderemesin… İnsana görevini tebliğ etmesin veya edemesin veya etmekten aciz olsun…! Öyle mi?",
+          "startSeconds": 133.911,
+          "endSeconds": 145.197
+        }
+      ],
+      "sourceImage": "15.jpg",
+      "imageFile": "gorseller/15-gorsel.jpg",
+      "image": "gorseller/15-gorsel.jpg",
+      "audioFile": "sesler/15-sahne.mp3",
+      "speechTextFile": "15-seslendirme.txt",
+      "startFrame": 4009,
+      "endFrame": 4364,
+      "startSeconds": 133.63333333333333,
+      "endSeconds": 145.46666666666667,
+      "durationSeconds": 11.833333333333343,
+      "imageSha256": "13af3e2b862ad2b361848573383d0f02dc20b89c216a0c99b06180ed2741ed2d",
+      "audioDurationSeconds": 11.88
+    },
+    {
+      "number": 16,
+      "speaker": "Anlatıcı",
+      "text": "Haşa ve kella! (Asla öyle değil)",
+      "chapter": "Padişahın Sarayı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Haşa ve kella! (Asla öyle değil)",
+          "startSeconds": 145.747,
+          "endSeconds": 148.408
+        }
+      ],
+      "sourceImage": "16.jpg",
+      "imageFile": "gorseller/16-gorsel.jpg",
+      "image": "gorseller/16-gorsel.jpg",
+      "audioFile": "sesler/16-sahne.mp3",
+      "speechTextFile": "16-seslendirme.txt",
+      "startFrame": 4364,
+      "endFrame": 4506,
+      "startSeconds": 145.46666666666667,
+      "endSeconds": 150.2,
+      "durationSeconds": 4.73333333333332,
+      "imageSha256": "6c8d3102d688e06deeb4ab5e63ca13a6f397fc2ee2b283ac5508d6a8754dc4eb",
+      "audioDurationSeconds": 4.776
+    }
+  ]
+}

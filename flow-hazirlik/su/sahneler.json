@@ -1,0 +1,781 @@
+{
+  "id": "su",
+  "title": "Hayatımızın Devamı İçin Su",
+  "order": 25,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "ee86a28d6b19ee35e48f29dd55c5666ba461ad61ed20dc6698a6470cc5bf7fcc",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "su-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 8712,
+  "durationSeconds": 290.4,
+  "masterAudioSha256": "f698001ba1689b231ee502b99b36149f2493e1543957cafadb05fcc40a66b017",
+  "videoSha256": "487b3cd0b6ada245dcde871b4affd130a99b2724176e31cb7537e21be5c15e7f",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Hayatımızın devamı için suya ihtiyacımız vardır.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hayatımızın devamı için suya ihtiyacımız vardır.",
+          "startSeconds": 0.4,
+          "endSeconds": 3.512
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 114,
+      "startSeconds": 0.0,
+      "endSeconds": 3.8,
+      "durationSeconds": 3.8,
+      "imageSha256": "edf4d8fc9218d9f2418e002e4029b2db3439738bca7bf618fc7dda0d40ee489d",
+      "audioDurationSeconds": 3.84
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Dünya’nın ¾ (dörtte üçü) görüldüğü gibi sularla kaplıdır. Dünya’nın yer kabuğuna derin çukurlar oluşturulmuş, bu çukurlar sularla doldurulmuştur.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Dünya’nın ¾ (dörtte üçü) görüldüğü gibi sularla kaplıdır. Dünya’nın yer kabuğuna derin çukurlar oluşturulmuş, bu çukurlar sularla doldurulmuştur.",
+          "startSeconds": 4.062,
+          "endSeconds": 14.705
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 114,
+      "endFrame": 449,
+      "startSeconds": 3.8,
+      "endSeconds": 14.966666666666667,
+      "durationSeconds": 11.166666666666668,
+      "imageSha256": "84178c5615641b853f9dbffd2313157df37bd726bf99d9c3ac62654c56c70f78",
+      "audioDurationSeconds": 11.208
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "İnsan vücudunun üçte ikisi, bir diğer ifadeyle %60 - %70'lik kısmı sudan oluşmaktadır. Hayatın devamı için suya ihtiyaç vardır. Su olmazsa olmazlardandır.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İnsan vücudunun üçte ikisi, bir diğer ifadeyle %60 - %70'lik kısmı sudan oluşmaktadır. Hayatın devamı için suya ihtiyaç vardır. Su olmazsa olmazlardandır.",
+          "startSeconds": 15.255,
+          "endSeconds": 27.823
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 449,
+      "endFrame": 843,
+      "startSeconds": 14.966666666666667,
+      "endSeconds": 28.1,
+      "durationSeconds": 13.133333333333335,
+      "imageSha256": "d210875503432a1bbcfddf4a34a6e3f871650030b7acd7e0d197944367774a13",
+      "audioDurationSeconds": 13.176
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Okyanuslar iklim üzerinde önemli rol oynar. Okyanuslar atmosferle sürekli ısı alışverişi yaptığından ekvatordaki ısı enerjisinin dağılmasına önemli katkı yaparlar.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Okyanuslar iklim üzerinde önemli rol oynar. Okyanuslar atmosferle sürekli ısı alışverişi yaptığından ekvatordaki ısı enerjisinin dağılmasına önemli katkı yaparlar.",
+          "startSeconds": 28.373,
+          "endSeconds": 39.307
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 843,
+      "endFrame": 1187,
+      "startSeconds": 28.1,
+      "endSeconds": 39.56666666666667,
+      "durationSeconds": 11.466666666666669,
+      "imageSha256": "3a3f6d513d9431006cb090658c069ece2178c6742405414e0e9505c898c0675f",
+      "audioDurationSeconds": 11.496
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Okyanusların yüzeyinde dalgaların etkisiyle havaya milyonlarca hava kabarcığı ve tuzca zengin damlacıklar zıplamakta, bunlarla savrulan tuzlu sular deniz tuzlarını havaya karıştırmaktadır.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Okyanusların yüzeyinde dalgaların etkisiyle havaya milyonlarca hava kabarcığı ve tuzca zengin damlacıklar zıplamakta, bunlarla savrulan tuzlu sular deniz tuzlarını havaya karıştırmaktadır.",
+          "startSeconds": 39.857,
+          "endSeconds": 52.197
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 1187,
+      "endFrame": 1574,
+      "startSeconds": 39.56666666666667,
+      "endSeconds": 52.46666666666667,
+      "durationSeconds": 12.899999999999999,
+      "imageSha256": "da83c66af30396a54538c65654fce5beb43f25eb5439723e0c5548c519d7f3ab",
+      "audioDurationSeconds": 12.936
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Okyanuslardan atmosfere taşınan toplam tuz miktarının yıllık 10 milyon ton olduğu hesaplanmıştır. Havada asılı durumdaki küçük tuz kristalleri yoğuşma ve yağış oluşumunda önemli etkiye sahiptir.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Okyanuslardan atmosfere taşınan toplam tuz miktarının yıllık 10 milyon ton olduğu hesaplanmıştır. Havada asılı durumdaki küçük tuz kristalleri yoğuşma ve yağış oluşumunda önemli etkiye sahiptir.",
+          "startSeconds": 52.747,
+          "endSeconds": 65.653
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1574,
+      "endFrame": 1978,
+      "startSeconds": 52.46666666666667,
+      "endSeconds": 65.93333333333334,
+      "durationSeconds": 13.466666666666669,
+      "imageSha256": "c179b340335b5a9984e0c8e123b80b72bd21036ecb96f4580e8f2c9532da06e0",
+      "audioDurationSeconds": 13.512
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Aerosol denilen küçük parçalar yağmur damlalarının oluşumunda çekirdek görevi yapar. Bunlar olmasa yağışlar daha az, iklimler çok kurak olurdu.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Aerosol denilen küçük parçalar yağmur damlalarının oluşumunda çekirdek görevi yapar. Bunlar olmasa yağışlar daha az, iklimler çok kurak olurdu.",
+          "startSeconds": 66.203,
+          "endSeconds": 75.883
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1978,
+      "endFrame": 2285,
+      "startSeconds": 65.93333333333334,
+      "endSeconds": 76.16666666666667,
+      "durationSeconds": 10.233333333333334,
+      "imageSha256": "d9e5c10df17c31fa212558b2b5bfd1be9f026fbad61b525233062747df2a1351",
+      "audioDurationSeconds": 10.272
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "Yağmur damlaları yere düşerken havada bulunan aerosolleri yakalayarak toprağa indirir.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Yağmur damlaları yere düşerken havada bulunan aerosolleri yakalayarak toprağa indirir.",
+          "startSeconds": 76.433,
+          "endSeconds": 81.789
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 2285,
+      "endFrame": 2462,
+      "startSeconds": 76.16666666666667,
+      "endSeconds": 82.06666666666666,
+      "durationSeconds": 5.8999999999999915,
+      "imageSha256": "bbf66e3c30123e13079c1c08af58c4854186d6f299c79c594746833ac076b914",
+      "audioDurationSeconds": 5.928
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "Yağışlarla toprağa inen bu tozlar, tarlaların verimini arttırmak için kullanılan gübrelerin bazılarının küçük örnekleridir (kalsiyum, magnezyum, potasyum vb. metallerin fosfatları ve sülfatları).",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Yağışlarla toprağa inen bu tozlar, tarlaların verimini arttırmak için kullanılan gübrelerin bazılarının küçük örnekleridir (kalsiyum, magnezyum, potasyum vb. metallerin fosfatları ve sülfatları).",
+          "startSeconds": 82.339,
+          "endSeconds": 95.339
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 2462,
+      "endFrame": 2868,
+      "startSeconds": 82.06666666666666,
+      "endSeconds": 95.6,
+      "durationSeconds": 13.533333333333331,
+      "imageSha256": "5fbd44aee4a28b1476b35ba38ce9a6e8e6701948d4dbd8e0cba71e52bb14754a",
+      "audioDurationSeconds": 13.56
+    },
+    {
+      "number": 10,
+      "speaker": "Anlatıcı",
+      "text": "Her yıl yağmurlarla kara parçalarının yüzeyine 150 milyon ton gübre düştüğü tahmin edilmektedir.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Her yıl yağmurlarla kara parçalarının yüzeyine 150 milyon ton gübre düştüğü tahmin edilmektedir.",
+          "startSeconds": 95.889,
+          "endSeconds": 102.644
+        }
+      ],
+      "sourceImage": "10.jpg",
+      "imageFile": "gorseller/10-gorsel.jpg",
+      "image": "gorseller/10-gorsel.jpg",
+      "audioFile": "sesler/10-sahne.mp3",
+      "speechTextFile": "10-seslendirme.txt",
+      "startFrame": 2868,
+      "endFrame": 3088,
+      "startSeconds": 95.6,
+      "endSeconds": 102.93333333333334,
+      "durationSeconds": 7.333333333333343,
+      "imageSha256": "851d2231c3b0dc2b7125f09b9496cf846cdaa0bf28bcafdc78c6d43264e0f7ac",
+      "audioDurationSeconds": 7.368
+    },
+    {
+      "number": 11,
+      "speaker": "Anlatıcı",
+      "text": "Yukarıda anlatıldığı şekliyle akılsız, şuursuz, cansız atmosferin, denizlerin, okyanusların, Güneşin iş birliği ile yaptığı işi (yağmuru)",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Yukarıda anlatıldığı şekliyle akılsız, şuursuz, cansız atmosferin, denizlerin, okyanusların, Güneşin iş birliği ile yaptığı işi (yağmuru)",
+          "startSeconds": 103.194,
+          "endSeconds": 113.649
+        }
+      ],
+      "sourceImage": "11.jpg",
+      "imageFile": "gorseller/11-gorsel.jpg",
+      "image": "gorseller/11-gorsel.jpg",
+      "audioFile": "sesler/11-sahne.mp3",
+      "speechTextFile": "11-seslendirme.txt",
+      "startFrame": 3088,
+      "endFrame": 3418,
+      "startSeconds": 102.93333333333334,
+      "endSeconds": 113.93333333333334,
+      "durationSeconds": 11.0,
+      "imageSha256": "c7268cc7e3c8febe340dd354fb0b2bc58334cfa4fd7855784e0fb1fb9cbe40bd",
+      "audioDurationSeconds": 11.04
+    },
+    {
+      "number": 12,
+      "speaker": "Anlatıcı",
+      "text": "aşağıdaki resimde görüldüğü şekliyle; akıl, şuur, can sahibi insanlar, birçok bilgi, birikim, tecrübe, teknolojinin de sağladığı kolaylığa rağmen bin bir zahmetle yapmaktadırlar.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "aşağıdaki resimde görüldüğü şekliyle; akıl, şuur, can sahibi insanlar, birçok bilgi, birikim, tecrübe, teknolojinin de sağladığı kolaylığa rağmen bin bir zahmetle yapmaktadırlar.",
+          "startSeconds": 114.199,
+          "endSeconds": 126.77
+        }
+      ],
+      "sourceImage": "12.jpg",
+      "imageFile": "gorseller/12-gorsel.jpg",
+      "image": "gorseller/12-gorsel.jpg",
+      "audioFile": "sesler/12-sahne.mp3",
+      "speechTextFile": "12-seslendirme.txt",
+      "startFrame": 3418,
+      "endFrame": 3811,
+      "startSeconds": 113.93333333333334,
+      "endSeconds": 127.03333333333333,
+      "durationSeconds": 13.099999999999994,
+      "imageSha256": "0a097c2a4de99f775c13e80d3a38318d5efa9658b2f884acfa1f138aa834c61a",
+      "audioDurationSeconds": 13.128
+    },
+    {
+      "number": 13,
+      "speaker": "Anlatıcı",
+      "text": "Yukarıdaki bilimsel tespitlerden; insanların, bitkilerin, hayvanların kısacası canlıların hayatlarının devamı için; atmosfer, denizler, okyanuslar, güneş ve diğerleri arasında mükemmel bir iş birliği olduğu görülmektedir.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Yukarıdaki bilimsel tespitlerden; insanların, bitkilerin, hayvanların kısacası canlıların hayatlarının devamı için; atmosfer, denizler, okyanuslar, güneş ve diğerleri arasında mükemmel bir iş birliği olduğu görülmektedir.",
+          "startSeconds": 127.32,
+          "endSeconds": 142.974
+        }
+      ],
+      "sourceImage": "13.jpg",
+      "imageFile": "gorseller/13-gorsel.jpg",
+      "image": "gorseller/13-gorsel.jpg",
+      "audioFile": "sesler/13-sahne.mp3",
+      "speechTextFile": "13-seslendirme.txt",
+      "startFrame": 3811,
+      "endFrame": 4297,
+      "startSeconds": 127.03333333333333,
+      "endSeconds": 143.23333333333332,
+      "durationSeconds": 16.19999999999999,
+      "imageSha256": "294e01b987819f47f63f98dcada1b71ab9f3636329489b69396b99caa89a9267",
+      "audioDurationSeconds": 16.224
+    },
+    {
+      "number": 14,
+      "speaker": "Anlatıcı",
+      "text": "Bu mükemmel işbirliğini akılsız, şuursuz tabiatın tesadüfen yaptığı iddiasına inanmamız için aklımızı kaybetmemiz gerekir.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu mükemmel işbirliğini akılsız, şuursuz tabiatın tesadüfen yaptığı iddiasına inanmamız için aklımızı kaybetmemiz gerekir.",
+          "startSeconds": 143.524,
+          "endSeconds": 151.837
+        }
+      ],
+      "sourceImage": "14.jpg",
+      "imageFile": "gorseller/14-gorsel.jpg",
+      "image": "gorseller/14-gorsel.jpg",
+      "audioFile": "sesler/14-sahne.mp3",
+      "speechTextFile": "14-seslendirme.txt",
+      "startFrame": 4297,
+      "endFrame": 4563,
+      "startSeconds": 143.23333333333332,
+      "endSeconds": 152.1,
+      "durationSeconds": 8.866666666666674,
+      "imageSha256": "d8d902d7520a1a22d324240a7f97ac9d2f32ed9be1a607ebac0e17695b41b6f2",
+      "audioDurationSeconds": 8.904
+    },
+    {
+      "number": 15,
+      "speaker": "Anlatıcı",
+      "text": "Ayrıca su, iki yanıcı madde olan hidrojen ve oksijenin oluşturduğu kovalent bağ neticesinde meydana gelen söndürücü özelliğe sahip bir moleküldür.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ayrıca su, iki yanıcı madde olan hidrojen ve oksijenin oluşturduğu kovalent bağ neticesinde meydana gelen söndürücü özelliğe sahip bir moleküldür.",
+          "startSeconds": 152.387,
+          "endSeconds": 161.641
+        }
+      ],
+      "sourceImage": "15.jpg",
+      "imageFile": "gorseller/15-gorsel.jpg",
+      "image": "gorseller/15-gorsel.jpg",
+      "audioFile": "sesler/15-sahne.mp3",
+      "speechTextFile": "15-seslendirme.txt",
+      "startFrame": 4563,
+      "endFrame": 4857,
+      "startSeconds": 152.1,
+      "endSeconds": 161.9,
+      "durationSeconds": 9.800000000000011,
+      "imageSha256": "4be413452e419cad3bd89ccf0c0c1cb620b0563835ba54263058b5ae3b173305",
+      "audioDurationSeconds": 9.84
+    },
+    {
+      "number": 16,
+      "speaker": "Anlatıcı",
+      "text": "Yani öncesi iki ateş olan hidrojen ve oksijenin suya dönüştürülmesi, tesadüfen kendi kendine meydana geldiği iddiasına inanmamız için akılımızı kaybetmemiz gerekmez mi?",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Yani öncesi iki ateş olan hidrojen ve oksijenin suya dönüştürülmesi, tesadüfen kendi kendine meydana geldiği iddiasına inanmamız için akılımızı kaybetmemiz gerekmez mi?",
+          "startSeconds": 162.191,
+          "endSeconds": 172.828
+        }
+      ],
+      "sourceImage": "16.jpg",
+      "imageFile": "gorseller/16-gorsel.jpg",
+      "image": "gorseller/16-gorsel.jpg",
+      "audioFile": "sesler/16-sahne.mp3",
+      "speechTextFile": "16-seslendirme.txt",
+      "startFrame": 4857,
+      "endFrame": 5193,
+      "startSeconds": 161.9,
+      "endSeconds": 173.1,
+      "durationSeconds": 11.199999999999989,
+      "imageSha256": "7677204ee93009bd47900a1f55f1738950258acb1bcff774f926ae0bece6fd79",
+      "audioDurationSeconds": 11.232
+    },
+    {
+      "number": 17,
+      "speaker": "Anlatıcı",
+      "text": "İşte bu kadar mükemmel bir nizam, intizam ve denge içinde meydana gelen bu olaylar; Dünya’yı, Güneş’i, atmosferi, denizleri, okyanusları;",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İşte bu kadar mükemmel bir nizam, intizam ve denge içinde meydana gelen bu olaylar; Dünya’yı, Güneş’i, atmosferi, denizleri, okyanusları;",
+          "startSeconds": 173.378,
+          "endSeconds": 183.491
+        }
+      ],
+      "sourceImage": "17.jpg",
+      "imageFile": "gorseller/17-gorsel.jpg",
+      "image": "gorseller/17-gorsel.jpg",
+      "audioFile": "sesler/17-sahne.mp3",
+      "speechTextFile": "17-seslendirme.txt",
+      "startFrame": 5193,
+      "endFrame": 5513,
+      "startSeconds": 173.1,
+      "endSeconds": 183.76666666666668,
+      "durationSeconds": 10.666666666666686,
+      "imageSha256": "bf00a2a6ba7edd0686c269389b2494834ad612d9fd7e1c4a5d4d3707345938ac",
+      "audioDurationSeconds": 10.704
+    },
+    {
+      "number": 18,
+      "speaker": "Anlatıcı",
+      "text": "insanların, hayvanların, bitkilerin, canlıların hizmetine sunan ilim, güç, kuvvet, kudret sahibi bir Yaratıcı’nın varlığına işaret etmez mi?",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "insanların, hayvanların, bitkilerin, canlıların hizmetine sunan ilim, güç, kuvvet, kudret sahibi bir Yaratıcı’nın varlığına işaret etmez mi?",
+          "startSeconds": 184.041,
+          "endSeconds": 193.804
+        }
+      ],
+      "sourceImage": "18.jpg",
+      "imageFile": "gorseller/18-gorsel.jpg",
+      "image": "gorseller/18-gorsel.jpg",
+      "audioFile": "sesler/18-sahne.mp3",
+      "speechTextFile": "18-seslendirme.txt",
+      "startFrame": 5513,
+      "endFrame": 5822,
+      "startSeconds": 183.76666666666668,
+      "endSeconds": 194.06666666666666,
+      "durationSeconds": 10.299999999999983,
+      "imageSha256": "38c9366bab55993c22de4d0682e88988c68f6deb86bffbf3b195db75682cab6b",
+      "audioDurationSeconds": 10.344
+    },
+    {
+      "number": 19,
+      "speaker": "Anlatıcı",
+      "text": "Allah gönderdiği kitabı olan Kur’an-ı Kerim’e bakalım bu konularda ne diyor:",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Allah gönderdiği kitabı olan Kur’an-ı Kerim’e bakalım bu konularda ne diyor:",
+          "startSeconds": 194.354,
+          "endSeconds": 198.886
+        }
+      ],
+      "sourceImage": "19.jpg",
+      "imageFile": "gorseller/19-gorsel.jpg",
+      "image": "gorseller/19-gorsel.jpg",
+      "audioFile": "sesler/19-sahne.mp3",
+      "speechTextFile": "19-seslendirme.txt",
+      "startFrame": 5822,
+      "endFrame": 5975,
+      "startSeconds": 194.06666666666666,
+      "endSeconds": 199.16666666666666,
+      "durationSeconds": 5.099999999999994,
+      "imageSha256": "887aaf2a09d0241353e6788c4bcffcdc1c34525d7df01dd053a5ee485c734187",
+      "audioDurationSeconds": 5.136
+    },
+    {
+      "number": 20,
+      "speaker": "Anlatıcı",
+      "text": "“O, rüzgârları rahmetinin önünde müjde olarak gönderendir. Nihayet rüzgârlar ağır bulutları yüklendiği vakit, onları ölü bir beldeyi diriltmek için sevk ederiz de oraya suyu indiririz.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "“O, rüzgârları rahmetinin önünde müjde olarak gönderendir. Nihayet rüzgârlar ağır bulutları yüklendiği vakit, onları ölü bir beldeyi diriltmek için sevk ederiz de oraya suyu indiririz.",
+          "startSeconds": 199.436,
+          "endSeconds": 212.068
+        }
+      ],
+      "sourceImage": "20.jpg",
+      "imageFile": "gorseller/20-gorsel.jpg",
+      "image": "gorseller/20-gorsel.jpg",
+      "audioFile": "sesler/20-sahne.mp3",
+      "speechTextFile": "20-seslendirme.txt",
+      "startFrame": 5975,
+      "endFrame": 6370,
+      "startSeconds": 199.16666666666666,
+      "endSeconds": 212.33333333333334,
+      "durationSeconds": 13.166666666666686,
+      "imageSha256": "13af3e2b862ad2b361848573383d0f02dc20b89c216a0c99b06180ed2741ed2d",
+      "audioDurationSeconds": 13.2
+    },
+    {
+      "number": 21,
+      "speaker": "Anlatıcı",
+      "text": "Derken onunla türlü türlü meyveleri çıkarırız. İşte ölüleri de öyle çıkaracağız. Ola ki ibretle düşünürsünüz.”",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Derken onunla türlü türlü meyveleri çıkarırız. İşte ölüleri de öyle çıkaracağız. Ola ki ibretle düşünürsünüz.”",
+          "startSeconds": 212.618,
+          "endSeconds": 220.305
+        }
+      ],
+      "sourceImage": "21.jpg",
+      "imageFile": "gorseller/21-gorsel.jpg",
+      "image": "gorseller/21-gorsel.jpg",
+      "audioFile": "sesler/21-sahne.mp3",
+      "speechTextFile": "21-seslendirme.txt",
+      "startFrame": 6370,
+      "endFrame": 6617,
+      "startSeconds": 212.33333333333334,
+      "endSeconds": 220.56666666666666,
+      "durationSeconds": 8.23333333333332,
+      "imageSha256": "cd57fc935364c9b30ca81ad5c2d7b5bfcd72a3f86801b2132f10dcf7080eac87",
+      "audioDurationSeconds": 8.28
+    },
+    {
+      "number": 22,
+      "speaker": "Anlatıcı",
+      "text": "“O, taze et yemeniz ve takınacağınız süs eşyası çıkarmanız için denizi sizin hizmetinize verendir. Gemilerin orada suyu yara yara gittiğini görürsün.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "“O, taze et yemeniz ve takınacağınız süs eşyası çıkarmanız için denizi sizin hizmetinize verendir. Gemilerin orada suyu yara yara gittiğini görürsün.",
+          "startSeconds": 220.855,
+          "endSeconds": 231.074
+        }
+      ],
+      "sourceImage": "22.jpg",
+      "imageFile": "gorseller/22-gorsel.jpg",
+      "image": "gorseller/22-gorsel.jpg",
+      "audioFile": "sesler/22-sahne.mp3",
+      "speechTextFile": "22-seslendirme.txt",
+      "startFrame": 6617,
+      "endFrame": 6940,
+      "startSeconds": 220.56666666666666,
+      "endSeconds": 231.33333333333334,
+      "durationSeconds": 10.76666666666668,
+      "imageSha256": "8cdb8c2c932a4d4ce8793361195ad741bf3dd22c8fb69c4d701c9e08b2072572",
+      "audioDurationSeconds": 10.8
+    },
+    {
+      "number": 23,
+      "speaker": "Anlatıcı",
+      "text": "(Bütün bunlar) onun lütfundan nasip aramanız ve şükretmeniz içindir.”",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "(Bütün bunlar) onun lütfundan nasip aramanız ve şükretmeniz içindir.”",
+          "startSeconds": 231.624,
+          "endSeconds": 236.298
+        }
+      ],
+      "sourceImage": "23.jpg",
+      "imageFile": "gorseller/23-gorsel.jpg",
+      "image": "gorseller/23-gorsel.jpg",
+      "audioFile": "sesler/23-sahne.mp3",
+      "speechTextFile": "23-seslendirme.txt",
+      "startFrame": 6940,
+      "endFrame": 7097,
+      "startSeconds": 231.33333333333334,
+      "endSeconds": 236.56666666666666,
+      "durationSeconds": 5.23333333333332,
+      "imageSha256": "3a3f6d513d9431006cb090658c069ece2178c6742405414e0e9505c898c0675f",
+      "audioDurationSeconds": 5.28
+    },
+    {
+      "number": 24,
+      "speaker": "Anlatıcı",
+      "text": "“De ki: \"Söyleyin bakalım: Suyunuz çekiliverse, size kim temiz bir akarsu getirir?\"",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "“De ki: \"Söyleyin bakalım: Suyunuz çekiliverse, size kim temiz bir akarsu getirir?\"",
+          "startSeconds": 236.848,
+          "endSeconds": 242.559
+        }
+      ],
+      "sourceImage": "24.jpg",
+      "imageFile": "gorseller/24-gorsel.jpg",
+      "image": "gorseller/24-gorsel.jpg",
+      "audioFile": "sesler/24-sahne.mp3",
+      "speechTextFile": "24-seslendirme.txt",
+      "startFrame": 7097,
+      "endFrame": 7285,
+      "startSeconds": 236.56666666666666,
+      "endSeconds": 242.83333333333334,
+      "durationSeconds": 6.26666666666668,
+      "imageSha256": "09bd15d8b05094ad30a59d760435901fc42fff2b0d3f143cbe7268481e589abb",
+      "audioDurationSeconds": 6.312
+    },
+    {
+      "number": 25,
+      "speaker": "Anlatıcı",
+      "text": "Hayatın devamı için suya ihtiyaç vardır. Su olmazsa olmazlardandır. Yağmur yağdırılmasa, yer altı suları çektirilse hayat biter.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hayatın devamı için suya ihtiyaç vardır. Su olmazsa olmazlardandır. Yağmur yağdırılmasa, yer altı suları çektirilse hayat biter.",
+          "startSeconds": 243.109,
+          "endSeconds": 252.458
+        }
+      ],
+      "sourceImage": "25.jpg",
+      "imageFile": "gorseller/25-gorsel.jpg",
+      "image": "gorseller/25-gorsel.jpg",
+      "audioFile": "sesler/25-sahne.mp3",
+      "speechTextFile": "25-seslendirme.txt",
+      "startFrame": 7285,
+      "endFrame": 7582,
+      "startSeconds": 242.83333333333334,
+      "endSeconds": 252.73333333333332,
+      "durationSeconds": 9.899999999999977,
+      "imageSha256": "8ce4f860362340ae61094369d81e8f9dbd00670645ee4abe87316aefb703f3fa",
+      "audioDurationSeconds": 9.936
+    },
+    {
+      "number": 26,
+      "speaker": "Anlatıcı",
+      "text": "Cenab-ı Hak Kur’an-ı Kerim’inde Nuh Tufanı’ndan sonra yere ve göğe verdiği emirde: “(Nihayet) «Ey yer suyunu yut! Ve ey gök (suyunu) tut!» denildi.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Cenab-ı Hak Kur’an-ı Kerim’inde Nuh Tufanı’ndan sonra yere ve göğe verdiği emirde: “(Nihayet) «Ey yer suyunu yut! Ve ey gök (suyunu) tut!» denildi.",
+          "startSeconds": 253.008,
+          "endSeconds": 264.493
+        }
+      ],
+      "sourceImage": "26.jpg",
+      "imageFile": "gorseller/26-gorsel.jpg",
+      "image": "gorseller/26-gorsel.jpg",
+      "audioFile": "sesler/26-sahne.mp3",
+      "speechTextFile": "26-seslendirme.txt",
+      "startFrame": 7582,
+      "endFrame": 7943,
+      "startSeconds": 252.73333333333332,
+      "endSeconds": 264.76666666666665,
+      "durationSeconds": 12.033333333333331,
+      "imageSha256": "51c1d8fb542bebbb62dddd61a31a6c5bfd1aa9ed9a166231c6cde83569b167a7",
+      "audioDurationSeconds": 12.072
+    },
+    {
+      "number": 27,
+      "speaker": "Anlatıcı",
+      "text": "Su çekildi; iş bitirildi; (gemi de) Cûdî (Dağı’nın) üzerine yerleşti. Ve: «O zalimler topluluğunun canı cehenneme!» denildi.”",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Su çekildi; iş bitirildi; (gemi de) Cûdî (Dağı’nın) üzerine yerleşti. Ve: «O zalimler topluluğunun canı cehenneme!» denildi.”",
+          "startSeconds": 265.043,
+          "endSeconds": 275.544
+        }
+      ],
+      "sourceImage": "27.jpg",
+      "imageFile": "gorseller/27-gorsel.jpg",
+      "image": "gorseller/27-gorsel.jpg",
+      "audioFile": "sesler/27-sahne.mp3",
+      "speechTextFile": "27-seslendirme.txt",
+      "startFrame": 7943,
+      "endFrame": 8275,
+      "startSeconds": 264.76666666666665,
+      "endSeconds": 275.8333333333333,
+      "durationSeconds": 11.066666666666663,
+      "imageSha256": "294e01b987819f47f63f98dcada1b71ab9f3636329489b69396b99caa89a9267",
+      "audioDurationSeconds": 11.112
+    },
+    {
+      "number": 28,
+      "speaker": "Anlatıcı",
+      "text": "Bu emir sürekli olarak “Ey yer suyunu yut, ey gök suyunu tut” şeklinde olsaydı. Diğer gezegenler gibi yağmurlar kesilir, okyanuslarda dahi su kalmaz hayat biterdi.",
+      "chapter": "Hayatımızın Devamı İçin Su",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu emir sürekli olarak “Ey yer suyunu yut, ey gök suyunu tut” şeklinde olsaydı. Diğer gezegenler gibi yağmurlar kesilir, okyanuslarda dahi su kalmaz hayat biterdi.",
+          "startSeconds": 276.094,
+          "endSeconds": 288.61
+        }
+      ],
+      "sourceImage": "28.jpg",
+      "imageFile": "gorseller/28-gorsel.jpg",
+      "image": "gorseller/28-gorsel.jpg",
+      "audioFile": "sesler/28-sahne.mp3",
+      "speechTextFile": "28-seslendirme.txt",
+      "startFrame": 8275,
+      "endFrame": 8712,
+      "startSeconds": 275.8333333333333,
+      "endSeconds": 290.4,
+      "durationSeconds": 14.566666666666663,
+      "imageSha256": "09a9c85d42982813dc1557aa201189e01ec6cbf095a9e87e0f0fc029ede83076",
+      "audioDurationSeconds": 14.592
+    }
+  ]
+}
