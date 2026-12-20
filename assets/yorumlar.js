@@ -25,7 +25,6 @@
   kutu.classList.add('yr');
   kutu.innerHTML = `<h2>Yorumlar <small data-yr-sayi>…</small></h2>
 <div class="card"><form novalidate>
-<label>Adınız <span class="yr-say">(isteğe bağlı)</span><input name="ad" maxlength="40" autocomplete="nickname" placeholder="Misafir"></label>
 <label>Yorumunuz<textarea name="yorum" maxlength="1500" required placeholder="Video hakkındaki görüşünüzü, düzeltme önerinizi yazın…"></textarea></label>
 <div class="yr-tuzak" aria-hidden="true"><label>Site<input name="site" tabindex="-1" autocomplete="off"></label></div>
 <div class="yr-alt"><span class="yr-say" data-yr-kalan>1500 karakter</span><button class="button primary" type="submit">Yorumu gönder</button></div>
@@ -54,10 +53,9 @@
     yorumlar.slice().reverse().forEach(y => {
       const li = document.createElement('li');
       const ust = document.createElement('div'); ust.className = 'yr-ust';
-      const ad = document.createElement('span'); ad.className = 'yr-ad'; ad.textContent = y.ad || 'Misafir';
       const zm = document.createElement('time'); zm.className = 'yr-zaman'; zm.dateTime = y.zaman || ''; zm.textContent = tarih(y.zaman);
       const p = document.createElement('p'); p.className = 'yr-metin'; p.textContent = y.yorum || '';
-      ust.append(ad, zm); li.append(ust, p); liste.appendChild(li);
+      ust.append(zm); li.append(ust, p); liste.appendChild(li);
     });
   }
 
@@ -83,7 +81,7 @@
     btn.disabled = true; yaz('Gönderiliyor…');
     try {
       const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ video, ad: form.elements.ad.value.trim(), yorum: metin, site: form.elements.site.value }) });
+        body: JSON.stringify({ video, yorum: metin, site: form.elements.site.value }) });
       let d = null; try { d = await r.json(); } catch {}
       if (!r.ok) throw new Error(d && d.hata ? d.hata : 'Yorum gönderilemedi. Bağlantınızı kontrol edin.');
       ta.value = ''; kalan.textContent = '1500 karakter';
