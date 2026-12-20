@@ -1,0 +1,268 @@
+{
+  "id": "tarih-sinavi",
+  "title": "Soruları Önceden Verilen Sınav",
+  "order": 11,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "86f92ec377eae3cb132ca047daf92a699bcdf747d23797931959b78ba3054748",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ],
+    "Tarih öğretmeni": [
+      "Daniel"
+    ],
+    "Genç": [
+      "Will"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "tarih-sinavi-diyalog.mp4",
+  "fps": 30,
+  "frameCount": 2071,
+  "durationSeconds": 69.03333333333333,
+  "masterAudioSha256": "b3dc999cd8d2c9d02dca3d7e47c19bdc4dc28554ac2accd234ce2cbce6ca162e",
+  "videoSha256": "69327bc35ca5bee370492782f027e145d8351e6fd148cf2fd0ef7f468573aa9e",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Mesela; lise 12. sınıfların tarih derslerine giren bir tarih öğretmeni öğretim yılı sonu 100 tane soru ve bu soruların cevaplarını hazırlıyor.",
+      "chapter": "Soruları Önceden Verilen Sınav",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Mesela; lise 12. sınıfların tarih derslerine giren bir tarih öğretmeni öğretim yılı sonu 100 tane soru ve bu soruların cevaplarını hazırlıyor.",
+          "startSeconds": 0.4,
+          "endSeconds": 10.036
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 309,
+      "startSeconds": 0.0,
+      "endSeconds": 10.3,
+      "durationSeconds": 10.3,
+      "imageSha256": "43289e021fc8b5f3a409ead30730c14a161ccfc9d4dfb7b4dbac79b253c562b8",
+      "audioDurationSeconds": 10.344
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Soruları da cevapları da öğrencilere veriyor.",
+      "chapter": "Soruları Önceden Verilen Sınav",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Soruları da cevapları da öğrencilere veriyor.",
+          "startSeconds": 10.586,
+          "endSeconds": 13.526
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 309,
+      "endFrame": 414,
+      "startSeconds": 10.3,
+      "endSeconds": 13.8,
+      "durationSeconds": 3.5,
+      "imageSha256": "21adbfdc54c44843bff334721f73edbbc31c2b19054d243b76af076a09de9f41",
+      "audioDurationSeconds": 3.528
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı / Tarih öğretmeni",
+      "text": "Öğrencilere şöyle diyor; Yazılıda bu yüz sorunun tamamını soracağım. 51’ini yapan dersi geçecek.",
+      "chapter": "Soruları Önceden Verilen Sınav",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Öğrencilere şöyle diyor;",
+          "startSeconds": 14.076,
+          "endSeconds": 15.548
+        },
+        {
+          "speaker": "Tarih öğretmeni",
+          "role": "ogretmen",
+          "text": "Yazılıda bu yüz sorunun tamamını soracağım. 51’ini yapan dersi geçecek.",
+          "startSeconds": 15.828,
+          "endSeconds": 20.818
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 414,
+      "endFrame": 633,
+      "startSeconds": 13.8,
+      "endSeconds": 21.1,
+      "durationSeconds": 7.300000000000001,
+      "imageSha256": "bcefff2aa22dc9f4743916223a09d5703943fd39f17eee96015d855dad8379cc",
+      "audioDurationSeconds": 7.344
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Buna rağmen öğrenciler tembellik yapıp soruların cevaplarına çalışmayıp sınıfta kalırsa suç öğretmenin mi?",
+      "chapter": "Soruları Önceden Verilen Sınav",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Buna rağmen öğrenciler tembellik yapıp soruların cevaplarına çalışmayıp sınıfta kalırsa suç öğretmenin mi?",
+          "startSeconds": 21.368,
+          "endSeconds": 28.128
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 633,
+      "endFrame": 852,
+      "startSeconds": 21.1,
+      "endSeconds": 28.4,
+      "durationSeconds": 7.299999999999997,
+      "imageSha256": "6d2f66790bdcb11553efe91f0cca2cc712669e743bb59cb30c5d98fe00222397",
+      "audioDurationSeconds": 7.344
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Aynen öyle de Allah da kullarını sınav yapıyor, sınavda soracağı soruları da cevaplarını da veriyor.",
+      "chapter": "Soruları Önceden Verilen Sınav",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Aynen öyle de Allah da kullarını sınav yapıyor, sınavda soracağı soruları da cevaplarını da veriyor.",
+          "startSeconds": 28.678,
+          "endSeconds": 35.292
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 852,
+      "endFrame": 1067,
+      "startSeconds": 28.4,
+      "endSeconds": 35.56666666666667,
+      "durationSeconds": 7.166666666666671,
+      "imageSha256": "887aaf2a09d0241353e6788c4bcffcdc1c34525d7df01dd053a5ee485c734187",
+      "audioDurationSeconds": 7.2
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı / Genç",
+      "text": "Buna rağmen kul nefis ve şeytanın yönlendirmesiyle; içinde soruların ve cevaplarının olduğu Allah’ın gönderdiği kitabı açıp okumayıp, Bana göre böyle doğru! diyerek soruları cevaplarsa, sınav sonucunu tahmin etmek zor olmasa gerektir.",
+      "chapter": "Soruları Önceden Verilen Sınav",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Buna rağmen kul nefis ve şeytanın yönlendirmesiyle; içinde soruların ve cevaplarının olduğu Allah’ın gönderdiği kitabı açıp okumayıp,",
+          "startSeconds": 35.842,
+          "endSeconds": 44.677
+        },
+        {
+          "speaker": "Genç",
+          "role": "kul",
+          "text": "Bana göre böyle doğru!",
+          "startSeconds": 44.957,
+          "endSeconds": 46.369
+        },
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "diyerek soruları cevaplarsa, sınav sonucunu tahmin etmek zor olmasa gerektir.",
+          "startSeconds": 46.649,
+          "endSeconds": 51.525
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1067,
+      "endFrame": 1554,
+      "startSeconds": 35.56666666666667,
+      "endSeconds": 51.8,
+      "durationSeconds": 16.233333333333327,
+      "imageSha256": "eb0de12c52abad65526e6925ef33ebe7751c595caec2c539340d1ccad59152f3",
+      "audioDurationSeconds": 16.272
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Dolayısıyla kul sınavı kazanmak istiyorsa, Allah’ın istediği şekilde sorulara cevap vermek, davranışlar sergilemek zorundadır.",
+      "chapter": "Soruları Önceden Verilen Sınav",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Dolayısıyla kul sınavı kazanmak istiyorsa, Allah’ın istediği şekilde sorulara cevap vermek, davranışlar sergilemek zorundadır.",
+          "startSeconds": 52.075,
+          "endSeconds": 59.8
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1554,
+      "endFrame": 1802,
+      "startSeconds": 51.8,
+      "endSeconds": 60.06666666666667,
+      "durationSeconds": 8.266666666666673,
+      "imageSha256": "04baab749d58254bd8592122ed5ab15e2fed2f00a50ef45ca50608c8eb3cc218",
+      "audioDurationSeconds": 8.304
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "Yani kul, kendi kafasına, heva ve hevesine göre değil, Allah’ın istediği şekilde Müslüman olmak zorundadır.",
+      "chapter": "Soruları Önceden Verilen Sınav",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Yani kul, kendi kafasına, heva ve hevesine göre değil, Allah’ın istediği şekilde Müslüman olmak zorundadır.",
+          "startSeconds": 60.35,
+          "endSeconds": 67.241
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 1802,
+      "endFrame": 2071,
+      "startSeconds": 60.06666666666667,
+      "endSeconds": 69.03333333333333,
+      "durationSeconds": 8.966666666666661,
+      "imageSha256": "6c8d3102d688e06deeb4ab5e63ca13a6f397fc2ee2b283ac5508d6a8754dc4eb",
+      "audioDurationSeconds": 9.0
+    }
+  ]
+}

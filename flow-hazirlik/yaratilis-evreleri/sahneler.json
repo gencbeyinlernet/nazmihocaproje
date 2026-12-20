@@ -1,0 +1,349 @@
+{
+  "id": "yaratilis-evreleri",
+  "title": "Kur'an ve Bilim: Yaratılış Evreleri",
+  "order": 52,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; bölüm başlığı ilk sahnede okunur, ayet künyeleri okunmaz. Dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "55debf0e6b3ac587f4bfbcf51ca22e604c2edce94b492adf1424637c3fd40783",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "yaratilis-evreleri-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 5231,
+  "durationSeconds": 174.36666666666667,
+  "masterAudioSha256": "3e43b634543dcc0347ea6aa74af42a8e7c09a7ae3ab56e60dfcc5b01c0264062",
+  "videoSha256": "92e9c170189c1e971588a2ba4e3733778eb2e957c258518364bb0241e4611b8a",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Kur'an’ın insanın yaratılış evrelerinden bahsetmesi; Kur’an’ın Allah kelamı olduğunun delillerindendir.",
+      "chapter": "Kur'an ve Bilim: Yaratılış Evreleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kur'an’ın insanın yaratılış evrelerinden bahsetmesi; Kur’an’ın Allah kelamı olduğunun delillerindendir.",
+          "startSeconds": 0.4,
+          "endSeconds": 7.124
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 222,
+      "startSeconds": 0.0,
+      "endSeconds": 7.4,
+      "durationSeconds": 7.4,
+      "imageSha256": "26621d0f42f5921033b87e0fcacf61b6c920d11fdf0d141d025ee1d6a526179f",
+      "audioDurationSeconds": 7.44
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Kur'an-ı Kerim, insanın yaratılış evrelerinden bahseder. Bunu ana hatlarıyla ikiye ayırmak mümkündür. Bunlardan birincisi; ilk insan Hz. Âdem (as)'ın yaratılmasıdır. İkincisi ise diğer insanların yaratılmasıdır.",
+      "chapter": "Kur'an ve Bilim: Yaratılış Evreleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kur'an-ı Kerim, insanın yaratılış evrelerinden bahseder. Bunu ana hatlarıyla ikiye ayırmak mümkündür. Bunlardan birincisi; ilk insan Hz. Âdem (as)'ın yaratılmasıdır. İkincisi ise diğer insanların yaratılmasıdır.",
+          "startSeconds": 7.674,
+          "endSeconds": 23.152
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 222,
+      "endFrame": 703,
+      "startSeconds": 7.4,
+      "endSeconds": 23.433333333333334,
+      "durationSeconds": 16.03333333333333,
+      "imageSha256": "887aaf2a09d0241353e6788c4bcffcdc1c34525d7df01dd053a5ee485c734187",
+      "audioDurationSeconds": 16.08
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Bu farklı yaratılışlara bazen ayrı ayrı ayetlerde bazen de aynı ayette dikkat çekilir. Mü'minun suresinde; \"Andolsun biz insanı çamurdan (süzülmüş) bir hülasadan yarattık. Sonra onu (Hz. Âdem'in nesli olan) insanı sarp ve metin bir karargahta (rahimde) bir nutfe (zigot) yaptık.",
+      "chapter": "Kur'an ve Bilim: Yaratılış Evreleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu farklı yaratılışlara bazen ayrı ayrı ayetlerde bazen de aynı ayette dikkat çekilir. Mü'minun suresinde; \"Andolsun biz insanı çamurdan (süzülmüş) bir hülasadan yarattık. Sonra onu (Hz. Âdem'in nesli olan) insanı sarp ve metin bir karargahta (rahimde) bir nutfe (zigot) yaptık.",
+          "startSeconds": 23.702,
+          "endSeconds": 46.057
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 703,
+      "endFrame": 1390,
+      "startSeconds": 23.433333333333334,
+      "endSeconds": 46.333333333333336,
+      "durationSeconds": 22.900000000000002,
+      "imageSha256": "a27e226b235e920b2a79daca8cb54e4c7b128098e36f0103c12a60b8c3bdf349",
+      "audioDurationSeconds": 22.944
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Sonra o nutfeyi alaka (yapışan şey) hâline getirdik, derken o alakayı mudga (bir çiğnem et) yaptık, o bir çiğnem eti kemik(lere) çevirdik (ve) o kemiklere de et (kaslar) giydirdik.",
+      "chapter": "Kur'an ve Bilim: Yaratılış Evreleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Sonra o nutfeyi alaka (yapışan şey) hâline getirdik, derken o alakayı mudga (bir çiğnem et) yaptık, o bir çiğnem eti kemik(lere) çevirdik (ve) o kemiklere de et (kaslar) giydirdik.",
+          "startSeconds": 46.607,
+          "endSeconds": 61.52
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 1390,
+      "endFrame": 1854,
+      "startSeconds": 46.333333333333336,
+      "endSeconds": 61.8,
+      "durationSeconds": 15.466666666666661,
+      "imageSha256": "4d1780955e0e8ebe92b0dd4c6628674a67f1be9b692ad765025bafb6148f6f41",
+      "audioDurationSeconds": 15.504
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Sonra onu başka yaratılışla inşa ettik (can verdik, konuşma verdik)(...)\".",
+      "chapter": "Kur'an ve Bilim: Yaratılış Evreleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Sonra onu başka yaratılışla inşa ettik (can verdik, konuşma verdik)(...)\".",
+          "startSeconds": 62.07,
+          "endSeconds": 67.394
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 1854,
+      "endFrame": 2030,
+      "startSeconds": 61.8,
+      "endSeconds": 67.66666666666667,
+      "durationSeconds": 5.866666666666674,
+      "imageSha256": "aa47dad5ea5d19683548c3bb28dc7851a7259499d02171dca158db79ac9387f5",
+      "audioDurationSeconds": 5.904
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Görüldüğü gibi 1400 yıl önce insanların at, deve sırtında gezdiği, elektriğin, petrolün, hiçbir teknolojik aracın henüz icad edilmediği bir dönemde Kur’an, insanın anne karnındaki yaratılış evrelerini anlatmaktadır.",
+      "chapter": "Kur'an ve Bilim: Yaratılış Evreleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Görüldüğü gibi 1400 yıl önce insanların at, deve sırtında gezdiği, elektriğin, petrolün, hiçbir teknolojik aracın henüz icad edilmediği bir dönemde Kur’an, insanın anne karnındaki yaratılış evrelerini anlatmaktadır.",
+          "startSeconds": 67.944,
+          "endSeconds": 82.736
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 2030,
+      "endFrame": 2490,
+      "startSeconds": 67.66666666666667,
+      "endSeconds": 83.0,
+      "durationSeconds": 15.333333333333329,
+      "imageSha256": "a369674e93ba8f58475c42e603fe461bc14e39f31a070fc4a754966991594637",
+      "audioDurationSeconds": 15.36
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Oysa Almanya’nın Vürzburg Üniversitesinde profesörlük yapan “Conrad Roentgen” 1895 yılında X ışınlarını(Röntgen Işınlarını) keşfetti.",
+      "chapter": "Kur'an ve Bilim: Yaratılış Evreleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Oysa Almanya’nın Vürzburg Üniversitesinde profesörlük yapan “Conrad Roentgen” 1895 yılında X ışınlarını(Röntgen Işınlarını) keşfetti.",
+          "startSeconds": 83.286,
+          "endSeconds": 93.736
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 2490,
+      "endFrame": 2820,
+      "startSeconds": 83.0,
+      "endSeconds": 94.0,
+      "durationSeconds": 11.0,
+      "imageSha256": "13af3e2b862ad2b361848573383d0f02dc20b89c216a0c99b06180ed2741ed2d",
+      "audioDurationSeconds": 11.04
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "Bilim insanları bu keşfin akabinde icad ettikleri tıbbi görüntüleme cihazları ile insanın anne karnındaki oluşum evrelerini gözlemleyebildi. Hatta Toronto üniversitesi anatomi ve hücre biyolojisi profesörü Prof. Dr. Keith L.",
+      "chapter": "Kur'an ve Bilim: Yaratılış Evreleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bilim insanları bu keşfin akabinde icad ettikleri tıbbi görüntüleme cihazları ile insanın anne karnındaki oluşum evrelerini gözlemleyebildi. Hatta Toronto üniversitesi anatomi ve hücre biyolojisi profesörü Prof. Dr. Keith L.",
+          "startSeconds": 94.286,
+          "endSeconds": 109.381
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 2820,
+      "endFrame": 3290,
+      "startSeconds": 94.0,
+      "endSeconds": 109.66666666666667,
+      "durationSeconds": 15.666666666666671,
+      "imageSha256": "64e965c03fd3c6bdcb84d8ac90a8d41c8aa33ff19e450b30796aaa04e57bcfa7",
+      "audioDurationSeconds": 15.696
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "Moore Kuran’da “bir çiğnemlik et” diye bahsedilen dönem hakkında şunları söylemektedir: “Söz konusu ayetlerin ne demek istediğini, bu dönemdeki embriyoyu incelediğimiz zaman hayretle öğrendik.",
+      "chapter": "Kur'an ve Bilim: Yaratılış Evreleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Moore Kuran’da “bir çiğnemlik et” diye bahsedilen dönem hakkında şunları söylemektedir: “Söz konusu ayetlerin ne demek istediğini, bu dönemdeki embriyoyu incelediğimiz zaman hayretle öğrendik.",
+          "startSeconds": 109.931,
+          "endSeconds": 122.068
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 3290,
+      "endFrame": 3670,
+      "startSeconds": 109.66666666666667,
+      "endSeconds": 122.33333333333333,
+      "durationSeconds": 12.666666666666657,
+      "imageSha256": "d4080b420251cd5b7796ba5dfcfa43e4755efee19e65dd03f58459c35ebabee2",
+      "audioDurationSeconds": 12.696
+    },
+    {
+      "number": 10,
+      "speaker": "Anlatıcı",
+      "text": "Çünkü embriyo 28 günlükken üzerinde tesbihimsi bir yapı meydana geliyor ve bunlar görünüş olarak aynı diş izlerine benziyordu.",
+      "chapter": "Kur'an ve Bilim: Yaratılış Evreleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Çünkü embriyo 28 günlükken üzerinde tesbihimsi bir yapı meydana geliyor ve bunlar görünüş olarak aynı diş izlerine benziyordu.",
+          "startSeconds": 122.618,
+          "endSeconds": 131.573
+        }
+      ],
+      "sourceImage": "10.jpg",
+      "imageFile": "gorseller/10-gorsel.jpg",
+      "image": "gorseller/10-gorsel.jpg",
+      "audioFile": "sesler/10-sahne.mp3",
+      "speechTextFile": "10-seslendirme.txt",
+      "startFrame": 3670,
+      "endFrame": 3955,
+      "startSeconds": 122.33333333333333,
+      "endSeconds": 131.83333333333334,
+      "durationSeconds": 9.500000000000014,
+      "imageSha256": "d1a358272825ee8e9467a021be1144124214830ec516dbbc8c9c5dd1c69d309a",
+      "audioDurationSeconds": 9.528
+    },
+    {
+      "number": 11,
+      "speaker": "Anlatıcı",
+      "text": "Bu dönemdeki embriyonun plastikten bir modelini yaptık ve onu çiğneyerek üzerinde diş izlerimizi bıraktık.",
+      "chapter": "Kur'an ve Bilim: Yaratılış Evreleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu dönemdeki embriyonun plastikten bir modelini yaptık ve onu çiğneyerek üzerinde diş izlerimizi bıraktık.",
+          "startSeconds": 132.123,
+          "endSeconds": 138.686
+        }
+      ],
+      "sourceImage": "11.jpg",
+      "imageFile": "gorseller/11-gorsel.jpg",
+      "image": "gorseller/11-gorsel.jpg",
+      "audioFile": "sesler/11-sahne.mp3",
+      "speechTextFile": "11-seslendirme.txt",
+      "startFrame": 3955,
+      "endFrame": 4169,
+      "startSeconds": 131.83333333333334,
+      "endSeconds": 138.96666666666667,
+      "durationSeconds": 7.133333333333326,
+      "imageSha256": "43817bf40e404bfefe4dc09262b9d79015adfad3b659997d60d861663045960a",
+      "audioDurationSeconds": 7.176
+    },
+    {
+      "number": 12,
+      "speaker": "Anlatıcı",
+      "text": "Ortaya çıkan manzara incelediğimiz aşamadaki embriyoya olağanüstü derecede benziyor ve Kuran’ın insan embriyosundan neden bir çiğnemlik et olarak bahsettiğini çok güzel açıklıyordu.”( İnsan Keith Moore’un yaptığı plastikten embriyo modeli (Ortada) Isırılmış bir sakız(Sağda) Kur’an’ın 1400 yıl önce insanın anne karnındaki yaratılış evrelerini anlatması; Kur’an’ın Allah kelamı olduğunun ve Hz. Muhammed’in (s.a.v) Allah’ın peygamberi olduğunun delillerindendir.",
+      "chapter": "Kur'an ve Bilim: Yaratılış Evreleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ortaya çıkan manzara incelediğimiz aşamadaki embriyoya olağanüstü derecede benziyor ve Kuran’ın insan embriyosundan neden bir çiğnemlik et olarak bahsettiğini çok güzel açıklıyordu.”( İnsan Keith Moore’un yaptığı plastikten embriyo modeli (Ortada) Isırılmış bir sakız(Sağda) Kur’an’ın 1400 yıl önce insanın anne karnındaki yaratılış evrelerini anlatması; Kur’an’ın Allah kelamı olduğunun ve Hz. Muhammed’in (s.a.v) Allah’ın peygamberi olduğunun delillerindendir.",
+          "startSeconds": 139.236,
+          "endSeconds": 172.563
+        }
+      ],
+      "sourceImage": "12.jpg",
+      "imageFile": "gorseller/12-gorsel.jpg",
+      "image": "gorseller/12-gorsel.jpg",
+      "audioFile": "sesler/12-sahne.mp3",
+      "speechTextFile": "12-seslendirme.txt",
+      "startFrame": 4169,
+      "endFrame": 5231,
+      "startSeconds": 138.96666666666667,
+      "endSeconds": 174.36666666666667,
+      "durationSeconds": 35.400000000000006,
+      "imageSha256": "4da441c6cebf293b004266206c72f638e176614d348bd833a6b4a29d1eeca987",
+      "audioDurationSeconds": 35.424
+    }
+  ]
+}

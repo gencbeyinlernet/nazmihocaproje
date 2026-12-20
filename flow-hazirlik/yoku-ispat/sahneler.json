@@ -1,0 +1,268 @@
+{
+  "id": "yoku-ispat",
+  "title": "Yoku İspat Zor, Varı İspat Kolay",
+  "order": 29,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "0a057b73b5d0296e918dd86834673656e912e8a94d07b6c913a0b7fb4ebea8ec",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "yoku-ispat-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 2171,
+  "durationSeconds": 72.36666666666666,
+  "masterAudioSha256": "3179c96a186b2a489e1ef0b70ab95bac34538901a9e4ba88f5d73bcad2ff7417",
+  "videoSha256": "3555f2f9b67349c647b466ec93ed6d9f53c1cec2090a26c3a7b55cb2c7511f62",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Yoku ispat zor, varı ispat kolaydır.",
+      "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Yoku ispat zor, varı ispat kolaydır.",
+          "startSeconds": 0.4,
+          "endSeconds": 3.254
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 106,
+      "startSeconds": 0.0,
+      "endSeconds": 3.533333333333333,
+      "durationSeconds": 3.533333333333333,
+      "imageSha256": "3ef3f29b26c1a39032cfbb1681a3a078f7234baf4ace3ef1050a5477b495ab6f",
+      "audioDurationSeconds": 3.576
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Reşat Altını. Bir evde reşat altınının yokluğunu ispat etmek için evin her tarafı;",
+      "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Reşat Altını. Bir evde reşat altınının yokluğunu ispat etmek için evin her tarafı;",
+          "startSeconds": 3.804,
+          "endSeconds": 9.886
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 106,
+      "endFrame": 305,
+      "startSeconds": 3.533333333333333,
+      "endSeconds": 10.166666666666666,
+      "durationSeconds": 6.633333333333333,
+      "imageSha256": "df72118d0911c460316bb771b4607bbd4975b1355eadce9241a9df5241f31234",
+      "audioDurationSeconds": 6.672
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "halıların altı, çekmeceler, yatakların, yorganların içi vs. göstermek gerekir ki reşat altınının yokluğu ispat edilebilinsin.",
+      "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "halıların altı, çekmeceler, yatakların, yorganların içi vs. göstermek gerekir ki reşat altınının yokluğu ispat edilebilinsin.",
+          "startSeconds": 10.436,
+          "endSeconds": 19.908
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 305,
+      "endFrame": 605,
+      "startSeconds": 10.166666666666666,
+      "endSeconds": 20.166666666666668,
+      "durationSeconds": 10.000000000000002,
+      "imageSha256": "66a4d21d9ca55db6336c96e59913a95a7a4c5be67dd8f19d68d0c142a6a797c6",
+      "audioDurationSeconds": 10.032
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "O evde reşat altınının varlığını ispat ise çok kolay reşat altınını bulunduğu yerden çıkarır gösterirsiniz, yeterli olur.",
+      "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "O evde reşat altınının varlığını ispat ise çok kolay reşat altınını bulunduğu yerden çıkarır gösterirsiniz, yeterli olur.",
+          "startSeconds": 20.458,
+          "endSeconds": 28.353
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 605,
+      "endFrame": 859,
+      "startSeconds": 20.166666666666668,
+      "endSeconds": 28.633333333333333,
+      "durationSeconds": 8.466666666666665,
+      "imageSha256": "7c730392ba93255d67dd3f9e68332fefc2123da05ce559939a31dc55e41a2ce5",
+      "audioDurationSeconds": 8.496
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Acaba Allah’ı, cennet ve cehennemi inkâr edenler bu kadar geniş kâinatı aradılar, Allah’ı, cennet ve cehennemi bulamadılar da mı inkâr etmektedirler.",
+      "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Acaba Allah’ı, cennet ve cehennemi inkâr edenler bu kadar geniş kâinatı aradılar, Allah’ı, cennet ve cehennemi bulamadılar da mı inkâr etmektedirler.",
+          "startSeconds": 28.903,
+          "endSeconds": 38.893
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 859,
+      "endFrame": 1175,
+      "startSeconds": 28.633333333333333,
+      "endSeconds": 39.166666666666664,
+      "durationSeconds": 10.533333333333331,
+      "imageSha256": "a55075a0de13541a3f164a5725ee6591c91bd88406e24bdedaf1308e0fb2b764",
+      "audioDurationSeconds": 10.56
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Evet bir iğne dahi ustasız olamaz, bir sanatkârı, bir yapanı var.",
+      "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Evet bir iğne dahi ustasız olamaz, bir sanatkârı, bir yapanı var.",
+          "startSeconds": 39.443,
+          "endSeconds": 44.575
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1175,
+      "endFrame": 1345,
+      "startSeconds": 39.166666666666664,
+      "endSeconds": 44.833333333333336,
+      "durationSeconds": 5.666666666666671,
+      "imageSha256": "598591dceaf8edf058a6dc8f0cdc55f3d348dd869da23e7f26a3dd3c1d4559eb",
+      "audioDurationSeconds": 5.712
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Böyle geniş mükemmel bir kâinatta, Güneş’teki, yıldızlardaki, Dünya’daki, galaksilerdeki mükemmel nizam;",
+      "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Böyle geniş mükemmel bir kâinatta, Güneş’teki, yıldızlardaki, Dünya’daki, galaksilerdeki mükemmel nizam;",
+          "startSeconds": 45.125,
+          "endSeconds": 53.325
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1345,
+      "endFrame": 1608,
+      "startSeconds": 44.833333333333336,
+      "endSeconds": 53.6,
+      "durationSeconds": 8.766666666666666,
+      "imageSha256": "1ba526a2d810f0e2832a75094e8bd14926d5792f8b4c60095ad1243450c0b6d9",
+      "audioDurationSeconds": 8.808
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "bitkilerdeki, hayvanlardaki, insanlardaki mükemmel sanat, mükemmel bir sanatkâra, sonsuz bir güç, kuvvet, kudret sahibine Allah’a işaret ediyor.",
+      "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "bitkilerdeki, hayvanlardaki, insanlardaki mükemmel sanat, mükemmel bir sanatkâra, sonsuz bir güç, kuvvet, kudret sahibine Allah’a işaret ediyor.",
+          "startSeconds": 53.875,
+          "endSeconds": 65.145
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 1608,
+      "endFrame": 1963,
+      "startSeconds": 53.6,
+      "endSeconds": 65.43333333333334,
+      "durationSeconds": 11.833333333333336,
+      "imageSha256": "78b6ee8c489e83c000e4b0f9b3384f7d376b51162833e8fbe25608a0a0132ccf",
+      "audioDurationSeconds": 11.88
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "Peki, her şeyi Allah yarattı, (haşa) Allah’ı kim yarattı?",
+      "chapter": "Yoku İspat Zor, Varı İspat Kolay",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Peki, her şeyi Allah yarattı, (haşa) Allah’ı kim yarattı?",
+          "startSeconds": 65.695,
+          "endSeconds": 70.575
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 1963,
+      "endFrame": 2171,
+      "startSeconds": 65.43333333333334,
+      "endSeconds": 72.36666666666666,
+      "durationSeconds": 6.933333333333323,
+      "imageSha256": "5086a3f40098489ff127d4a5ae77acdf2ab783a953399bd1d4c0293a58abcab5",
+      "audioDurationSeconds": 6.96
+    }
+  ]
+}

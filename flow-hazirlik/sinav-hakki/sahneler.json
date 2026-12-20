@@ -1,0 +1,846 @@
+{
+  "id": "sinav-hakki",
+  "title": "İnsan Sınav İçin Yaratıldı",
+  "order": 13,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir. Konuşmada okunmayan ayet künyeleri: Hac 22/4, Nahl 16/63; bölüm numarası \"1.3.1.\" okunmadı.",
+  "message": "",
+  "sourceSha256": "67f7d508b1461ff3d6049a2e65637d86b92b8ec6aca590aad46e71a41e760d23",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ],
+    "Fısıltı": [
+      "Charlie"
+    ],
+    "Aldanan insan": [
+      "Will"
+    ],
+    "Öğrenci": [
+      "Liam"
+    ],
+    "Öğretmen": [
+      "Daniel"
+    ],
+    "Sığınan kişi": [
+      "Will"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "sinav-hakki-diyalog.mp4",
+  "fps": 30,
+  "frameCount": 9467,
+  "durationSeconds": 315.56666666666666,
+  "masterAudioSha256": "86244ef5948684201a1b7345515eab1a4283ca321982026843974efe31c360a1",
+  "videoSha256": "dab771023a7b7a57ca8bcca5c2f7f7f08622602d80dcc2c92defc0e342cd7010",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Bütün insanların girdiği, bir defaya mahsus, tekrarı, bütünlemesi, ne zaman biteceği belli olmayan, % 100 kazanmamız gerekli olan bir sınav;",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bütün insanların girdiği, bir defaya mahsus, tekrarı, bütünlemesi, ne zaman biteceği belli olmayan, % 100 kazanmamız gerekli olan bir sınav;",
+          "startSeconds": 0.4,
+          "endSeconds": 10.638
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 327,
+      "startSeconds": 0.0,
+      "endSeconds": 10.9,
+      "durationSeconds": 10.9,
+      "imageSha256": "4c2ba3fb62bf86855a2ba5895b492856b9e7e44ca6da6f6518031bb5cbece791",
+      "audioDurationSeconds": 10.944
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Kazandığımızda cenneti kazandıracak, cehennemden kurtaracak; kaybettiğimizde cenneti kaybettirecek, cehennemi kazandıracak sınav elbette en büyük sınavdır.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kazandığımızda cenneti kazandıracak, cehennemden kurtaracak; kaybettiğimizde cenneti kaybettirecek, cehennemi kazandıracak sınav elbette en büyük sınavdır.",
+          "startSeconds": 11.188,
+          "endSeconds": 22.034
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 327,
+      "endFrame": 669,
+      "startSeconds": 10.9,
+      "endSeconds": 22.3,
+      "durationSeconds": 11.4,
+      "imageSha256": "d8d902d7520a1a22d324240a7f97ac9d2f32ed9be1a607ebac0e17695b41b6f2",
+      "audioDurationSeconds": 11.424
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Cenab-ı Hak Kur’an-ı Kerimi’nin İnsân Suresi’nin 2. ayetinde: Hakikatte biz insanı katışık bir nutfeden yarattık; imtihan edelim diye onu işitir ve görür kıldık. buyuruyor.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Cenab-ı Hak Kur’an-ı Kerimi’nin İnsân Suresi’nin 2. ayetinde:",
+          "startSeconds": 22.584,
+          "endSeconds": 26.839
+        },
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hakikatte biz insanı katışık bir nutfeden yarattık; imtihan edelim diye onu işitir ve görür kıldık.",
+          "startSeconds": 27.119,
+          "endSeconds": 34.461
+        },
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "buyuruyor.",
+          "startSeconds": 34.741,
+          "endSeconds": 35.459
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 669,
+      "endFrame": 1072,
+      "startSeconds": 22.3,
+      "endSeconds": 35.733333333333334,
+      "durationSeconds": 13.433333333333334,
+      "imageSha256": "887aaf2a09d0241353e6788c4bcffcdc1c34525d7df01dd053a5ee485c734187",
+      "audioDurationSeconds": 13.464
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Görüldüğü gibi ayette açık ve sarih olarak Allah insanları imtihan için yarattığını kitabında belirtiyor:",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Görüldüğü gibi ayette açık ve sarih olarak Allah insanları imtihan için yarattığını kitabında belirtiyor:",
+          "startSeconds": 36.009,
+          "endSeconds": 43.14
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 1072,
+      "endFrame": 1302,
+      "startSeconds": 35.733333333333334,
+      "endSeconds": 43.4,
+      "durationSeconds": 7.666666666666664,
+      "imageSha256": "add412c736e6ae714765bd50c7829ad293208920acd79cd91e84a9ad02b663b0",
+      "audioDurationSeconds": 7.704
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı / Fısıltı",
+      "text": "Şeytan insanın kulağına fısıldıyor: İmtihan olmak isteme.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Şeytan insanın kulağına fısıldıyor:",
+          "startSeconds": 43.69,
+          "endSeconds": 46.074
+        },
+        {
+          "speaker": "Fısıltı",
+          "role": "fisilti",
+          "text": "İmtihan olmak isteme.",
+          "startSeconds": 46.354,
+          "endSeconds": 47.552
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 1302,
+      "endFrame": 1435,
+      "startSeconds": 43.4,
+      "endSeconds": 47.833333333333336,
+      "durationSeconds": 4.433333333333337,
+      "imageSha256": "3ef3f29b26c1a39032cfbb1681a3a078f7234baf4ace3ef1050a5477b495ab6f",
+      "audioDurationSeconds": 4.464
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı / Aldanan insan",
+      "text": "Şeytana aldanan insan da: Ben imtihan olmak istemiyordum. der.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Şeytana aldanan insan da:",
+          "startSeconds": 48.102,
+          "endSeconds": 49.768
+        },
+        {
+          "speaker": "Aldanan insan",
+          "role": "insan",
+          "text": "Ben imtihan olmak istemiyordum.",
+          "startSeconds": 50.048,
+          "endSeconds": 51.809
+        },
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "der.",
+          "startSeconds": 52.089,
+          "endSeconds": 52.617
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1435,
+      "endFrame": 1587,
+      "startSeconds": 47.833333333333336,
+      "endSeconds": 52.9,
+      "durationSeconds": 5.066666666666663,
+      "imageSha256": "6d2f66790bdcb11553efe91f0cca2cc712669e743bb59cb30c5d98fe00222397",
+      "audioDurationSeconds": 5.112
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "“Ben imtihan olmak istemiyorum.” cümlesini değerlendirmeden önce şeytanla ilgili şu ayetleri gözden geçirelim;",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "“Ben imtihan olmak istemiyorum.” cümlesini değerlendirmeden önce şeytanla ilgili şu ayetleri gözden geçirelim;",
+          "startSeconds": 53.167,
+          "endSeconds": 59.726
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1587,
+      "endFrame": 1800,
+      "startSeconds": 52.9,
+      "endSeconds": 60.0,
+      "durationSeconds": 7.100000000000001,
+      "imageSha256": "5086a3f40098489ff127d4a5ae77acdf2ab783a953399bd1d4c0293a58abcab5",
+      "audioDurationSeconds": 7.128
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "Şeytan hakkında, “Her kim onu dost edinirse, mutlaka o kimseyi saptırır ve onu cehennem azabına sürükler.” diye yazılmıştır.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Şeytan hakkında, “Her kim onu dost edinirse, mutlaka o kimseyi saptırır ve onu cehennem azabına sürükler.” diye yazılmıştır.",
+          "startSeconds": 60.276,
+          "endSeconds": 69.163
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 1800,
+      "endFrame": 2083,
+      "startSeconds": 60.0,
+      "endSeconds": 69.43333333333334,
+      "durationSeconds": 9.433333333333337,
+      "imageSha256": "13af3e2b862ad2b361848573383d0f02dc20b89c216a0c99b06180ed2741ed2d",
+      "audioDurationSeconds": 9.48
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "Allah’a andolsun, senden önceki çeşitli topluluklara da mutlaka elçiler göndermiştik; fakat şeytan onlara yaptıklarını allayıp pulladı. Bugün de şeytan öylelerinin velisidir(dostudur). Onlar için dehşetli bir azap vardır.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Allah’a andolsun, senden önceki çeşitli topluluklara da mutlaka elçiler göndermiştik; fakat şeytan onlara yaptıklarını allayıp pulladı. Bugün de şeytan öylelerinin velisidir(dostudur). Onlar için dehşetli bir azap vardır.",
+          "startSeconds": 69.713,
+          "endSeconds": 85.445
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 2083,
+      "endFrame": 2572,
+      "startSeconds": 69.43333333333334,
+      "endSeconds": 85.73333333333333,
+      "durationSeconds": 16.299999999999997,
+      "imageSha256": "09bd15d8b05094ad30a59d760435901fc42fff2b0d3f143cbe7268481e589abb",
+      "audioDurationSeconds": 16.344
+    },
+    {
+      "number": 10,
+      "speaker": "Anlatıcı",
+      "text": "İnsanların sınav olmama hakkı var mıdır?",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İnsanların sınav olmama hakkı var mıdır?",
+          "startSeconds": 85.995,
+          "endSeconds": 88.42
+        }
+      ],
+      "sourceImage": "10.jpg",
+      "imageFile": "gorseller/10-gorsel.jpg",
+      "image": "gorseller/10-gorsel.jpg",
+      "audioFile": "sesler/10-sahne.mp3",
+      "speechTextFile": "10-seslendirme.txt",
+      "startFrame": 2572,
+      "endFrame": 2661,
+      "startSeconds": 85.73333333333333,
+      "endSeconds": 88.7,
+      "durationSeconds": 2.9666666666666686,
+      "imageSha256": "ace14e044af7a166413fe95be25148646ed2e8eb0cba0fdf528f8b04bbb68ff5",
+      "audioDurationSeconds": 3.0
+    },
+    {
+      "number": 11,
+      "speaker": "Anlatıcı / Öğrenci / Öğretmen",
+      "text": "Okulda Ben sınav olmak istemiyorum. diyen bir öğrenciye; Öyleyse bu okula niye geldin, sınav olmak istemeyen birinin okulda işi yoktur; istediğin yere gidebilirsin. denir.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Okulda",
+          "startSeconds": 88.97,
+          "endSeconds": 89.659
+        },
+        {
+          "speaker": "Öğrenci",
+          "role": "ogrenci",
+          "text": "Ben sınav olmak istemiyorum.",
+          "startSeconds": 89.939,
+          "endSeconds": 91.833
+        },
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "diyen bir öğrenciye;",
+          "startSeconds": 92.113,
+          "endSeconds": 93.463
+        },
+        {
+          "speaker": "Öğretmen",
+          "role": "ogretmen",
+          "text": "Öyleyse bu okula niye geldin, sınav olmak istemeyen birinin okulda işi yoktur; istediğin yere gidebilirsin.",
+          "startSeconds": 93.743,
+          "endSeconds": 100.599
+        },
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "denir.",
+          "startSeconds": 100.879,
+          "endSeconds": 101.581
+        }
+      ],
+      "sourceImage": "11.jpg",
+      "imageFile": "gorseller/11-gorsel.jpg",
+      "image": "gorseller/11-gorsel.jpg",
+      "audioFile": "sesler/11-sahne.mp3",
+      "speechTextFile": "11-seslendirme.txt",
+      "startFrame": 2661,
+      "endFrame": 3056,
+      "startSeconds": 88.7,
+      "endSeconds": 101.86666666666666,
+      "durationSeconds": 13.166666666666657,
+      "imageSha256": "a80a30a4cc9a1433103f9e69df8c9a345d3d254fcb55e860d539ffe119e7dcd9",
+      "audioDurationSeconds": 13.2
+    },
+    {
+      "number": 12,
+      "speaker": "Anlatıcı",
+      "text": "Ülkemize iltica(sığınan) eden ve ülkemizin de sığınma hakkını kabul ettiği birisi; devletimizin kurallarına uymak zorundadır.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ülkemize iltica(sığınan) eden ve ülkemizin de sığınma hakkını kabul ettiği birisi; devletimizin kurallarına uymak zorundadır.",
+          "startSeconds": 102.131,
+          "endSeconds": 109.814
+        }
+      ],
+      "sourceImage": "12.jpg",
+      "imageFile": "gorseller/12-gorsel.jpg",
+      "image": "gorseller/12-gorsel.jpg",
+      "audioFile": "sesler/12-sahne.mp3",
+      "speechTextFile": "12-seslendirme.txt",
+      "startFrame": 3056,
+      "endFrame": 3303,
+      "startSeconds": 101.86666666666666,
+      "endSeconds": 110.1,
+      "durationSeconds": 8.233333333333334,
+      "imageSha256": "4b831ec7f883c2e8a39d032de4c0db4684bf1970dd2e8c6a30f46ee8b811817e",
+      "audioDurationSeconds": 8.28
+    },
+    {
+      "number": 13,
+      "speaker": "Anlatıcı / Sığınan kişi",
+      "text": "Şayet Ben devletinizin kurallarına uymam, hiçe sayarım. der, kurallara uymazsa; devletimiz o insanı hemen sınır dışı eder.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Şayet",
+          "startSeconds": 110.364,
+          "endSeconds": 111.057
+        },
+        {
+          "speaker": "Sığınan kişi",
+          "role": "siginan",
+          "text": "Ben devletinizin kurallarına uymam, hiçe sayarım.",
+          "startSeconds": 111.337,
+          "endSeconds": 114.289
+        },
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "der, kurallara uymazsa; devletimiz o insanı hemen sınır dışı eder.",
+          "startSeconds": 114.569,
+          "endSeconds": 119.611
+        }
+      ],
+      "sourceImage": "13.jpg",
+      "imageFile": "gorseller/13-gorsel.jpg",
+      "image": "gorseller/13-gorsel.jpg",
+      "audioFile": "sesler/13-sahne.mp3",
+      "speechTextFile": "13-seslendirme.txt",
+      "startFrame": 3303,
+      "endFrame": 3597,
+      "startSeconds": 110.1,
+      "endSeconds": 119.9,
+      "durationSeconds": 9.800000000000011,
+      "imageSha256": "4b2b53987f51455e2fb320432a97eb35f9e72f52f485b20c9e1b1dc736268e6e",
+      "audioDurationSeconds": 9.84
+    },
+    {
+      "number": 14,
+      "speaker": "Anlatıcı",
+      "text": "İmtihan için yaratılan Dünya Okulu’na, gitmek ister misin? sorusu sorulmadan dünyaya gönderilen insana; “Sınav olmak ister misin?” sorusu da sorulmayacak, sınır dışı da edilmeyecektir.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İmtihan için yaratılan Dünya Okulu’na, gitmek ister misin? sorusu sorulmadan dünyaya gönderilen insana; “Sınav olmak ister misin?” sorusu da sorulmayacak, sınır dışı da edilmeyecektir.",
+          "startSeconds": 120.161,
+          "endSeconds": 131.58
+        }
+      ],
+      "sourceImage": "14.jpg",
+      "imageFile": "gorseller/14-gorsel.jpg",
+      "image": "gorseller/14-gorsel.jpg",
+      "audioFile": "sesler/14-sahne.mp3",
+      "speechTextFile": "14-seslendirme.txt",
+      "startFrame": 3597,
+      "endFrame": 3956,
+      "startSeconds": 119.9,
+      "endSeconds": 131.86666666666667,
+      "durationSeconds": 11.966666666666669,
+      "imageSha256": "26621d0f42f5921033b87e0fcacf61b6c920d11fdf0d141d025ee1d6a526179f",
+      "audioDurationSeconds": 12.0
+    },
+    {
+      "number": 15,
+      "speaker": "Anlatıcı",
+      "text": "Çünkü başka dünya yoktur ki sınır dışı edilsin. Bu dünya okulunun sahibi o kimseyi sınav yapacaktır. Sınav olmama hakkı da yoktur.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Çünkü başka dünya yoktur ki sınır dışı edilsin. Bu dünya okulunun sahibi o kimseyi sınav yapacaktır. Sınav olmama hakkı da yoktur.",
+          "startSeconds": 132.13,
+          "endSeconds": 140.72
+        }
+      ],
+      "sourceImage": "15.jpg",
+      "imageFile": "gorseller/15-gorsel.jpg",
+      "image": "gorseller/15-gorsel.jpg",
+      "audioFile": "sesler/15-sahne.mp3",
+      "speechTextFile": "15-seslendirme.txt",
+      "startFrame": 3956,
+      "endFrame": 4230,
+      "startSeconds": 131.86666666666667,
+      "endSeconds": 141.0,
+      "durationSeconds": 9.133333333333326,
+      "imageSha256": "99d1a62354643ee3d47043c1713761838c3ea5da656095de1461d413f3ef4370",
+      "audioDurationSeconds": 9.168
+    },
+    {
+      "number": 16,
+      "speaker": "Anlatıcı",
+      "text": "Sınav soruları da Allah’ın emirleri ve yasaklarıdır. Allah emirlerini yerine getirip yasaklarından kaçan kullarının sınavı kazanacağını bildirmiştir.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Sınav soruları da Allah’ın emirleri ve yasaklarıdır. Allah emirlerini yerine getirip yasaklarından kaçan kullarının sınavı kazanacağını bildirmiştir.",
+          "startSeconds": 141.27,
+          "endSeconds": 150.822
+        }
+      ],
+      "sourceImage": "16.jpg",
+      "imageFile": "gorseller/16-gorsel.jpg",
+      "image": "gorseller/16-gorsel.jpg",
+      "audioFile": "sesler/16-sahne.mp3",
+      "speechTextFile": "16-seslendirme.txt",
+      "startFrame": 4230,
+      "endFrame": 4533,
+      "startSeconds": 141.0,
+      "endSeconds": 151.1,
+      "durationSeconds": 10.099999999999994,
+      "imageSha256": "744d7afe8991fc83739ec72ed9dde97a7ac5b976ca3838300a3b8622a2862fb0",
+      "audioDurationSeconds": 10.128
+    },
+    {
+      "number": 17,
+      "speaker": "Anlatıcı",
+      "text": "Allah; bu emirleri yapma veya yapmama, yasaklarından kaçınma veya kaçınmama özgürlüğü verdiği gibi sınav olmak istemiyorum deme özgürlüğünü hatta Allah’ı inkâr etme veya şirk(ortak) koşma özgürlüğünü de kullarına vermiştir.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Allah; bu emirleri yapma veya yapmama, yasaklarından kaçınma veya kaçınmama özgürlüğü verdiği gibi sınav olmak istemiyorum deme özgürlüğünü hatta Allah’ı inkâr etme veya şirk(ortak) koşma özgürlüğünü de kullarına vermiştir.",
+          "startSeconds": 151.372,
+          "endSeconds": 167.279
+        }
+      ],
+      "sourceImage": "17.jpg",
+      "imageFile": "gorseller/17-gorsel.jpg",
+      "image": "gorseller/17-gorsel.jpg",
+      "audioFile": "sesler/17-sahne.mp3",
+      "speechTextFile": "17-seslendirme.txt",
+      "startFrame": 4533,
+      "endFrame": 5027,
+      "startSeconds": 151.1,
+      "endSeconds": 167.56666666666666,
+      "durationSeconds": 16.46666666666667,
+      "imageSha256": "da83c66af30396a54538c65654fce5beb43f25eb5439723e0c5548c519d7f3ab",
+      "audioDurationSeconds": 16.512
+    },
+    {
+      "number": 18,
+      "speaker": "Anlatıcı",
+      "text": "Ancak; nasıl ki günah işleme özgürlüğü vermiş ama kullarının günah işlemesine rızası olmadığı gibi sınav olmak istemiyorum söylemine de, kendisinin inkâr edilmesine de, şirk koşulmasına da rızası yoktur. Bu hususlar da Allah’ın yasakları arasındadır.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ancak; nasıl ki günah işleme özgürlüğü vermiş ama kullarının günah işlemesine rızası olmadığı gibi sınav olmak istemiyorum söylemine de, kendisinin inkâr edilmesine de, şirk koşulmasına da rızası yoktur. Bu hususlar da Allah’ın yasakları arasındadır.",
+          "startSeconds": 167.829,
+          "endSeconds": 184.559
+        }
+      ],
+      "sourceImage": "18.jpg",
+      "imageFile": "gorseller/18-gorsel.jpg",
+      "image": "gorseller/18-gorsel.jpg",
+      "audioFile": "sesler/18-sahne.mp3",
+      "speechTextFile": "18-seslendirme.txt",
+      "startFrame": 5027,
+      "endFrame": 5545,
+      "startSeconds": 167.56666666666666,
+      "endSeconds": 184.83333333333334,
+      "durationSeconds": 17.26666666666668,
+      "imageSha256": "cecb5f597e6d210f09dec5a8ecec4c3ee6e9feffb2e901dd402a55d82cc7f364",
+      "audioDurationSeconds": 17.304
+    },
+    {
+      "number": 19,
+      "speaker": "Anlatıcı",
+      "text": "Ali isminde bir insan, mağazadan satın aldığı bir gömleği, isterse birisine hediye eder, isterse keser, isterse yakar, isterse satar, isterse çöpe atar. Kimse ona karışamaz çünkü gömleğin sahibi Ali’dir. Ali mülkünde istediği gibi tasarruf eder.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ali isminde bir insan, mağazadan satın aldığı bir gömleği, isterse birisine hediye eder, isterse keser, isterse yakar, isterse satar, isterse çöpe atar. Kimse ona karışamaz çünkü gömleğin sahibi Ali’dir. Ali mülkünde istediği gibi tasarruf eder.",
+          "startSeconds": 185.109,
+          "endSeconds": 202.572
+        }
+      ],
+      "sourceImage": "19.jpg",
+      "imageFile": "gorseller/19-gorsel.jpg",
+      "image": "gorseller/19-gorsel.jpg",
+      "audioFile": "sesler/19-sahne.mp3",
+      "speechTextFile": "19-seslendirme.txt",
+      "startFrame": 5545,
+      "endFrame": 6085,
+      "startSeconds": 184.83333333333334,
+      "endSeconds": 202.83333333333334,
+      "durationSeconds": 18.0,
+      "imageSha256": "46b9fd7da0ae2087861845e238d078ffdbbc71f1c9daffb60b0bd61058695cd4",
+      "audioDurationSeconds": 18.024
+    },
+    {
+      "number": 20,
+      "speaker": "Anlatıcı",
+      "text": "Gömleği yakmak, kesmek, satmak, çöpe atmak, hediye etmek Ali’nin hakkıdır. Kimse onu, gömleği yakmasından, kesmesinden, satmasından, çöpe atmasından, hediye etmesinden dolayı sorgulayamaz, sorgulama hakkı da yoktur. Çünkü gömleğin sahibi Ali’dir.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Gömleği yakmak, kesmek, satmak, çöpe atmak, hediye etmek Ali’nin hakkıdır. Kimse onu, gömleği yakmasından, kesmesinden, satmasından, çöpe atmasından, hediye etmesinden dolayı sorgulayamaz, sorgulama hakkı da yoktur. Çünkü gömleğin sahibi Ali’dir.",
+          "startSeconds": 203.122,
+          "endSeconds": 221.472
+        }
+      ],
+      "sourceImage": "20.jpg",
+      "imageFile": "gorseller/20-gorsel.jpg",
+      "image": "gorseller/20-gorsel.jpg",
+      "audioFile": "sesler/20-sahne.mp3",
+      "speechTextFile": "20-seslendirme.txt",
+      "startFrame": 6085,
+      "endFrame": 6652,
+      "startSeconds": 202.83333333333334,
+      "endSeconds": 221.73333333333332,
+      "durationSeconds": 18.899999999999977,
+      "imageSha256": "807e4bd7815b066d185897eef8780bd0f4c515318137d6fed60702d68040ccbb",
+      "audioDurationSeconds": 18.936
+    },
+    {
+      "number": 21,
+      "speaker": "Anlatıcı",
+      "text": "Veya Ali bir robot yapmış olsun. Ali robotu yaptığı gibi, robotu kırma, parçalama, yakma, yok etme hakkına sahiptir.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Veya Ali bir robot yapmış olsun. Ali robotu yaptığı gibi, robotu kırma, parçalama, yakma, yok etme hakkına sahiptir.",
+          "startSeconds": 222.022,
+          "endSeconds": 230.23
+        }
+      ],
+      "sourceImage": "21.jpg",
+      "imageFile": "gorseller/21-gorsel.jpg",
+      "image": "gorseller/21-gorsel.jpg",
+      "audioFile": "sesler/21-sahne.mp3",
+      "speechTextFile": "21-seslendirme.txt",
+      "startFrame": 6652,
+      "endFrame": 6915,
+      "startSeconds": 221.73333333333332,
+      "endSeconds": 230.5,
+      "durationSeconds": 8.76666666666668,
+      "imageSha256": "0aa1c4a6f8690ef76d2e6846ce24f945fc384992f62d70d09a75ada585af6da7",
+      "audioDurationSeconds": 8.808
+    },
+    {
+      "number": 22,
+      "speaker": "Anlatıcı",
+      "text": "Kimse Ali’ye robotu niçin kırdın, parçaladın, yaktın, yok ettin diye hesap sorma hakkına sahip değildir. Çünkü robotun sahibi Ali’dir. Robot Ali’nin mülküdür. Ali mülkünde istediği gibi tasarruf eder.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kimse Ali’ye robotu niçin kırdın, parçaladın, yaktın, yok ettin diye hesap sorma hakkına sahip değildir. Çünkü robotun sahibi Ali’dir. Robot Ali’nin mülküdür. Ali mülkünde istediği gibi tasarruf eder.",
+          "startSeconds": 230.78,
+          "endSeconds": 244.955
+        }
+      ],
+      "sourceImage": "22.jpg",
+      "imageFile": "gorseller/22-gorsel.jpg",
+      "image": "gorseller/22-gorsel.jpg",
+      "audioFile": "sesler/22-sahne.mp3",
+      "speechTextFile": "22-seslendirme.txt",
+      "startFrame": 6915,
+      "endFrame": 7357,
+      "startSeconds": 230.5,
+      "endSeconds": 245.23333333333332,
+      "durationSeconds": 14.73333333333332,
+      "imageSha256": "c1b36588372d83ccdd345bce2fe236ee8f7fa05c5640bd7723402e90ef771d69",
+      "audioDurationSeconds": 14.76
+    },
+    {
+      "number": 23,
+      "speaker": "Anlatıcı",
+      "text": "Aynen öyle de; İnsanlar, cinler, melekler bütün kâinat ve içindekiler Allah’ın mülküdür.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Aynen öyle de; İnsanlar, cinler, melekler bütün kâinat ve içindekiler Allah’ın mülküdür.",
+          "startSeconds": 245.505,
+          "endSeconds": 252.462
+        }
+      ],
+      "sourceImage": "23.jpg",
+      "imageFile": "gorseller/23-gorsel.jpg",
+      "image": "gorseller/23-gorsel.jpg",
+      "audioFile": "sesler/23-sahne.mp3",
+      "speechTextFile": "23-seslendirme.txt",
+      "startFrame": 7357,
+      "endFrame": 7582,
+      "startSeconds": 245.23333333333332,
+      "endSeconds": 252.73333333333332,
+      "durationSeconds": 7.5,
+      "imageSha256": "1ba526a2d810f0e2832a75094e8bd14926d5792f8b4c60095ad1243450c0b6d9",
+      "audioDurationSeconds": 7.536
+    },
+    {
+      "number": 24,
+      "speaker": "Anlatıcı",
+      "text": "Allah; bütün insanları, cinleri, melekleri, bütün kâinatı ve içindekileri yoktan var ettiği gibi yakma, yok etme, öldürme, sınav yapma hakkına da sahiptir.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Allah; bütün insanları, cinleri, melekleri, bütün kâinatı ve içindekileri yoktan var ettiği gibi yakma, yok etme, öldürme, sınav yapma hakkına da sahiptir.",
+          "startSeconds": 253.012,
+          "endSeconds": 265.196
+        }
+      ],
+      "sourceImage": "24.jpg",
+      "imageFile": "gorseller/24-gorsel.jpg",
+      "image": "gorseller/24-gorsel.jpg",
+      "audioFile": "sesler/24-sahne.mp3",
+      "speechTextFile": "24-seslendirme.txt",
+      "startFrame": 7582,
+      "endFrame": 7964,
+      "startSeconds": 252.73333333333332,
+      "endSeconds": 265.46666666666664,
+      "durationSeconds": 12.73333333333332,
+      "imageSha256": "fb0399335f73659388c50342ae182f03dfc3bc9e231d32818a25f0f7ae2b4a74",
+      "audioDurationSeconds": 12.768
+    },
+    {
+      "number": 25,
+      "speaker": "Anlatıcı",
+      "text": "İnsanları, cinleri, ömür boyu kötülük yapsa dahi cennete koyma, ömür boyu iyilik yapsa, alnını secdeden kaldırmasa dahi, cehenneme koymak Allah’ın hakkıdır. Kimse Allah’ı bu icraatlarından dolayı sorgulayamaz.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İnsanları, cinleri, ömür boyu kötülük yapsa dahi cennete koyma, ömür boyu iyilik yapsa, alnını secdeden kaldırmasa dahi, cehenneme koymak Allah’ın hakkıdır. Kimse Allah’ı bu icraatlarından dolayı sorgulayamaz.",
+          "startSeconds": 265.746,
+          "endSeconds": 281.032
+        }
+      ],
+      "sourceImage": "25.jpg",
+      "imageFile": "gorseller/25-gorsel.jpg",
+      "image": "gorseller/25-gorsel.jpg",
+      "audioFile": "sesler/25-sahne.mp3",
+      "speechTextFile": "25-seslendirme.txt",
+      "startFrame": 7964,
+      "endFrame": 8439,
+      "startSeconds": 265.46666666666664,
+      "endSeconds": 281.3,
+      "durationSeconds": 15.833333333333371,
+      "imageSha256": "b002bbfea6d5eecc563e105168c215035f01e50cd7268530c216dec927ac8c33",
+      "audioDurationSeconds": 15.864
+    },
+    {
+      "number": 26,
+      "speaker": "Anlatıcı",
+      "text": "Çünkü yoktan var eden yaratan, mülkün(insanların, cinlerin, meleklerin, bütün kâinat ve içindekilerin) sahibi Allah’tır. Hepsi, her şey Allah’ın mülküdür, mülk sahibi mülkünde istediği gibi tasarruf eder.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Çünkü yoktan var eden yaratan, mülkün(insanların, cinlerin, meleklerin, bütün kâinat ve içindekilerin) sahibi Allah’tır. Hepsi, her şey Allah’ın mülküdür, mülk sahibi mülkünde istediği gibi tasarruf eder.",
+          "startSeconds": 281.582,
+          "endSeconds": 297.167
+        }
+      ],
+      "sourceImage": "26.jpg",
+      "imageFile": "gorseller/26-gorsel.jpg",
+      "image": "gorseller/26-gorsel.jpg",
+      "audioFile": "sesler/26-sahne.mp3",
+      "speechTextFile": "26-seslendirme.txt",
+      "startFrame": 8439,
+      "endFrame": 8923,
+      "startSeconds": 281.3,
+      "endSeconds": 297.43333333333334,
+      "durationSeconds": 16.133333333333326,
+      "imageSha256": "a95440f1cb736d30d7fa45b951276360a0637f19bce3f9a689c37e12b6a36218",
+      "audioDurationSeconds": 16.176
+    },
+    {
+      "number": 27,
+      "speaker": "Anlatıcı",
+      "text": "Allah istediğini yakar, istediğini yok eder, istediğini imtihan eder (insanları ve cinleri imtihan ettiği gibi ); imtihan etmek istemediğini de imtihan etmez (melekler gibi), mülk sahibi mülkünde isteği gibi tasarruf eder.",
+      "chapter": "İnsan Sınav İçin Yaratıldı",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Allah istediğini yakar, istediğini yok eder, istediğini imtihan eder (insanları ve cinleri imtihan ettiği gibi ); imtihan etmek istemediğini de imtihan etmez (melekler gibi), mülk sahibi mülkünde isteği gibi tasarruf eder.",
+          "startSeconds": 297.717,
+          "endSeconds": 313.751
+        }
+      ],
+      "sourceImage": "27.jpg",
+      "imageFile": "gorseller/27-gorsel.jpg",
+      "image": "gorseller/27-gorsel.jpg",
+      "audioFile": "sesler/27-sahne.mp3",
+      "speechTextFile": "27-seslendirme.txt",
+      "startFrame": 8923,
+      "endFrame": 9467,
+      "startSeconds": 297.43333333333334,
+      "endSeconds": 315.56666666666666,
+      "durationSeconds": 18.133333333333326,
+      "imageSha256": "0a097c2a4de99f775c13e80d3a38318d5efa9658b2f884acfa1f138aa834c61a",
+      "audioDurationSeconds": 18.144
+    }
+  ]
+}

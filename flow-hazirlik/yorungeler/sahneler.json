@@ -1,0 +1,214 @@
+{
+  "id": "yorungeler",
+  "title": "Kur'an ve Bilim: Yörüngeler",
+  "order": 49,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; bölüm başlığı ilk sahnede okunur, ayet künyeleri okunmaz. Dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "23449b090f3776a54d6e9bb86c0ee5f9c9aabd925ac96816b7a2d488fdc559fe",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "yorungeler-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 3122,
+  "durationSeconds": 104.06666666666666,
+  "masterAudioSha256": "e79492038bb229c6bc1f0801da0144b72870194b43f66823e1640f1e4cccf58e",
+  "videoSha256": "8bb83913bcc91c2f869b4a812c00a2a3907f7ae8f8321871239fc0f050e22653",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Kur'an’ın Güneş, ay, gezegenlerin her birinin kendi yörüngesinde akıp gittiğinden bahsetmesi; Kur’an’ın Allah kelamı olduğunun delillerindendir.",
+      "chapter": "Kur'an ve Bilim: Yörüngeler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kur'an’ın Güneş, ay, gezegenlerin her birinin kendi yörüngesinde akıp gittiğinden bahsetmesi; Kur’an’ın Allah kelamı olduğunun delillerindendir.",
+          "startSeconds": 0.4,
+          "endSeconds": 10.104
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 311,
+      "startSeconds": 0.0,
+      "endSeconds": 10.366666666666667,
+      "durationSeconds": 10.366666666666667,
+      "imageSha256": "b1d9b9a2134c6af1545cc3ff9181c352d43c873eee452610d6c40311878b2766",
+      "audioDurationSeconds": 10.392
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Kepler, 1609 senesinde gezegenlerin, uyduların güneş etrafında elips biçiminde bir yörünge üzerinde döndüğünü ispatlamıştır. Güneş aynı zamanda bir şeyin etrafında döner mi?",
+      "chapter": "Kur'an ve Bilim: Yörüngeler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kepler, 1609 senesinde gezegenlerin, uyduların güneş etrafında elips biçiminde bir yörünge üzerinde döndüğünü ispatlamıştır. Güneş aynı zamanda bir şeyin etrafında döner mi?",
+          "startSeconds": 10.654,
+          "endSeconds": 23.089
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 311,
+      "endFrame": 701,
+      "startSeconds": 10.366666666666667,
+      "endSeconds": 23.366666666666667,
+      "durationSeconds": 13.0,
+      "imageSha256": "58737d54141d3d3328f5acb68878c00e6f42878c406d26f157123637eb81ab3a",
+      "audioDurationSeconds": 13.032
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Gökbilimciler bu soruya sadece 20. yüzyılda cevap verdiler ve bu cevap “EVET” oldu. Güneşimiz, Galaxy (Samanyolu galaksisi) adı verilen dev bir yıldız sisteminin bir parçasıdır.",
+      "chapter": "Kur'an ve Bilim: Yörüngeler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Gökbilimciler bu soruya sadece 20. yüzyılda cevap verdiler ve bu cevap “EVET” oldu. Güneşimiz, Galaxy (Samanyolu galaksisi) adı verilen dev bir yıldız sisteminin bir parçasıdır.",
+          "startSeconds": 23.639,
+          "endSeconds": 36.225
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 701,
+      "endFrame": 1095,
+      "startSeconds": 23.366666666666667,
+      "endSeconds": 36.5,
+      "durationSeconds": 13.133333333333333,
+      "imageSha256": "e1628e2cc3d86db0fa195489ef620e308e99c117f6d5488c48bd853daf3e2237",
+      "audioDurationSeconds": 13.176
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Galaksimiz, kenarları katlanmış iki plakaya benzeyen bir disk şeklindedir. Merkezinde galaksinin yuvarlak çekirdeği var.",
+      "chapter": "Kur'an ve Bilim: Yörüngeler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Galaksimiz, kenarları katlanmış iki plakaya benzeyen bir disk şeklindedir. Merkezinde galaksinin yuvarlak çekirdeği var.",
+          "startSeconds": 36.775,
+          "endSeconds": 44.718
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 1095,
+      "endFrame": 1350,
+      "startSeconds": 36.5,
+      "endSeconds": 45.0,
+      "durationSeconds": 8.5,
+      "imageSha256": "1ba526a2d810f0e2832a75094e8bd14926d5792f8b4c60095ad1243450c0b6d9",
+      "audioDurationSeconds": 8.544
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Teleskopun ilk icadı dahi 1608 iken Kepler; 1609 senesinde ise Dünyâ’nın, gezegenlerin güneş etrâfında elips biçiminde bir yörünge üzerinde döndüğünü ispatlamış iken, Gökbilimciler Güneş’in kendi ekseni etrafında dönüşü ve Samanyolu Galaksisindeki yörüngesindeki dönüşünü 20. yüzyılda tespit etmişken; Kur’an’ın 1400 yıl önce; \"Geceyi, gündüzü, Güneşi, Ay'ı yaratan O'dur.",
+      "chapter": "Kur'an ve Bilim: Yörüngeler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Teleskopun ilk icadı dahi 1608 iken Kepler; 1609 senesinde ise Dünyâ’nın, gezegenlerin güneş etrâfında elips biçiminde bir yörünge üzerinde döndüğünü ispatlamış iken, Gökbilimciler Güneş’in kendi ekseni etrafında dönüşü ve Samanyolu Galaksisindeki yörüngesindeki dönüşünü 20. yüzyılda tespit etmişken; Kur’an’ın 1400 yıl önce; \"Geceyi, gündüzü, Güneşi, Ay'ı yaratan O'dur.",
+          "startSeconds": 45.268,
+          "endSeconds": 72.389
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 1350,
+      "endFrame": 2180,
+      "startSeconds": 45.0,
+      "endSeconds": 72.66666666666667,
+      "durationSeconds": 27.66666666666667,
+      "imageSha256": "38670fba9ab4772b9b44b9928aa5978e9172c99db4aa4e7c283223ae0a44cd5b",
+      "audioDurationSeconds": 27.696
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Bunların her biri bir yörüngede yüzmektedirler.\", “Güneş de kendi yörüngesinde akıp gitmektedir.",
+      "chapter": "Kur'an ve Bilim: Yörüngeler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bunların her biri bir yörüngede yüzmektedirler.\", “Güneş de kendi yörüngesinde akıp gitmektedir.",
+          "startSeconds": 72.939,
+          "endSeconds": 79.223
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 2180,
+      "endFrame": 2385,
+      "startSeconds": 72.66666666666667,
+      "endSeconds": 79.5,
+      "durationSeconds": 6.833333333333329,
+      "imageSha256": "a1941eb097a0a29b69ab4c209e9907143ab1f15d761af7bad009146f3989c5a5",
+      "audioDurationSeconds": 6.864
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Bu, mutlak güç sahibi, hakkıyla bilen Allah’ın takdiri (düzenlemesi)dir.” Ayetleri ile Güneş, Ay, gezegenlerin her birinin kendi yörüngesinde yüzdüğünden, akıp gittiğinden bahsetmesi; Kur’an’ın Allah kelamı ve Hz. Muhammed’in (s.a.v.) Allah’ın elçisi olduğunun delillerindendir.",
+      "chapter": "Kur'an ve Bilim: Yörüngeler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu, mutlak güç sahibi, hakkıyla bilen Allah’ın takdiri (düzenlemesi)dir.” Ayetleri ile Güneş, Ay, gezegenlerin her birinin kendi yörüngesinde yüzdüğünden, akıp gittiğinden bahsetmesi; Kur’an’ın Allah kelamı ve Hz. Muhammed’in (s.a.v.) Allah’ın elçisi olduğunun delillerindendir.",
+          "startSeconds": 79.773,
+          "endSeconds": 102.269
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 2385,
+      "endFrame": 3122,
+      "startSeconds": 79.5,
+      "endSeconds": 104.06666666666666,
+      "durationSeconds": 24.566666666666663,
+      "imageSha256": "887aaf2a09d0241353e6788c4bcffcdc1c34525d7df01dd053a5ee485c734187",
+      "audioDurationSeconds": 24.6
+    }
+  ]
+}

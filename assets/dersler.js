@@ -41,6 +41,13 @@ window.MERAK_DERSLER = {
     { id: 'lise-matematik', kademe: 'lise', ad: 'Matematik', renk: '#1c7ed6', ikon: '➗' }
   ],
   kaynakVideolar: {
+    'yorungeler': ['din-lise', 'fizik'],
+    'yoku-ispat': ['din-lise', 'felsefe'],
+    'yaratilis-evreleri': ['din-lise', 'biyoloji'],
+    'tesekkur': ['din-ilkokul', 'din-ortaokul'],
+    'tarih-sinavi': ['din-lise', 'tarih'],
+    'sinavin-tekrari': ['din-ortaokul', 'din-lise'],
+    'sinav-hakki': ['din-lise', 'felsefe'],
     'atmosfer-tavan': ['din-lise', 'cografya'],
     'robot-yapan': ['din-ortaokul', 'din-lise', 'felsefe'],
     'ol-der': ['din-ortaokul', 'din-lise'],

@@ -1,0 +1,268 @@
+{
+  "id": "tesekkur",
+  "title": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+  "order": 28,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir. Yazım düzeltmesi: “milyorlarca” → “milyonlarca”, fazla virgül silindi.",
+  "message": "",
+  "sourceSha256": "b0ab19330262db6f57fb0e1be344686d188ee83edeb0583a08bde1d3e06423d3",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "tesekkur-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 2379,
+  "durationSeconds": 79.3,
+  "masterAudioSha256": "fd80cdf6d531ae1d700641768ca487dace03e6d7b8c9fc2896fe290d763321f8",
+  "videoSha256": "a069acd3c49b46cad1fed8f9a4b7ba8b6c126ec4dad055825f2695df54d3eadc",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Teşekkür etmesini bilmeyene iyilik yapılmaz.",
+      "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Teşekkür etmesini bilmeyene iyilik yapılmaz.",
+          "startSeconds": 0.4,
+          "endSeconds": 3.294
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 107,
+      "startSeconds": 0.0,
+      "endSeconds": 3.566666666666667,
+      "durationSeconds": 3.566666666666667,
+      "imageSha256": "600828a8a1fed27efad714534360da8b42b27c77a231756192e5fc91ac2f1acc",
+      "audioDurationSeconds": 3.6
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "“Bir fincan kahvenin kırk yıl hatırı sayılır.” atasözümüz var.",
+      "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "“Bir fincan kahvenin kırk yıl hatırı sayılır.” atasözümüz var.",
+          "startSeconds": 3.844,
+          "endSeconds": 7.942
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 107,
+      "endFrame": 247,
+      "startSeconds": 3.566666666666667,
+      "endSeconds": 8.233333333333333,
+      "durationSeconds": 4.666666666666666,
+      "imageSha256": "02aef21e887fbeeceac8fe3c64d3507d25f2b94c2bd0ac6fbf62b6b54ea63311",
+      "audioDurationSeconds": 4.704
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Her bir nimet, her bir ikram, her bir iyilik; bir teşekkürü gerektirir. Teşekkür etmeyen vefasız, nankörlere de bir daha iyilik yapmazsınız, ikramda bulunmazsınız.",
+      "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Her bir nimet, her bir ikram, her bir iyilik; bir teşekkürü gerektirir. Teşekkür etmeyen vefasız, nankörlere de bir daha iyilik yapmazsınız, ikramda bulunmazsınız.",
+          "startSeconds": 8.492,
+          "endSeconds": 20.407
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 247,
+      "endFrame": 620,
+      "startSeconds": 8.233333333333333,
+      "endSeconds": 20.666666666666668,
+      "durationSeconds": 12.433333333333335,
+      "imageSha256": "8d5f62dd3e9fa84055d932325e596ed543435c104443c69c232aadf2309b646a",
+      "audioDurationSeconds": 12.48
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Aynen öyle de her nefes almak bir nimet bir teşekkür, bir şükrü gerektirir. Her nefesi vermek; bir nimettir, bir teşekkürü, bir şükrü gerektirir.",
+      "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Aynen öyle de her nefes almak bir nimet bir teşekkür, bir şükrü gerektirir. Her nefesi vermek; bir nimettir, bir teşekkürü, bir şükrü gerektirir.",
+          "startSeconds": 20.957,
+          "endSeconds": 32.232
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 620,
+      "endFrame": 975,
+      "startSeconds": 20.666666666666668,
+      "endSeconds": 32.5,
+      "durationSeconds": 11.833333333333332,
+      "imageSha256": "8ce4f860362340ae61094369d81e8f9dbd00670645ee4abe87316aefb703f3fa",
+      "audioDurationSeconds": 11.88
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Nefesi verdin, geri alamadın veya aldın, geri veremedin sonucu ölümdür. Dolayısıyla Allah, insanı her an ölümden kurtarmaktadır.",
+      "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Nefesi verdin, geri alamadın veya aldın, geri veremedin sonucu ölümdür. Dolayısıyla Allah, insanı her an ölümden kurtarmaktadır.",
+          "startSeconds": 32.782,
+          "endSeconds": 42.28
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 975,
+      "endFrame": 1277,
+      "startSeconds": 32.5,
+      "endSeconds": 42.56666666666667,
+      "durationSeconds": 10.06666666666667,
+      "imageSha256": "c179b340335b5a9984e0c8e123b80b72bd21036ecb96f4580e8f2c9532da06e0",
+      "audioDurationSeconds": 10.104
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Aynı şekilde kalbimizi biz çalıştırmıyoruz, Allah çalıştırıyor, çalıştırmazsa sonuç ölümdür. Bütün organlarımızı çalıştıran da biz değiliz.",
+      "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Aynı şekilde kalbimizi biz çalıştırmıyoruz, Allah çalıştırıyor, çalıştırmazsa sonuç ölümdür. Bütün organlarımızı çalıştıran da biz değiliz.",
+          "startSeconds": 42.83,
+          "endSeconds": 52.39
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1277,
+      "endFrame": 1580,
+      "startSeconds": 42.56666666666667,
+      "endSeconds": 52.666666666666664,
+      "durationSeconds": 10.099999999999994,
+      "imageSha256": "a8fa0a4f94032e148168c6e6ff011db320e8c45dae418ee2177bcfbb20840b20",
+      "audioDurationSeconds": 10.128
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Güneşi yakmadığında, atmosferin gaz oranını dengede tutmadığında, insanlar için yiyecek ve içecekleri yaratmadığında, sonuç yine ölümdür.",
+      "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Güneşi yakmadığında, atmosferin gaz oranını dengede tutmadığında, insanlar için yiyecek ve içecekleri yaratmadığında, sonuç yine ölümdür.",
+          "startSeconds": 52.94,
+          "endSeconds": 62.559
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1580,
+      "endFrame": 1885,
+      "startSeconds": 52.666666666666664,
+      "endSeconds": 62.833333333333336,
+      "durationSeconds": 10.166666666666671,
+      "imageSha256": "298cabef7e7290fbd171cf5d87cd92a331b234e584f46198c459a65a527ae466",
+      "audioDurationSeconds": 10.2
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "İnsanları her an binlerce, milyonlarca ölümden kurtaran Allah’a şükür etmek gerekmez mi?",
+      "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İnsanları her an binlerce, milyonlarca ölümden kurtaran Allah’a şükür etmek gerekmez mi?",
+          "startSeconds": 63.109,
+          "endSeconds": 68.995
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 1885,
+      "endFrame": 2078,
+      "startSeconds": 62.833333333333336,
+      "endSeconds": 69.26666666666667,
+      "durationSeconds": 6.43333333333333,
+      "imageSha256": "b002bbfea6d5eecc563e105168c215035f01e50cd7268530c216dec927ac8c33",
+      "audioDurationSeconds": 6.48
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "Teşekkür etmemek, şükretmemek vefasızlıktır, nankörlüktür. Vefasızlık, nankörlük tövbeyi gerektirir.",
+      "chapter": "Teşekkür Etmesini Bilmeyene İyilik Yapılmaz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Teşekkür etmemek, şükretmemek vefasızlıktır, nankörlüktür. Vefasızlık, nankörlük tövbeyi gerektirir.",
+          "startSeconds": 69.545,
+          "endSeconds": 77.485
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 2078,
+      "endFrame": 2379,
+      "startSeconds": 69.26666666666667,
+      "endSeconds": 79.3,
+      "durationSeconds": 10.033333333333331,
+      "imageSha256": "0b732430f0b09629a934527e2505df069720c9b2c9d628bd73847092113d64a8",
+      "audioDurationSeconds": 10.056
+    }
+  ]
+}
