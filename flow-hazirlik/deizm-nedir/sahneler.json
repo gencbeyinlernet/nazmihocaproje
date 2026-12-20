@@ -1,0 +1,133 @@
+{
+  "id": "deizm-nedir",
+  "title": "Deizm Nedir?",
+  "order": 43,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; bölüm başlığı ilk sahnede okunur, ayet künyeleri okunmaz. Dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "82455be906131b450be006cf4df8a84f7a325991682c4d2e574155020965ee81",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "deizm-nedir-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 1098,
+  "durationSeconds": 36.6,
+  "masterAudioSha256": "f92f5fcee1c001bcf62f991d463c1a5c912399a7fd837fb58779c345281da920",
+  "videoSha256": "ac18a84076dd19b1086883c67106ba727cd333b2e079931c6cc079e1661a8411",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Deizm nedir?",
+      "chapter": "Deizm Nedir?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Deizm nedir?",
+          "startSeconds": 0.4,
+          "endSeconds": 1.415
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 51,
+      "startSeconds": 0.0,
+      "endSeconds": 1.7,
+      "durationSeconds": 1.7,
+      "imageSha256": "fec22de31a485540e85cb7b99de0db9017ec6b413ae4dbaff7cbb96fdf3700d5",
+      "audioDurationSeconds": 1.728
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Ateizme karşı tanrıcılık anlamında kullanılmıştır.",
+      "chapter": "Deizm Nedir?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ateizme karşı tanrıcılık anlamında kullanılmıştır.",
+          "startSeconds": 1.965,
+          "endSeconds": 5.225
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 51,
+      "endFrame": 165,
+      "startSeconds": 1.7,
+      "endSeconds": 5.5,
+      "durationSeconds": 3.8,
+      "imageSha256": "eb0de12c52abad65526e6925ef33ebe7751c595caec2c539340d1ccad59152f3",
+      "audioDurationSeconds": 3.84
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Kavram olarak deizm; her türlü vahyi, risaleti, mucizeyi, ilhamı ve dolayısıyla vahyin bildirdiği Allah’ı, dini inkâr ederek sadece akıl ile idrak edilen bir Yaratıcıyı kabul eden anlayıştır.",
+      "chapter": "Deizm Nedir?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kavram olarak deizm; her türlü vahyi, risaleti, mucizeyi, ilhamı ve dolayısıyla vahyin bildirdiği Allah’ı, dini inkâr ederek sadece akıl ile idrak edilen bir Yaratıcıyı kabul eden anlayıştır.",
+          "startSeconds": 5.775,
+          "endSeconds": 20.144
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 165,
+      "endFrame": 613,
+      "startSeconds": 5.5,
+      "endSeconds": 20.433333333333334,
+      "durationSeconds": 14.933333333333334,
+      "imageSha256": "3ef3f29b26c1a39032cfbb1681a3a078f7234baf4ace3ef1050a5477b495ab6f",
+      "audioDurationSeconds": 14.976
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Bir başka ifadeyle Allah’ın âlemin mimarı olduğunu, âlemi düzenleyip tanzim ettiğini, ona şekil verdiğini, onu harekete geçirdiğini kabul eden, fakat artık âleme karışmadığını tasavvur eden bir anlayıştır.",
+      "chapter": "Deizm Nedir?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bir başka ifadeyle Allah’ın âlemin mimarı olduğunu, âlemi düzenleyip tanzim ettiğini, ona şekil verdiğini, onu harekete geçirdiğini kabul eden, fakat artık âleme karışmadığını tasavvur eden bir anlayıştır.",
+          "startSeconds": 20.694,
+          "endSeconds": 34.812
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 613,
+      "endFrame": 1098,
+      "startSeconds": 20.433333333333334,
+      "endSeconds": 36.6,
+      "durationSeconds": 16.166666666666668,
+      "imageSha256": "57e16fafeff29819c275340acb811718a1c22cf9ce35718a6a009defdedd3bf1",
+      "audioDurationSeconds": 16.2
+    }
+  ]
+}

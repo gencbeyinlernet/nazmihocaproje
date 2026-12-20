@@ -1,0 +1,565 @@
+{
+  "id": "allahin-yaraticisi",
+  "title": "Allah’ın Yaratıcısı Var mıdır?",
+  "order": 30,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "5048e6eb1078cf2d3205397ec366a94a709827c364aa48d4e39d798890eaf661",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "allahin-yaraticisi-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 5683,
+  "durationSeconds": 189.43333333333334,
+  "masterAudioSha256": "fc7c15ea2b24e9c552c9755134eea5b97d4131b52d056c08773b1d821047e44e",
+  "videoSha256": "e2996eec17b6e4ccffb997f1f7d7fb60845b0501fac8d08debb9f15e67b16493",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Allah’ın yaratıcısı var mıdır?",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Allah’ın yaratıcısı var mıdır?",
+          "startSeconds": 0.4,
+          "endSeconds": 2.24
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 75,
+      "startSeconds": 0.0,
+      "endSeconds": 2.5,
+      "durationSeconds": 2.5,
+      "imageSha256": "ba435c8262820514a8777a32fa61ffcff3e2563d31abe796e8654d73e2165069",
+      "audioDurationSeconds": 2.544
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Aynı soruyu bir kısım Yahudiler, Peygamber Efendimize soruyorlar. Bunun Üzerine Cenab-ı Hak, İhlas Suresi’ni gönderiyor.",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Aynı soruyu bir kısım Yahudiler, Peygamber Efendimize soruyorlar. Bunun Üzerine Cenab-ı Hak, İhlas Suresi’ni gönderiyor.",
+          "startSeconds": 2.79,
+          "endSeconds": 10.578
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 75,
+      "endFrame": 326,
+      "startSeconds": 2.5,
+      "endSeconds": 10.866666666666667,
+      "durationSeconds": 8.366666666666667,
+      "imageSha256": "09bd15d8b05094ad30a59d760435901fc42fff2b0d3f143cbe7268481e589abb",
+      "audioDurationSeconds": 8.4
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "İhlas Suresi’nin mealinde Allah Teâlâ şöyle cevap vermektedir. “(Ey Muhammed!) De ki: O Allah’tır, bir tektir. Allah Samet’tir.(Her şey ona muhtaçtır; O, hiçbir şeye muhtaç değildir)",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İhlas Suresi’nin mealinde Allah Teâlâ şöyle cevap vermektedir. “(Ey Muhammed!) De ki: O Allah’tır, bir tektir. Allah Samet’tir.(Her şey ona muhtaçtır; O, hiçbir şeye muhtaç değildir)",
+          "startSeconds": 11.128,
+          "endSeconds": 26.69
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 326,
+      "endFrame": 809,
+      "startSeconds": 10.866666666666667,
+      "endSeconds": 26.966666666666665,
+      "durationSeconds": 16.099999999999998,
+      "imageSha256": "887aaf2a09d0241353e6788c4bcffcdc1c34525d7df01dd053a5ee485c734187",
+      "audioDurationSeconds": 16.128
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "O, doğurmamış ve doğmamıştır. Hiçbir şey O’nun dengi ve benzeri değildir.”",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "O, doğurmamış ve doğmamıştır. Hiçbir şey O’nun dengi ve benzeri değildir.”",
+          "startSeconds": 27.24,
+          "endSeconds": 32.754
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 809,
+      "endFrame": 991,
+      "startSeconds": 26.966666666666665,
+      "endSeconds": 33.03333333333333,
+      "durationSeconds": 6.066666666666666,
+      "imageSha256": "57e16fafeff29819c275340acb811718a1c22cf9ce35718a6a009defdedd3bf1",
+      "audioDurationSeconds": 6.096
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Bir trende en son vagonu bir öndeki çekmekte, onu bir öndeki, onu bir öndeki,",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bir trende en son vagonu bir öndeki çekmekte, onu bir öndeki, onu bir öndeki,",
+          "startSeconds": 33.304,
+          "endSeconds": 39.551
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 991,
+      "endFrame": 1195,
+      "startSeconds": 33.03333333333333,
+      "endSeconds": 39.833333333333336,
+      "durationSeconds": 6.800000000000004,
+      "imageSha256": "4b831ec7f883c2e8a39d032de4c0db4684bf1970dd2e8c6a30f46ee8b811817e",
+      "audioDurationSeconds": 6.84
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "iş lokomotife dayandığında lokomotifi kim çekiyor diye bir soru sorulamaz. Çünkü Lokomotif denince akla, çeken fakat kendisi çekilmeyen bir makine gelir.",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "iş lokomotife dayandığında lokomotifi kim çekiyor diye bir soru sorulamaz. Çünkü Lokomotif denince akla, çeken fakat kendisi çekilmeyen bir makine gelir.",
+          "startSeconds": 40.101,
+          "endSeconds": 49.932
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1195,
+      "endFrame": 1506,
+      "startSeconds": 39.833333333333336,
+      "endSeconds": 50.2,
+      "durationSeconds": 10.366666666666667,
+      "imageSha256": "750096d9b1536ba727b96a98142e81c80a0733a699f19b41bbca575c16435819",
+      "audioDurationSeconds": 10.392
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Askerde; bir er emri onbaşıdan alır, onbaşı çavuştan, çavuş üst çavuştan, iş Cumhurbaşkanına kadar uzar.",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Askerde; bir er emri onbaşıdan alır, onbaşı çavuştan, çavuş üst çavuştan, iş Cumhurbaşkanına kadar uzar.",
+          "startSeconds": 50.482,
+          "endSeconds": 58.72
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1506,
+      "endFrame": 1770,
+      "startSeconds": 50.2,
+      "endSeconds": 59.0,
+      "durationSeconds": 8.799999999999997,
+      "imageSha256": "79f661d187561d1a98cbe45d8df1cce6786c623e218d10063cd6c92d4f6d813c",
+      "audioDurationSeconds": 8.832
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "Ancak cumhurbaşkanı emri kimden alır diye bir soru sorulamaz. Çünkü cumhurbaşkanı denince akla, emir veren fakat kendisi emir almayan bir zat gelir.",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ancak cumhurbaşkanı emri kimden alır diye bir soru sorulamaz. Çünkü cumhurbaşkanı denince akla, emir veren fakat kendisi emir almayan bir zat gelir.",
+          "startSeconds": 59.27,
+          "endSeconds": 68.994
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 1770,
+      "endFrame": 2078,
+      "startSeconds": 59.0,
+      "endSeconds": 69.26666666666667,
+      "durationSeconds": 10.266666666666666,
+      "imageSha256": "e972599387c22fb3bbc06cdb28193f3b319e2b5fe7e0a597db10ce74e7f338cd",
+      "audioDurationSeconds": 10.296
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "Nar. Bir nar, nar ağacında yapılır. Nar ağacı kâinat fabrikasında (Toprak, hava, su, güneşten oluşan bir fabrikada) yapılır.",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Nar. Bir nar, nar ağacında yapılır. Nar ağacı kâinat fabrikasında (Toprak, hava, su, güneşten oluşan bir fabrikada) yapılır.",
+          "startSeconds": 69.544,
+          "endSeconds": 79.605
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 2078,
+      "endFrame": 2396,
+      "startSeconds": 69.26666666666667,
+      "endSeconds": 79.86666666666666,
+      "durationSeconds": 10.599999999999994,
+      "imageSha256": "e3454e96f11ede5d38141e27625b3e5e652c8abe70c93ee7e63f5f23a73a9eb1",
+      "audioDurationSeconds": 10.632
+    },
+    {
+      "number": 10,
+      "speaker": "Anlatıcı",
+      "text": "Kâinat fabrikası Allah’a dayandırılmazsa, ona da başka bir fabrika, ona da başka bir fabrika, ona da başka bir fabrika; iş sonsuza kadar uzar gider. Böyle bir şeyin olması da mümkün değil.",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kâinat fabrikası Allah’a dayandırılmazsa, ona da başka bir fabrika, ona da başka bir fabrika, ona da başka bir fabrika; iş sonsuza kadar uzar gider. Böyle bir şeyin olması da mümkün değil.",
+          "startSeconds": 80.155,
+          "endSeconds": 92.896
+        }
+      ],
+      "sourceImage": "10.jpg",
+      "imageFile": "gorseller/10-gorsel.jpg",
+      "image": "gorseller/10-gorsel.jpg",
+      "audioFile": "sesler/10-sahne.mp3",
+      "speechTextFile": "10-seslendirme.txt",
+      "startFrame": 2396,
+      "endFrame": 2795,
+      "startSeconds": 79.86666666666666,
+      "endSeconds": 93.16666666666667,
+      "durationSeconds": 13.300000000000011,
+      "imageSha256": "4be413452e419cad3bd89ccf0c0c1cb620b0563835ba54263058b5ae3b173305",
+      "audioDurationSeconds": 13.344
+    },
+    {
+      "number": 11,
+      "speaker": "Anlatıcı",
+      "text": "Nasıl ki; Cumhurbaşkanı denince akla, emir veren fakat kendisi emir almayan bir zat geliyor. Lokomotif denince akla, çeken fakat kendisi çekilmeyen bir makine geliyor.",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Nasıl ki; Cumhurbaşkanı denince akla, emir veren fakat kendisi emir almayan bir zat geliyor. Lokomotif denince akla, çeken fakat kendisi çekilmeyen bir makine geliyor.",
+          "startSeconds": 93.446,
+          "endSeconds": 104.665
+        }
+      ],
+      "sourceImage": "11.jpg",
+      "imageFile": "gorseller/11-gorsel.jpg",
+      "image": "gorseller/11-gorsel.jpg",
+      "audioFile": "sesler/11-sahne.mp3",
+      "speechTextFile": "11-seslendirme.txt",
+      "startFrame": 2795,
+      "endFrame": 3148,
+      "startSeconds": 93.16666666666667,
+      "endSeconds": 104.93333333333334,
+      "durationSeconds": 11.766666666666666,
+      "imageSha256": "db3576c5e3cdaafe483d13ca297edecf847620640505c388013d0bbb91f7f475",
+      "audioDurationSeconds": 11.808
+    },
+    {
+      "number": 12,
+      "speaker": "Anlatıcı",
+      "text": "Allah denince de akla, yaratan fakat kendisi yaratılmayan bir Zat gelmelidir. O da yaratılmış olsa o zaman yaratıcı olamaz.",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Allah denince de akla, yaratan fakat kendisi yaratılmayan bir Zat gelmelidir. O da yaratılmış olsa o zaman yaratıcı olamaz.",
+          "startSeconds": 105.215,
+          "endSeconds": 113.845
+        }
+      ],
+      "sourceImage": "12.jpg",
+      "imageFile": "gorseller/12-gorsel.jpg",
+      "image": "gorseller/12-gorsel.jpg",
+      "audioFile": "sesler/12-sahne.mp3",
+      "speechTextFile": "12-seslendirme.txt",
+      "startFrame": 3148,
+      "endFrame": 3424,
+      "startSeconds": 104.93333333333334,
+      "endSeconds": 114.13333333333334,
+      "durationSeconds": 9.200000000000003,
+      "imageSha256": "cecb5f597e6d210f09dec5a8ecec4c3ee6e9feffb2e901dd402a55d82cc7f364",
+      "audioDurationSeconds": 9.24
+    },
+    {
+      "number": 13,
+      "speaker": "Anlatıcı",
+      "text": "Onu kim yarattı, başka bir Allah, onu başka… İş sonsuza kadar uzar gider. Böyle bir şeyin olması da mümkün değildir.",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Onu kim yarattı, başka bir Allah, onu başka… İş sonsuza kadar uzar gider. Böyle bir şeyin olması da mümkün değildir.",
+          "startSeconds": 114.395,
+          "endSeconds": 122.979
+        }
+      ],
+      "sourceImage": "13.jpg",
+      "imageFile": "gorseller/13-gorsel.jpg",
+      "image": "gorseller/13-gorsel.jpg",
+      "audioFile": "sesler/13-sahne.mp3",
+      "speechTextFile": "13-seslendirme.txt",
+      "startFrame": 3424,
+      "endFrame": 3698,
+      "startSeconds": 114.13333333333334,
+      "endSeconds": 123.26666666666667,
+      "durationSeconds": 9.133333333333326,
+      "imageSha256": "1ba526a2d810f0e2832a75094e8bd14926d5792f8b4c60095ad1243450c0b6d9",
+      "audioDurationSeconds": 9.168
+    },
+    {
+      "number": 14,
+      "speaker": "Anlatıcı",
+      "text": "Hem böyle bir Allah olmazsa ne kâinat olur, ne içindekiler olur, ne de biz oluruz.",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hem böyle bir Allah olmazsa ne kâinat olur, ne içindekiler olur, ne de biz oluruz.",
+          "startSeconds": 123.529,
+          "endSeconds": 129.382
+        }
+      ],
+      "sourceImage": "14.jpg",
+      "imageFile": "gorseller/14-gorsel.jpg",
+      "image": "gorseller/14-gorsel.jpg",
+      "audioFile": "sesler/14-sahne.mp3",
+      "speechTextFile": "14-seslendirme.txt",
+      "startFrame": 3698,
+      "endFrame": 3890,
+      "startSeconds": 123.26666666666667,
+      "endSeconds": 129.66666666666666,
+      "durationSeconds": 6.3999999999999915,
+      "imageSha256": "b1d9b9a2134c6af1545cc3ff9181c352d43c873eee452610d6c40311878b2766",
+      "audioDurationSeconds": 6.432
+    },
+    {
+      "number": 15,
+      "speaker": "Anlatıcı",
+      "text": "Yaratmak kelimesi yoktan var eden anlamına gelmektedir. Alçıdan heykel yapan bir kişi yaratmış olmuyor. Var olan alçıdan heykeli yapıyor, icat ediyor.",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Yaratmak kelimesi yoktan var eden anlamına gelmektedir. Alçıdan heykel yapan bir kişi yaratmış olmuyor. Var olan alçıdan heykeli yapıyor, icat ediyor.",
+          "startSeconds": 129.932,
+          "endSeconds": 140.159
+        }
+      ],
+      "sourceImage": "15.jpg",
+      "imageFile": "gorseller/15-gorsel.jpg",
+      "image": "gorseller/15-gorsel.jpg",
+      "audioFile": "sesler/15-sahne.mp3",
+      "speechTextFile": "15-seslendirme.txt",
+      "startFrame": 3890,
+      "endFrame": 4213,
+      "startSeconds": 129.66666666666666,
+      "endSeconds": 140.43333333333334,
+      "durationSeconds": 10.76666666666668,
+      "imageSha256": "51e8e01b3bdb86342f44089a5c748e57ed45adc81c8137ceceda325a8598476a",
+      "audioDurationSeconds": 10.8
+    },
+    {
+      "number": 16,
+      "speaker": "Anlatıcı",
+      "text": "Heykelin ham maddesi olan alçının elementlerini yoktan var etmek “YARATMAKTIR.” Yoktan var eden sadece ve sadece Allah’tır.",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Heykelin ham maddesi olan alçının elementlerini yoktan var etmek “YARATMAKTIR.” Yoktan var eden sadece ve sadece Allah’tır.",
+          "startSeconds": 140.709,
+          "endSeconds": 150.03
+        }
+      ],
+      "sourceImage": "16.jpg",
+      "imageFile": "gorseller/16-gorsel.jpg",
+      "image": "gorseller/16-gorsel.jpg",
+      "audioFile": "sesler/16-sahne.mp3",
+      "speechTextFile": "16-seslendirme.txt",
+      "startFrame": 4213,
+      "endFrame": 4509,
+      "startSeconds": 140.43333333333334,
+      "endSeconds": 150.3,
+      "durationSeconds": 9.866666666666674,
+      "imageSha256": "a92ff9c9a02820b0e1a7d438a408b4f1afd83f6fa8c4c6602b31ce9c1fbfe32e",
+      "audioDurationSeconds": 9.912
+    },
+    {
+      "number": 17,
+      "speaker": "Anlatıcı",
+      "text": "Dolayısıyla yaratmak fiilinin tek faili vardır. O da Allah’tır.",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Dolayısıyla yaratmak fiilinin tek faili vardır. O da Allah’tır.",
+          "startSeconds": 150.58,
+          "endSeconds": 155.442
+        }
+      ],
+      "sourceImage": "17.jpg",
+      "imageFile": "gorseller/17-gorsel.jpg",
+      "image": "gorseller/17-gorsel.jpg",
+      "audioFile": "sesler/17-sahne.mp3",
+      "speechTextFile": "17-seslendirme.txt",
+      "startFrame": 4509,
+      "endFrame": 4672,
+      "startSeconds": 150.3,
+      "endSeconds": 155.73333333333332,
+      "durationSeconds": 5.433333333333309,
+      "imageSha256": "c7268cc7e3c8febe340dd354fb0b2bc58334cfa4fd7855784e0fb1fb9cbe40bd",
+      "audioDurationSeconds": 5.472
+    },
+    {
+      "number": 18,
+      "speaker": "Anlatıcı",
+      "text": "Yüce Allah Kur’an-ı Kerim'de “O Allah yaratıcıdır, her şeyi yoktan yaratandır, her şeye suret ve şekil veren odur. Bütün güzel isim ve sıfatlar ona aittir.",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Yüce Allah Kur’an-ı Kerim'de “O Allah yaratıcıdır, her şeyi yoktan yaratandır, her şeye suret ve şekil veren odur. Bütün güzel isim ve sıfatlar ona aittir.",
+          "startSeconds": 155.992,
+          "endSeconds": 168.25
+        }
+      ],
+      "sourceImage": "18.jpg",
+      "imageFile": "gorseller/18-gorsel.jpg",
+      "image": "gorseller/18-gorsel.jpg",
+      "audioFile": "sesler/18-sahne.mp3",
+      "speechTextFile": "18-seslendirme.txt",
+      "startFrame": 4672,
+      "endFrame": 5056,
+      "startSeconds": 155.73333333333332,
+      "endSeconds": 168.53333333333333,
+      "durationSeconds": 12.800000000000011,
+      "imageSha256": "fb0399335f73659388c50342ae182f03dfc3bc9e231d32818a25f0f7ae2b4a74",
+      "audioDurationSeconds": 12.84
+    },
+    {
+      "number": 19,
+      "speaker": "Anlatıcı",
+      "text": "Semavat ve arzda bulunan her şey onu över, onu tesbih ve her türlü noksan sıfatlardan tenzih eder.",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Semavat ve arzda bulunan her şey onu över, onu tesbih ve her türlü noksan sıfatlardan tenzih eder.",
+          "startSeconds": 168.8,
+          "endSeconds": 176.0
+        }
+      ],
+      "sourceImage": "19.jpg",
+      "imageFile": "gorseller/19-gorsel.jpg",
+      "image": "gorseller/19-gorsel.jpg",
+      "audioFile": "sesler/19-sahne.mp3",
+      "speechTextFile": "19-seslendirme.txt",
+      "startFrame": 5056,
+      "endFrame": 5288,
+      "startSeconds": 168.53333333333333,
+      "endSeconds": 176.26666666666668,
+      "durationSeconds": 7.7333333333333485,
+      "imageSha256": "d8d902d7520a1a22d324240a7f97ac9d2f32ed9be1a607ebac0e17695b41b6f2",
+      "audioDurationSeconds": 7.776
+    },
+    {
+      "number": 20,
+      "speaker": "Anlatıcı",
+      "text": "O azizdir, izzet ve azamet sahibidir. Her işi hikmetledir, her yaptığı şey ilim ve hikmetin gereğidir.” buyurarak bu hususu ifade etmiştir.",
+      "chapter": "Allah’ın Yaratıcısı Var mıdır?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "O azizdir, izzet ve azamet sahibidir. Her işi hikmetledir, her yaptığı şey ilim ve hikmetin gereğidir.” buyurarak bu hususu ifade etmiştir.",
+          "startSeconds": 176.55,
+          "endSeconds": 187.643
+        }
+      ],
+      "sourceImage": "20.jpg",
+      "imageFile": "gorseller/20-gorsel.jpg",
+      "image": "gorseller/20-gorsel.jpg",
+      "audioFile": "sesler/20-sahne.mp3",
+      "speechTextFile": "20-seslendirme.txt",
+      "startFrame": 5288,
+      "endFrame": 5683,
+      "startSeconds": 176.26666666666668,
+      "endSeconds": 189.43333333333334,
+      "durationSeconds": 13.166666666666657,
+      "imageSha256": "294e01b987819f47f63f98dcada1b71ab9f3636329489b69396b99caa89a9267",
+      "audioDurationSeconds": 13.2
+    }
+  ]
+}

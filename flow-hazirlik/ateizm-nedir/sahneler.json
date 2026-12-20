@@ -1,0 +1,106 @@
+{
+  "id": "ateizm-nedir",
+  "title": "Ateizm Nedir?",
+  "order": 21,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "1ba3ef073f686f152fe4055ef7a38794a2c39c49e238f69b21f40f154c8fa0cb",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "ateizm-nedir-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 709,
+  "durationSeconds": 23.633333333333333,
+  "masterAudioSha256": "30a475c69a1bc579620d1456b33f00d6eda75c74ec28fb7143b01e570bf2e927",
+  "videoSha256": "336980ec7fe3f9741e69930bcc09d294cac94df081b5138dd46ee0ccf6ec7bce",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Ateizm nedir? Allah’ın varlığını inkâr eden felsefi görüş demektir.",
+      "chapter": "Ateizm Nedir?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ateizm nedir? Allah’ın varlığını inkâr eden felsefi görüş demektir.",
+          "startSeconds": 0.4,
+          "endSeconds": 5.369
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 169,
+      "startSeconds": 0.0,
+      "endSeconds": 5.633333333333334,
+      "durationSeconds": 5.633333333333334,
+      "imageSha256": "eb0de12c52abad65526e6925ef33ebe7751c595caec2c539340d1ccad59152f3",
+      "audioDurationSeconds": 5.664
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Ateizm, Allah’ın varlığını inkâr ederek, kâinatın ve içindekilerin, tesadüfen, kendi kendine meydana geldiğini kabul ve iddia eden görüş demektir.",
+      "chapter": "Ateizm Nedir?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ateizm, Allah’ın varlığını inkâr ederek, kâinatın ve içindekilerin, tesadüfen, kendi kendine meydana geldiğini kabul ve iddia eden görüş demektir.",
+          "startSeconds": 5.919,
+          "endSeconds": 15.782
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 169,
+      "endFrame": 482,
+      "startSeconds": 5.633333333333334,
+      "endSeconds": 16.066666666666666,
+      "durationSeconds": 10.433333333333334,
+      "imageSha256": "fb0399335f73659388c50342ae182f03dfc3bc9e231d32818a25f0f7ae2b4a74",
+      "audioDurationSeconds": 10.464
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Kâinatın ve içindekilerin, tesadüfen kendi kendine meydana geldiği iddiasını inceleyelim;",
+      "chapter": "Ateizm Nedir?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kâinatın ve içindekilerin, tesadüfen kendi kendine meydana geldiği iddiasını inceleyelim;",
+          "startSeconds": 16.332,
+          "endSeconds": 21.834
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 482,
+      "endFrame": 709,
+      "startSeconds": 16.066666666666666,
+      "endSeconds": 23.633333333333333,
+      "durationSeconds": 7.566666666666666,
+      "imageSha256": "57e16fafeff29819c275340acb811718a1c22cf9ce35718a6a009defdedd3bf1",
+      "audioDurationSeconds": 7.608
+    }
+  ]
+}

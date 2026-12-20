@@ -1,0 +1,268 @@
+{
+  "id": "sefkatli-sultan",
+  "title": "Şefkatli Sultan",
+  "order": 20,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir. Yazım düzeltmesi: “edebebilirsiniz” → “edebilirsiniz”. Metnin sonundaki “Cumanın feyzi bereketi üzerinize olsun Nazmi Bozoğlan” imza satırı okunmadı.",
+  "message": "",
+  "sourceSha256": "0fd2b1d7c2ae98759b3656a66dd33916897a02d05c4d5cb8486916f7dbb2f0b5",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "sefkatli-sultan-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 2057,
+  "durationSeconds": 68.56666666666666,
+  "masterAudioSha256": "a778584f832a77fbaa22a4fef09141ec21b137ab766b30f12414bfafb9b3bfd8",
+  "videoSha256": "9f52d75d75696c7f4a358a80186b79326cf85b26063ce39579f4c92c3ea00a6b",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Dünyanın en zengin Tıp profesörü bir Babanız olsa Siz de ona itaatli bir evlat olsanız o Babanız sizin için yapmayacağı şey yoktur.",
+      "chapter": "Şefkatli Sultan",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Dünyanın en zengin Tıp profesörü bir Babanız olsa Siz de ona itaatli bir evlat olsanız o Babanız sizin için yapmayacağı şey yoktur.",
+          "startSeconds": 0.4,
+          "endSeconds": 9.134
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 282,
+      "startSeconds": 0.0,
+      "endSeconds": 9.4,
+      "durationSeconds": 9.4,
+      "imageSha256": "d4080b420251cd5b7796ba5dfcfa43e4755efee19e65dd03f58459c35ebabee2",
+      "audioDurationSeconds": 9.432
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Ancak sizin sağlığınıza zararlı hiçbir şeyi ona yaptıramazsınız.",
+      "chapter": "Şefkatli Sultan",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ancak sizin sağlığınıza zararlı hiçbir şeyi ona yaptıramazsınız.",
+          "startSeconds": 9.684,
+          "endSeconds": 13.616
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 282,
+      "endFrame": 417,
+      "startSeconds": 9.4,
+      "endSeconds": 13.9,
+      "durationSeconds": 4.5,
+      "imageSha256": "7fbb1b9e3c846c393718672c2c22d09b7f75570d98e2e7f8e4cab0c37f658d08",
+      "audioDurationSeconds": 4.536
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "O zengin ve bilge babanızdan sağlığınız için iyi olacak her şey isteyebilirsiniz. Oda gereğini yapar.",
+      "chapter": "Şefkatli Sultan",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "O zengin ve bilge babanızdan sağlığınız için iyi olacak her şey isteyebilirsiniz. Oda gereğini yapar.",
+          "startSeconds": 14.166,
+          "endSeconds": 20.417
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 417,
+      "endFrame": 621,
+      "startSeconds": 13.9,
+      "endSeconds": 20.7,
+      "durationSeconds": 6.799999999999999,
+      "imageSha256": "f64d6c82cf65f6d943ca5f1a5bccf239f0cb29cf6082a4a61daf7a7a32981d7f",
+      "audioDurationSeconds": 6.84
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Aynen öyle de bütün varlıkların ve kainatın gerçek sahibi ve sultanı olan Allah",
+      "chapter": "Şefkatli Sultan",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Aynen öyle de bütün varlıkların ve kainatın gerçek sahibi ve sultanı olan Allah",
+          "startSeconds": 20.967,
+          "endSeconds": 26.845
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 621,
+      "endFrame": 814,
+      "startSeconds": 20.7,
+      "endSeconds": 27.133333333333333,
+      "durationSeconds": 6.433333333333334,
+      "imageSha256": "cecb5f597e6d210f09dec5a8ecec4c3ee6e9feffb2e901dd402a55d82cc7f364",
+      "audioDurationSeconds": 6.48
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "anne babalarınızın sinelerine size karşı şefkat duygusu koyup size hizmet ettiren O zatı Zülcelal elbette size çok şefkatlidir.",
+      "chapter": "Şefkatli Sultan",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "anne babalarınızın sinelerine size karşı şefkat duygusu koyup size hizmet ettiren O zatı Zülcelal elbette size çok şefkatlidir.",
+          "startSeconds": 27.395,
+          "endSeconds": 36.271
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 814,
+      "endFrame": 1096,
+      "startSeconds": 27.133333333333333,
+      "endSeconds": 36.53333333333333,
+      "durationSeconds": 9.399999999999999,
+      "imageSha256": "ab8558f84f0e1ac4af06bf7d0c3b5fd20ccd65ac65a4780678872a869cdd0afc",
+      "audioDurationSeconds": 9.432
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Sizin her an bütün organlarınızı hücrelerinizi çalıştıran Allah sizin içinizden geçirdiğinizi bilmektedir.",
+      "chapter": "Şefkatli Sultan",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Sizin her an bütün organlarınızı hücrelerinizi çalıştıran Allah sizin içinizden geçirdiğinizi bilmektedir.",
+          "startSeconds": 36.821,
+          "endSeconds": 44.048
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1096,
+      "endFrame": 1330,
+      "startSeconds": 36.53333333333333,
+      "endSeconds": 44.333333333333336,
+      "durationSeconds": 7.800000000000004,
+      "imageSha256": "4d1780955e0e8ebe92b0dd4c6628674a67f1be9b692ad765025bafb6148f6f41",
+      "audioDurationSeconds": 7.824
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Öyleyse O şefkatli Sultana her derdinizi sıkıntınızı arzularınızı arz edebilirsiniz.",
+      "chapter": "Şefkatli Sultan",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Öyleyse O şefkatli Sultana her derdinizi sıkıntınızı arzularınızı arz edebilirsiniz.",
+          "startSeconds": 44.598,
+          "endSeconds": 50.942
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1330,
+      "endFrame": 1537,
+      "startSeconds": 44.333333333333336,
+      "endSeconds": 51.233333333333334,
+      "durationSeconds": 6.899999999999999,
+      "imageSha256": "b002bbfea6d5eecc563e105168c215035f01e50cd7268530c216dec927ac8c33",
+      "audioDurationSeconds": 6.936
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "O şefkatli Sultan faydanıza olan hususlara hikmeti iktiza ederse dünyada da ahirette de verecektir.",
+      "chapter": "Şefkatli Sultan",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "O şefkatli Sultan faydanıza olan hususlara hikmeti iktiza ederse dünyada da ahirette de verecektir.",
+          "startSeconds": 51.492,
+          "endSeconds": 58.692
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 1537,
+      "endFrame": 1769,
+      "startSeconds": 51.233333333333334,
+      "endSeconds": 58.96666666666667,
+      "durationSeconds": 7.733333333333334,
+      "imageSha256": "8cdb8c2c932a4d4ce8793361195ad741bf3dd22c8fb69c4d701c9e08b2072572",
+      "audioDurationSeconds": 7.776
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "Yıldızların Galaksilerin sahibine gerçekten dayanan insan her türlü hastalık bela musibeti çok rahat atlatır.",
+      "chapter": "Şefkatli Sultan",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Yıldızların Galaksilerin sahibine gerçekten dayanan insan her türlü hastalık bela musibeti çok rahat atlatır.",
+          "startSeconds": 59.242,
+          "endSeconds": 66.776
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 1769,
+      "endFrame": 2057,
+      "startSeconds": 58.96666666666667,
+      "endSeconds": 68.56666666666666,
+      "durationSeconds": 9.599999999999994,
+      "imageSha256": "d9e5c10df17c31fa212558b2b5bfd1be9f026fbad61b525233062747df2a1351",
+      "audioDurationSeconds": 9.624
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "id": "toprak-bitkiler",
+  "title": "Toprak ve Bitkiler",
+  "order": 40,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; bölüm başlığı ilk sahnede okunur, ayet künyeleri okunmaz. Dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "5be02a3204c2396ee9983a3fdce018f693e7271e8f4011685b85d4379b83183d",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "toprak-bitkiler-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 5501,
+  "durationSeconds": 183.36666666666667,
+  "masterAudioSha256": "b368b74299fb467355fc868b463ef25883fa4819205a073ddf3b8819061a70cb",
+  "videoSha256": "a43f86391cb949fe62ab591f6fc32d7410c54996c1b4e1152651bff26994c258",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Hayatımızın devamı için toprağa, bitkilere ihtiyacımız vardır.",
+      "chapter": "Toprak ve Bitkiler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hayatımızın devamı için toprağa, bitkilere ihtiyacımız vardır.",
+          "startSeconds": 0.4,
+          "endSeconds": 4.555
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 145,
+      "startSeconds": 0.0,
+      "endSeconds": 4.833333333333333,
+      "durationSeconds": 4.833333333333333,
+      "imageSha256": "da661d164d74d03c0ef158dc28e1578a7476030a5fe3b6d42e7932eaffcc9e61",
+      "audioDurationSeconds": 4.872
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Toprak: Canlıların yaşaması için vazgeçilmez unsurlardandır. Bütün canlıların beslendiği kaynakların ana deposudur. Eksikliğinde hayat son bulur. İnsanların temel besin kaynaklarından birisi de bitkilerdir.",
+      "chapter": "Toprak ve Bitkiler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Toprak: Canlıların yaşaması için vazgeçilmez unsurlardandır. Bütün canlıların beslendiği kaynakların ana deposudur. Eksikliğinde hayat son bulur. İnsanların temel besin kaynaklarından birisi de bitkilerdir.",
+          "startSeconds": 5.105,
+          "endSeconds": 18.899
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 145,
+      "endFrame": 575,
+      "startSeconds": 4.833333333333333,
+      "endSeconds": 19.166666666666668,
+      "durationSeconds": 14.333333333333336,
+      "imageSha256": "bbf66e3c30123e13079c1c08af58c4854186d6f299c79c594746833ac076b914",
+      "audioDurationSeconds": 14.376
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Akılsız, cansız, şuursuz; toprak, hava, su ve güneşin bir araya gelip bitkileri yapması mümkün değildir. Şekerin elde edilmesi için geniş bir alanda şeker fabrikası kurulması lazım.",
+      "chapter": "Toprak ve Bitkiler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Akılsız, cansız, şuursuz; toprak, hava, su ve güneşin bir araya gelip bitkileri yapması mümkün değildir. Şekerin elde edilmesi için geniş bir alanda şeker fabrikası kurulması lazım.",
+          "startSeconds": 19.449,
+          "endSeconds": 32.762
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 575,
+      "endFrame": 991,
+      "startSeconds": 19.166666666666668,
+      "endSeconds": 33.03333333333333,
+      "durationSeconds": 13.866666666666664,
+      "imageSha256": "5fbd44aee4a28b1476b35ba38ce9a6e8e6701948d4dbd8e0cba71e52bb14754a",
+      "audioDurationSeconds": 13.896
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Fabrikanın kurulması için bir sürü mühendis, işçi, makine, malzeme ve binlerce insana ihtiyaç vardır. Fabrika kurulduktan sonra tarladan çıkarılan ham madde olan şeker pancarı bir taraftan verilir, diğer taraftan şeker çıkar.",
+      "chapter": "Toprak ve Bitkiler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Fabrikanın kurulması için bir sürü mühendis, işçi, makine, malzeme ve binlerce insana ihtiyaç vardır. Fabrika kurulduktan sonra tarladan çıkarılan ham madde olan şeker pancarı bir taraftan verilir, diğer taraftan şeker çıkar.",
+          "startSeconds": 33.312,
+          "endSeconds": 48.502
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 991,
+      "endFrame": 1463,
+      "startSeconds": 33.03333333333333,
+      "endSeconds": 48.766666666666666,
+      "durationSeconds": 15.733333333333334,
+      "imageSha256": "7988881aac975ee17d7cda1aca252353d6a3c49fab89d37434945217e851f324",
+      "audioDurationSeconds": 15.768
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Şeker fabrikası şeker pancarını, şekere dönüştürmektedir. Ham madde ile ürün arasında benzerlik var ikisi de tatlıdır. Şeker pancarı da tatlı, şeker de tatlıdır.",
+      "chapter": "Toprak ve Bitkiler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Şeker fabrikası şeker pancarını, şekere dönüştürmektedir. Ham madde ile ürün arasında benzerlik var ikisi de tatlıdır. Şeker pancarı da tatlı, şeker de tatlıdır.",
+          "startSeconds": 49.052,
+          "endSeconds": 60.54
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 1463,
+      "endFrame": 1824,
+      "startSeconds": 48.766666666666666,
+      "endSeconds": 60.8,
+      "durationSeconds": 12.033333333333331,
+      "imageSha256": "4be413452e419cad3bd89ccf0c0c1cb620b0563835ba54263058b5ae3b173305",
+      "audioDurationSeconds": 12.072
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Oysa patlıcan, acı biber, tatlı biber, ekşi nar, tatlı nar, karpuz, kavun, elma, armut, incir, üzüm vb. ürünlerin; ham maddeleri topraktır. Ham maddeleri olan toprakla hiçbir benzerlikleri yoktur.",
+      "chapter": "Toprak ve Bitkiler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Oysa patlıcan, acı biber, tatlı biber, ekşi nar, tatlı nar, karpuz, kavun, elma, armut, incir, üzüm vb. ürünlerin; ham maddeleri topraktır. Ham maddeleri olan toprakla hiçbir benzerlikleri yoktur.",
+          "startSeconds": 61.09,
+          "endSeconds": 78.081
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1824,
+      "endFrame": 2351,
+      "startSeconds": 60.8,
+      "endSeconds": 78.36666666666666,
+      "durationSeconds": 17.566666666666663,
+      "imageSha256": "f64d6c82cf65f6d943ca5f1a5bccf239f0cb29cf6082a4a61daf7a7a32981d7f",
+      "audioDurationSeconds": 17.592
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Toprağı; karpuza, kavuna, ekşi nara, tatlı nara, elmaya, armuta, incire, üzüme çeviren; güneş, hava, sudan oluşan; akılsız, şuursuz kâinat fabrikası mı?",
+      "chapter": "Toprak ve Bitkiler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Toprağı; karpuza, kavuna, ekşi nara, tatlı nara, elmaya, armuta, incire, üzüme çeviren; güneş, hava, sudan oluşan; akılsız, şuursuz kâinat fabrikası mı?",
+          "startSeconds": 78.631,
+          "endSeconds": 92.864
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 2351,
+      "endFrame": 2794,
+      "startSeconds": 78.36666666666666,
+      "endSeconds": 93.13333333333334,
+      "durationSeconds": 14.76666666666668,
+      "imageSha256": "e3454e96f11ede5d38141e27625b3e5e652c8abe70c93ee7e63f5f23a73a9eb1",
+      "audioDurationSeconds": 14.808
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "Bir şeker fabrikasını dahi işleten bir sürü akıl, şuur, güç, kuvvet, can sahibi mühendisler, teknikerler, teknisyenler, işçiler vardır.",
+      "chapter": "Toprak ve Bitkiler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bir şeker fabrikasını dahi işleten bir sürü akıl, şuur, güç, kuvvet, can sahibi mühendisler, teknikerler, teknisyenler, işçiler vardır.",
+          "startSeconds": 93.414,
+          "endSeconds": 103.819
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 2794,
+      "endFrame": 3123,
+      "startSeconds": 93.13333333333334,
+      "endSeconds": 104.1,
+      "durationSeconds": 10.966666666666654,
+      "imageSha256": "3b312651bbe04334b4579822bb6345753445c73b135ee0945bfd9dca65393c54",
+      "audioDurationSeconds": 10.992
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "Ham maddesi toprak olan ürünlerden; karpuz, kavun, ekşi nar, tatlı nar, elma, armut, incir, üzüm, 300 bin bitki âleminin toprakla hiçbir benzerliği yoktur.",
+      "chapter": "Toprak ve Bitkiler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ham maddesi toprak olan ürünlerden; karpuz, kavun, ekşi nar, tatlı nar, elma, armut, incir, üzüm, 300 bin bitki âleminin toprakla hiçbir benzerliği yoktur.",
+          "startSeconds": 104.369,
+          "endSeconds": 117.141
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 3123,
+      "endFrame": 3522,
+      "startSeconds": 104.1,
+      "endSeconds": 117.4,
+      "durationSeconds": 13.300000000000011,
+      "imageSha256": "cd57fc935364c9b30ca81ad5c2d7b5bfcd72a3f86801b2132f10dcf7080eac87",
+      "audioDurationSeconds": 13.344
+    },
+    {
+      "number": 10,
+      "speaker": "Anlatıcı",
+      "text": "Topraktan; karpuzu, kavunu, inciri, üzümü, ekşi narı, tatlı narı, acı biberi, tatlı biberi yapan kim? Akılsız, toprak, hava, su, güneş mi? Bütün akıl sahipleri insanlar bir araya gelse bir nar tanesini yapamazlar.",
+      "chapter": "Toprak ve Bitkiler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Topraktan; karpuzu, kavunu, inciri, üzümü, ekşi narı, tatlı narı, acı biberi, tatlı biberi yapan kim? Akılsız, toprak, hava, su, güneş mi? Bütün akıl sahipleri insanlar bir araya gelse bir nar tanesini yapamazlar.",
+          "startSeconds": 117.691,
+          "endSeconds": 135.396
+        }
+      ],
+      "sourceImage": "10.jpg",
+      "imageFile": "gorseller/10-gorsel.jpg",
+      "image": "gorseller/10-gorsel.jpg",
+      "audioFile": "sesler/10-sahne.mp3",
+      "speechTextFile": "10-seslendirme.txt",
+      "startFrame": 3522,
+      "endFrame": 4070,
+      "startSeconds": 117.4,
+      "endSeconds": 135.66666666666666,
+      "durationSeconds": 18.26666666666665,
+      "imageSha256": "c7de0d96649c3eefe4cce4dd7fc4a93c531a8b1b4691a65aafba806d7e09a5c9",
+      "audioDurationSeconds": 18.312
+    },
+    {
+      "number": 11,
+      "speaker": "Anlatıcı",
+      "text": "Akıl sahibi olan bütün insanların bir araya gelmesi ile yapamadığı narı; akılsız, şuursuz, cansız toprak, hava, su, güneş de elbette yapamaz.",
+      "chapter": "Toprak ve Bitkiler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Akıl sahibi olan bütün insanların bir araya gelmesi ile yapamadığı narı; akılsız, şuursuz, cansız toprak, hava, su, güneş de elbette yapamaz.",
+          "startSeconds": 135.946,
+          "endSeconds": 146.813
+        }
+      ],
+      "sourceImage": "11.jpg",
+      "imageFile": "gorseller/11-gorsel.jpg",
+      "image": "gorseller/11-gorsel.jpg",
+      "audioFile": "sesler/11-sahne.mp3",
+      "speechTextFile": "11-seslendirme.txt",
+      "startFrame": 4070,
+      "endFrame": 4413,
+      "startSeconds": 135.66666666666666,
+      "endSeconds": 147.1,
+      "durationSeconds": 11.433333333333337,
+      "imageSha256": "0a097c2a4de99f775c13e80d3a38318d5efa9658b2f884acfa1f138aa834c61a",
+      "audioDurationSeconds": 11.472
+    },
+    {
+      "number": 12,
+      "speaker": "Anlatıcı",
+      "text": "Öyleyse; Dünya’yı, Güneş’i, yıldızları, galaksileri, insanları, hayvanları, bütün varlıkları 118 elementten yapan güç, kuvvet, kudret; kim ise toprağı bitkilere dönüştüren, topraktan bitkileri yapan da O’ dur.",
+      "chapter": "Toprak ve Bitkiler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Öyleyse; Dünya’yı, Güneş’i, yıldızları, galaksileri, insanları, hayvanları, bütün varlıkları 118 elementten yapan güç, kuvvet, kudret; kim ise toprağı bitkilere dönüştüren, topraktan bitkileri yapan da O’ dur.",
+          "startSeconds": 147.363,
+          "endSeconds": 164.059
+        }
+      ],
+      "sourceImage": "12.jpg",
+      "imageFile": "gorseller/12-gorsel.jpg",
+      "image": "gorseller/12-gorsel.jpg",
+      "audioFile": "sesler/12-sahne.mp3",
+      "speechTextFile": "12-seslendirme.txt",
+      "startFrame": 4413,
+      "endFrame": 4930,
+      "startSeconds": 147.1,
+      "endSeconds": 164.33333333333334,
+      "durationSeconds": 17.23333333333335,
+      "imageSha256": "fb0399335f73659388c50342ae182f03dfc3bc9e231d32818a25f0f7ae2b4a74",
+      "audioDurationSeconds": 17.28
+    },
+    {
+      "number": 13,
+      "speaker": "Anlatıcı",
+      "text": "Akılsız, şuursuz, cansız toprağı yoktan var edip sonra bu toprağın; üç yüz bin çeşit bitkiye dönüştürülmesi, bu topraktan üç yüz bin çeşit bitki yaratılması, ne büyük bir güç, kuvvet, kudret sahibi bir yaratıcının varlığına, işaret etmez mi?",
+      "chapter": "Toprak ve Bitkiler",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Akılsız, şuursuz, cansız toprağı yoktan var edip sonra bu toprağın; üç yüz bin çeşit bitkiye dönüştürülmesi, bu topraktan üç yüz bin çeşit bitki yaratılması, ne büyük bir güç, kuvvet, kudret sahibi bir yaratıcının varlığına, işaret etmez mi?",
+          "startSeconds": 164.609,
+          "endSeconds": 181.556
+        }
+      ],
+      "sourceImage": "13.jpg",
+      "imageFile": "gorseller/13-gorsel.jpg",
+      "image": "gorseller/13-gorsel.jpg",
+      "audioFile": "sesler/13-sahne.mp3",
+      "speechTextFile": "13-seslendirme.txt",
+      "startFrame": 4930,
+      "endFrame": 5501,
+      "startSeconds": 164.33333333333334,
+      "endSeconds": 183.36666666666667,
+      "durationSeconds": 19.03333333333333,
+      "imageSha256": "09d757e00756b26f56855004fb4306b595bd71304afdbb393f4d43b9c5d0efe4",
+      "audioDurationSeconds": 19.056
+    }
+  ]
+}

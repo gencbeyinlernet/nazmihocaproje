@@ -1,0 +1,241 @@
+{
+  "id": "bahce-duvari",
+  "title": "Bir Bahçe Duvarı Ustasız Olur mu?",
+  "order": 22,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "e45622d45bf7c27da9f2a7e14bfa8cc4d0bddba769408a50060588acfccae173",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "bahce-duvari-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 2396,
+  "durationSeconds": 79.86666666666666,
+  "masterAudioSha256": "5e50a671f044c7b52e51cd46586b1be073e9a8fcd40fd309024635d59b83e570",
+  "videoSha256": "2366e4ff30cc43169cf435e4d3c494885a082074448513f47dcbd19f100b1938",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Bir bahçe duvarı ustasız, tesadüfen, kendi kendine meydana gelebilir mi?",
+      "chapter": "Bir Bahçe Duvarı Ustasız Olur mu?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bir bahçe duvarı ustasız, tesadüfen, kendi kendine meydana gelebilir mi?",
+          "startSeconds": 0.4,
+          "endSeconds": 4.938
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 156,
+      "startSeconds": 0.0,
+      "endSeconds": 5.2,
+      "durationSeconds": 5.2,
+      "imageSha256": "38a68076e9208ead878024b8e4de05b1a67c8f4b3ab912ea23b62cf412997152",
+      "audioDurationSeconds": 5.232
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Bahçe duvarının meydana gelebilmesi iki şekilde olur: 1. Aklı, şuuru, gücü, kuvveti olan, duvar örme sanatını, ilmini bilen ve malzemeleri olan birisi tarafından yapılması lazım.",
+      "chapter": "Bir Bahçe Duvarı Ustasız Olur mu?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bahçe duvarının meydana gelebilmesi iki şekilde olur: 1. Aklı, şuuru, gücü, kuvveti olan, duvar örme sanatını, ilmini bilen ve malzemeleri olan birisi tarafından yapılması lazım.",
+          "startSeconds": 5.488,
+          "endSeconds": 18.391
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 156,
+      "endFrame": 560,
+      "startSeconds": 5.2,
+      "endSeconds": 18.666666666666668,
+      "durationSeconds": 13.466666666666669,
+      "imageSha256": "60ac8fa122a90843204e6bc740d16ae11df4b67f6a65e4db1597cb4b3fdd7465",
+      "audioDurationSeconds": 13.512
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "2. Her bir tuğlanın hem kendi kendini, hem diğer tuğlaları tanıyacak; hem kendinin, hem diğer tuğlaların nereye yerleşeceğini bilecek; bir akla, ilme sahip olması lazım olduğu gibi,",
+      "chapter": "Bir Bahçe Duvarı Ustasız Olur mu?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "2. Her bir tuğlanın hem kendi kendini, hem diğer tuğlaları tanıyacak; hem kendinin, hem diğer tuğlaların nereye yerleşeceğini bilecek; bir akla, ilme sahip olması lazım olduğu gibi,",
+          "startSeconds": 18.941,
+          "endSeconds": 31.624
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 560,
+      "endFrame": 957,
+      "startSeconds": 18.666666666666668,
+      "endSeconds": 31.9,
+      "durationSeconds": 13.23333333333333,
+      "imageSha256": "9f0ee9ce8ef3da28d7b33c81d71caee4a9036eaadba85d5fc5565170514cf836",
+      "audioDurationSeconds": 13.272
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "sırası geldiğinde de bir hamleyle sıçrayıp yerine yerleşmesi lazım ki duvar tesadüfen kendi kendine meydana gelebilsin.",
+      "chapter": "Bir Bahçe Duvarı Ustasız Olur mu?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "sırası geldiğinde de bir hamleyle sıçrayıp yerine yerleşmesi lazım ki duvar tesadüfen kendi kendine meydana gelebilsin.",
+          "startSeconds": 32.174,
+          "endSeconds": 39.59
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 957,
+      "endFrame": 1196,
+      "startSeconds": 31.9,
+      "endSeconds": 39.86666666666667,
+      "durationSeconds": 7.966666666666669,
+      "imageSha256": "8d1dfa5bde4892409dcb8502c516c7f1ae2d91037147fb45828356a5650d3b09",
+      "audioDurationSeconds": 7.992
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Oysa hiçbir tuğlanın başında ne böyle bir akıl, ne böyle bir ilim, ne de böyle bir güç, kuvvet, kudret vardır.",
+      "chapter": "Bir Bahçe Duvarı Ustasız Olur mu?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Oysa hiçbir tuğlanın başında ne böyle bir akıl, ne böyle bir ilim, ne de böyle bir güç, kuvvet, kudret vardır.",
+          "startSeconds": 40.14,
+          "endSeconds": 48.427
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 1196,
+      "endFrame": 1461,
+      "startSeconds": 39.86666666666667,
+      "endSeconds": 48.7,
+      "durationSeconds": 8.833333333333336,
+      "imageSha256": "bbf66e3c30123e13079c1c08af58c4854186d6f299c79c594746833ac076b914",
+      "audioDurationSeconds": 8.88
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Bir bahçe duvarının dahi tesadüfen kendi kendine meydana geldiği iddiasına inanabilmemiz için aklımızı kaybetmemiz gerekir.",
+      "chapter": "Bir Bahçe Duvarı Ustasız Olur mu?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bir bahçe duvarının dahi tesadüfen kendi kendine meydana geldiği iddiasına inanabilmemiz için aklımızı kaybetmemiz gerekir.",
+          "startSeconds": 48.977,
+          "endSeconds": 56.591
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1461,
+      "endFrame": 1706,
+      "startSeconds": 48.7,
+      "endSeconds": 56.86666666666667,
+      "durationSeconds": 8.166666666666664,
+      "imageSha256": "09bd15d8b05094ad30a59d760435901fc42fff2b0d3f143cbe7268481e589abb",
+      "audioDurationSeconds": 8.208
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Bir bahçe duvarının yapımı dahi; aklı, şuuru, duvar örme ilmi olan bir ustanın varlığına işaret ediyorsa;",
+      "chapter": "Bir Bahçe Duvarı Ustasız Olur mu?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bir bahçe duvarının yapımı dahi; aklı, şuuru, duvar örme ilmi olan bir ustanın varlığına işaret ediyorsa;",
+          "startSeconds": 57.141,
+          "endSeconds": 64.517
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1706,
+      "endFrame": 1944,
+      "startSeconds": 56.86666666666667,
+      "endSeconds": 64.8,
+      "durationSeconds": 7.93333333333333,
+      "imageSha256": "38a68076e9208ead878024b8e4de05b1a67c8f4b3ab912ea23b62cf412997152",
+      "audioDurationSeconds": 7.968
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "koca dünyayı; yoktan var eden, bitkilerle, ağaçlarla, otlarla, çiçeklerle döşeyen ustanın; ne büyük usta, ne büyük sanatkâr, ne büyük bir yaratıcı olduğuna işaret etmez mi?",
+      "chapter": "Bir Bahçe Duvarı Ustasız Olur mu?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "koca dünyayı; yoktan var eden, bitkilerle, ağaçlarla, otlarla, çiçeklerle döşeyen ustanın; ne büyük usta, ne büyük sanatkâr, ne büyük bir yaratıcı olduğuna işaret etmez mi?",
+          "startSeconds": 65.067,
+          "endSeconds": 78.063
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 1944,
+      "endFrame": 2396,
+      "startSeconds": 64.8,
+      "endSeconds": 79.86666666666666,
+      "durationSeconds": 15.066666666666663,
+      "imageSha256": "8cdb8c2c932a4d4ce8793361195ad741bf3dd22c8fb69c4d701c9e08b2072572",
+      "audioDurationSeconds": 15.096
+    }
+  ]
+}

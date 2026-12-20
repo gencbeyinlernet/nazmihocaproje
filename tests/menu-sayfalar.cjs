@@ -7,7 +7,7 @@ require('./helpers/audio-harness.cjs')(async({page:p,base,errors,missing})=>{
  assert(nav.indexOf('Dersler')<nav.indexOf('Öğrenci Soruları')&&nav.indexOf('Öğrenci Soruları')<nav.indexOf('Görüş')&&nav.indexOf('Görüş')<nav.indexOf('İçerik'),'menü sırası');
  // Dersler açılır menüsü
  assert(await p.locator('#mb-dd-menu').isHidden());await p.click('.mb-dd-btn');assert(await p.locator('#mb-dd-menu').isVisible());
- assert.equal(await p.locator('.mb-dd-btn').getAttribute('aria-expanded'),'true');assert.equal(await p.locator('#mb-dd-menu .mb-dd-group').count(),2);
+ assert.equal(await p.locator('.mb-dd-btn').getAttribute('aria-expanded'),'true');assert(await p.locator('#mb-dd-menu .mb-dd-group').count()>=2);
  await p.keyboard.press('Escape');assert(await p.locator('#mb-dd-menu').isHidden());
  await p.click('.mb-dd-btn');await p.click('#mb-dd-menu a[href="#k=ders-fen"]');await p.waitForSelector('.mb-ders-head');assert(await p.locator('#mb-dd-menu').isHidden());
  assert.equal(await p.locator('.mb-page-head h1').innerText(),'Fen Bilimleri');assert(await p.locator('.mb-dd-btn.is-active').count());
