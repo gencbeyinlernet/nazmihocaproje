@@ -1,0 +1,214 @@
+{
+  "id": "atmosfer-tavan",
+  "title": "Kur'an ve Bilim: Atmosfer",
+  "order": 50,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; bölüm başlığı ilk sahnede okunur, ayet künyeleri okunmaz. Dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "10f9b0bd326edb0cf311247ec13cbac5e4226d46eedda3ed019b752e5c63d74f",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "atmosfer-tavan-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 2600,
+  "durationSeconds": 86.66666666666667,
+  "masterAudioSha256": "65bc5fedaeb35c73c99884db9366f3237cdb20c5f8d64dfd1aab21ef00f40599",
+  "videoSha256": "28ea8b92ac203bff14ff35216921608dbf135f800d197cab70cc8b59747c12aa",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Kur'an’ın 1400 yıl önce atmosfere işaret etmesi, Kur’an’ın Allah kelamı olduğunun delillerindendir.",
+      "chapter": "Kur'an ve Bilim: Atmosfer",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kur'an’ın 1400 yıl önce atmosfere işaret etmesi, Kur’an’ın Allah kelamı olduğunun delillerindendir.",
+          "startSeconds": 0.4,
+          "endSeconds": 7.125
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 222,
+      "startSeconds": 0.0,
+      "endSeconds": 7.4,
+      "durationSeconds": 7.4,
+      "imageSha256": "f0be2d98638e8a44c952589ccbd250673c8b030e1f8ba22504965f1377330251",
+      "audioDurationSeconds": 7.44
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Atmosfer, dünyamızı saran canlıların hem yaşam kaynağı hem de koruyucu kalkan görevi gören bir gaz kütlesidir. Yaşam için gerekli gazları bulundurur. Dünyanın aşırı ısınma ve soğumasını engeller.",
+      "chapter": "Kur'an ve Bilim: Atmosfer",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Atmosfer, dünyamızı saran canlıların hem yaşam kaynağı hem de koruyucu kalkan görevi gören bir gaz kütlesidir. Yaşam için gerekli gazları bulundurur. Dünyanın aşırı ısınma ve soğumasını engeller.",
+          "startSeconds": 7.675,
+          "endSeconds": 21.107
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 222,
+      "endFrame": 641,
+      "startSeconds": 7.4,
+      "endSeconds": 21.366666666666667,
+      "durationSeconds": 13.966666666666667,
+      "imageSha256": "c7268cc7e3c8febe340dd354fb0b2bc58334cfa4fd7855784e0fb1fb9cbe40bd",
+      "audioDurationSeconds": 13.992
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Güneş ışınlarının dağılmasını sağlayarak gölgede kalan kısımların da aydınlanmasını sağlar. Meteorolojik olayların görülmesini sağlar. Işığı, sesi, sıcaklığı geçirir ve iletilmelerini sağlar.",
+      "chapter": "Kur'an ve Bilim: Atmosfer",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Güneş ışınlarının dağılmasını sağlayarak gölgede kalan kısımların da aydınlanmasını sağlar. Meteorolojik olayların görülmesini sağlar. Işığı, sesi, sıcaklığı geçirir ve iletilmelerini sağlar.",
+          "startSeconds": 21.657,
+          "endSeconds": 34.66
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 641,
+      "endFrame": 1048,
+      "startSeconds": 21.366666666666667,
+      "endSeconds": 34.93333333333333,
+      "durationSeconds": 13.566666666666663,
+      "imageSha256": "51c1d8fb542bebbb62dddd61a31a6c5bfd1aa9ed9a166231c6cde83569b167a7",
+      "audioDurationSeconds": 13.608
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Uzaydan gelen meteorların parçalanmasını sağlar. Güneşten gelen zararlı ışınları tutan Ozon tabakası 1839 yılında C. F. Schönben tarafından keşfedilmiştir.",
+      "chapter": "Kur'an ve Bilim: Atmosfer",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Uzaydan gelen meteorların parçalanmasını sağlar. Güneşten gelen zararlı ışınları tutan Ozon tabakası 1839 yılında C. F. Schönben tarafından keşfedilmiştir.",
+          "startSeconds": 35.21,
+          "endSeconds": 46.263
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 1048,
+      "endFrame": 1396,
+      "startSeconds": 34.93333333333333,
+      "endSeconds": 46.53333333333333,
+      "durationSeconds": 11.600000000000001,
+      "imageSha256": "bf00a2a6ba7edd0686c269389b2494834ad612d9fd7e1c4a5d4d3707345938ac",
+      "audioDurationSeconds": 11.64
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Görüldüğü gibi atmosferin bu görevlerini yapmaması hayatımızın sonu demektir. Dolayısıyla Atmosfer hayatımızı koruyan bir tavan olarak yaratılmıştır.",
+      "chapter": "Kur'an ve Bilim: Atmosfer",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Görüldüğü gibi atmosferin bu görevlerini yapmaması hayatımızın sonu demektir. Dolayısıyla Atmosfer hayatımızı koruyan bir tavan olarak yaratılmıştır.",
+          "startSeconds": 46.813,
+          "endSeconds": 56.567
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 1396,
+      "endFrame": 1705,
+      "startSeconds": 46.53333333333333,
+      "endSeconds": 56.833333333333336,
+      "durationSeconds": 10.300000000000004,
+      "imageSha256": "8cdb8c2c932a4d4ce8793361195ad741bf3dd22c8fb69c4d701c9e08b2072572",
+      "audioDurationSeconds": 10.344
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Kur’an’ı Kerim’de Allah’u Teâlâ kullarına bu hususu “Gökyüzünü de korunmuş bir tavan yaptık. ” ayetiyle bildirmektedir.",
+      "chapter": "Kur'an ve Bilim: Atmosfer",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kur’an’ı Kerim’de Allah’u Teâlâ kullarına bu hususu “Gökyüzünü de korunmuş bir tavan yaptık. ” ayetiyle bildirmektedir.",
+          "startSeconds": 57.117,
+          "endSeconds": 65.29
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1705,
+      "endFrame": 1967,
+      "startSeconds": 56.833333333333336,
+      "endSeconds": 65.56666666666666,
+      "durationSeconds": 8.733333333333327,
+      "imageSha256": "887aaf2a09d0241353e6788c4bcffcdc1c34525d7df01dd053a5ee485c734187",
+      "audioDurationSeconds": 8.76
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Teleskopun ilk icadı dahi 1608 iken, ozon tabakası 1839 yılında keşfedilmişken Kur’an’ın 1400 yıl önce atmosfere işaret etmesi, Kur’an’ın Allah kelamı olduğunun ve Hz. Muhammed’in (s.a.v) Allah’ın peygamberi olduğunun delillerindendir.",
+      "chapter": "Kur'an ve Bilim: Atmosfer",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Teleskopun ilk icadı dahi 1608 iken, ozon tabakası 1839 yılında keşfedilmişken Kur’an’ın 1400 yıl önce atmosfere işaret etmesi, Kur’an’ın Allah kelamı olduğunun ve Hz. Muhammed’in (s.a.v) Allah’ın peygamberi olduğunun delillerindendir.",
+          "startSeconds": 65.84,
+          "endSeconds": 84.854
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1967,
+      "endFrame": 2600,
+      "startSeconds": 65.56666666666666,
+      "endSeconds": 86.66666666666667,
+      "durationSeconds": 21.10000000000001,
+      "imageSha256": "eb0de12c52abad65526e6925ef33ebe7751c595caec2c539340d1ccad59152f3",
+      "audioDurationSeconds": 21.12
+    }
+  ]
+}

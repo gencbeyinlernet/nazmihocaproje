@@ -1,0 +1,366 @@
+{
+  "id": "robot-yapan",
+  "title": "Robot mu Akıllı, Robotu Yapan mı?",
+  "order": 9,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "46a6844c0c8a4204dc11c8d1efbecb034dabef70383116ea8f75a0bc2f385937",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ],
+    "Marangoz çırağı": [
+      "Will"
+    ],
+    "İtiraz eden": [
+      "Charlie"
+    ],
+    "Öğretmen": [
+      "Matilda"
+    ],
+    "Öğrenciler": [
+      "Liam",
+      "Jessica",
+      "Laura",
+      "Will"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "robot-yapan-diyalog.mp4",
+  "fps": 30,
+  "frameCount": 2670,
+  "durationSeconds": 89.0,
+  "masterAudioSha256": "8534f0224fcbf0432bba839806ec3c77148e7f52bccf5ac5d8145f6adb933d03",
+  "videoSha256": "c219d11fc39292c046b742e923608aed072323a0e2429abb85189622d8c7970c",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Hiç akıl kabul eder mi ki, yapanı insan olan ve insanoğlu tarafından programlanan bir robot; insandan daha akıllı, daha mantıklı olsun, insandan daha iyi düşünsün.",
+      "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hiç akıl kabul eder mi ki, yapanı insan olan ve insanoğlu tarafından programlanan bir robot; insandan daha akıllı, daha mantıklı olsun, insandan daha iyi düşünsün.",
+          "startSeconds": 0.4,
+          "endSeconds": 11.221
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 345,
+      "startSeconds": 0.0,
+      "endSeconds": 11.5,
+      "durationSeconds": 11.5,
+      "imageSha256": "dc54d16cff8298017c46267f0870f804eae4160b057a10c519f6eaf61b221751",
+      "audioDurationSeconds": 11.544
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Aynen öyle de yaratanı Allah olan insan da elbette Allah’tan daha akıllı, daha mantıklı olamaz, daha iyi düşünemez.",
+      "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Aynen öyle de yaratanı Allah olan insan da elbette Allah’tan daha akıllı, daha mantıklı olamaz, daha iyi düşünemez.",
+          "startSeconds": 11.771,
+          "endSeconds": 19.724
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 345,
+      "endFrame": 600,
+      "startSeconds": 11.5,
+      "endSeconds": 20.0,
+      "durationSeconds": 8.5,
+      "imageSha256": "9c6b30c7c74f1ae6dd56df0e855897e3cce4103d1b06c903a2d0c4fec3be4cfa",
+      "audioDurationSeconds": 8.544
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Marangozluk mesleğini öğrenmek için bir marangoza giren insan ilk defa bir masa yapsa, bu kişi dese:",
+      "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Marangozluk mesleğini öğrenmek için bir marangoza giren insan ilk defa bir masa yapsa, bu kişi dese:",
+          "startSeconds": 20.274,
+          "endSeconds": 26.81
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 600,
+      "endFrame": 813,
+      "startSeconds": 20.0,
+      "endSeconds": 27.1,
+      "durationSeconds": 7.100000000000001,
+      "imageSha256": "e404142329a25cd87d2e4c5839ffba49eb4e523d667c681ba915e96cef7bd2b3",
+      "audioDurationSeconds": 7.128
+    },
+    {
+      "number": 4,
+      "speaker": "Marangoz çırağı",
+      "text": "Bakın bu masayı ilk defa yaptım. Aynısından ikinci masayı da yapabilirim.",
+      "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+      "lines": [
+        {
+          "speaker": "Marangoz çırağı",
+          "role": "marangoz",
+          "text": "Bakın bu masayı ilk defa yaptım. Aynısından ikinci masayı da yapabilirim.",
+          "startSeconds": 27.36,
+          "endSeconds": 32.12
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 813,
+      "endFrame": 972,
+      "startSeconds": 27.1,
+      "endSeconds": 32.4,
+      "durationSeconds": 5.299999999999997,
+      "imageSha256": "c1d6e2f363b436d42cf8c769d686b8b0a7583e3b1c314c1afa0b01f5f8ea2e8c",
+      "audioDurationSeconds": 5.328
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı / İtiraz eden",
+      "text": "Birisinin çıkıp Birinciyi yaptın ama ikinciyi yapamazsın! şeklinde bir iddiada bulunabilmesi için aklını kaybetmesi lazımdır.",
+      "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Birisinin çıkıp",
+          "startSeconds": 32.67,
+          "endSeconds": 33.745
+        },
+        {
+          "speaker": "İtiraz eden",
+          "role": "itiraz",
+          "text": "Birinciyi yaptın ama ikinciyi yapamazsın!",
+          "startSeconds": 34.025,
+          "endSeconds": 36.923
+        },
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "şeklinde bir iddiada bulunabilmesi için aklını kaybetmesi lazımdır.",
+          "startSeconds": 37.203,
+          "endSeconds": 41.336
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 972,
+      "endFrame": 1248,
+      "startSeconds": 32.4,
+      "endSeconds": 41.6,
+      "durationSeconds": 9.200000000000003,
+      "imageSha256": "d35b0ffb1e322bf1328d521dbe111e32e2be41aa6c67abaf3c51668a299a5102",
+      "audioDurationSeconds": 9.24
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Çünkü birincisini yapan ikincisini daha kolay yapacaktır. Zira bu işte daha da ustalaşmıştır.",
+      "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Çünkü birincisini yapan ikincisini daha kolay yapacaktır. Zira bu işte daha da ustalaşmıştır.",
+          "startSeconds": 41.886,
+          "endSeconds": 47.999
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1248,
+      "endFrame": 1448,
+      "startSeconds": 41.6,
+      "endSeconds": 48.266666666666666,
+      "durationSeconds": 6.666666666666664,
+      "imageSha256": "8d1dfa5bde4892409dcb8502c516c7f1ae2d91037147fb45828356a5650d3b09",
+      "audioDurationSeconds": 6.696
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Aynen öyle de; Allah’a; insanları yaratmak zor olsaydı, ilk yaratmak zor olurdu.",
+      "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Aynen öyle de; Allah’a; insanları yaratmak zor olsaydı, ilk yaratmak zor olurdu.",
+          "startSeconds": 48.549,
+          "endSeconds": 54.518
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1448,
+      "endFrame": 1644,
+      "startSeconds": 48.266666666666666,
+      "endSeconds": 54.8,
+      "durationSeconds": 6.533333333333331,
+      "imageSha256": "68b27ea708bfd4f840512155cf2da2da24f0b5ab537af3c19333c9fc052e7b26",
+      "audioDurationSeconds": 6.576
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "Hz. Âdem de dâhil olmak üzere, binlerce yıl, milyarlarca insanı imtihan için yoktan var etmiş, öldürdükten sonra da ikinci kez tekrar diriltecek, yaptıklarının hesabını soracak, imtihanı kazananı cennetine; kaybedeni, cehennemine koyacaktır.",
+      "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hz. Âdem de dâhil olmak üzere, binlerce yıl, milyarlarca insanı imtihan için yoktan var etmiş, öldürdükten sonra da ikinci kez tekrar diriltecek, yaptıklarının hesabını soracak, imtihanı kazananı cennetine; kaybedeni, cehennemine koyacaktır.",
+          "startSeconds": 55.068,
+          "endSeconds": 71.804
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 1644,
+      "endFrame": 2162,
+      "startSeconds": 54.8,
+      "endSeconds": 72.06666666666666,
+      "durationSeconds": 17.266666666666666,
+      "imageSha256": "8e6d1ca9b3ed83f7432becba0311b24f8304313a44f9f5895c1c2cfe0567eae2",
+      "audioDurationSeconds": 17.304
+    },
+    {
+      "number": 9,
+      "speaker": "Öğretmen / Anlatıcı / Öğrenciler",
+      "text": "Robot mu daha akıllı, robotu yapan mı? sorusuna elbette Robotu yapan. diyeceksiniz.",
+      "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+      "lines": [
+        {
+          "speaker": "Öğretmen",
+          "role": "soran",
+          "text": "Robot mu daha akıllı, robotu yapan mı?",
+          "startSeconds": 72.354,
+          "endSeconds": 75.429
+        },
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "sorusuna elbette",
+          "startSeconds": 75.709,
+          "endSeconds": 77.187
+        },
+        {
+          "speaker": "Öğrenciler",
+          "role": "koro",
+          "text": "Robotu yapan.",
+          "startSeconds": 77.467,
+          "endSeconds": 78.482
+        },
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "diyeceksiniz.",
+          "startSeconds": 78.762,
+          "endSeconds": 79.721
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 2162,
+      "endFrame": 2400,
+      "startSeconds": 72.06666666666666,
+      "endSeconds": 80.0,
+      "durationSeconds": 7.933333333333337,
+      "imageSha256": "cc1387fc3736938d0450e8084e4864227e1a66db3028423214abd65f6f213085",
+      "audioDurationSeconds": 7.968
+    },
+    {
+      "number": 10,
+      "speaker": "Öğretmen / Anlatıcı / Öğrenciler",
+      "text": "İnsan mı daha mantıklı düşünür, Allah mı? sorusuna elbette Allah! diyeceksiniz.",
+      "chapter": "Robot mu Akıllı, Robotu Yapan mı?",
+      "lines": [
+        {
+          "speaker": "Öğretmen",
+          "role": "soran",
+          "text": "İnsan mı daha mantıklı düşünür, Allah mı?",
+          "startSeconds": 80.271,
+          "endSeconds": 83.13
+        },
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "sorusuna elbette",
+          "startSeconds": 83.41,
+          "endSeconds": 84.888
+        },
+        {
+          "speaker": "Öğrenciler",
+          "role": "koro",
+          "text": "Allah!",
+          "startSeconds": 85.168,
+          "endSeconds": 85.947
+        },
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "diyeceksiniz.",
+          "startSeconds": 86.227,
+          "endSeconds": 87.186
+        }
+      ],
+      "sourceImage": "10.jpg",
+      "imageFile": "gorseller/10-gorsel.jpg",
+      "image": "gorseller/10-gorsel.jpg",
+      "audioFile": "sesler/10-sahne.mp3",
+      "speechTextFile": "10-seslendirme.txt",
+      "startFrame": 2400,
+      "endFrame": 2670,
+      "startSeconds": 80.0,
+      "endSeconds": 89.0,
+      "durationSeconds": 9.0,
+      "imageSha256": "9280a6ff4f6ec9d8c030b39c6dd2aed34836dc3979b0bfc874fb6671db4ed779",
+      "audioDurationSeconds": 9.024
+    }
+  ]
+}

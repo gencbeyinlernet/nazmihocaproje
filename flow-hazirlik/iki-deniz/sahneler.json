@@ -1,0 +1,268 @@
+{
+  "id": "iki-deniz",
+  "title": "Kur'an ve Bilim: İki Deniz",
+  "order": 51,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; bölüm başlığı ilk sahnede okunur, ayet künyeleri okunmaz. Dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "5fa39c0c9e385c7c46b719cab589dff7279e855b095ee79692a575d4bc3d13f6",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "iki-deniz-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 3958,
+  "durationSeconds": 131.93333333333334,
+  "masterAudioSha256": "433f620251606dacd7938b64595774fe339cb2dcbbdd8071d91c450214e46491",
+  "videoSha256": "1c1d33c51d2dfa02985631e09f8065a1cc907b15c47ce9e5fd419d1e6a66a1f8",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Kur'an’ın, iki denizin karışmaması için konan engelden bahsetmesi; Kur’an’ın Allah kelamı olduğunun delillerindendir.",
+      "chapter": "Kur'an ve Bilim: İki Deniz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kur'an’ın, iki denizin karışmaması için konan engelden bahsetmesi; Kur’an’ın Allah kelamı olduğunun delillerindendir.",
+          "startSeconds": 0.4,
+          "endSeconds": 7.963
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 247,
+      "startSeconds": 0.0,
+      "endSeconds": 8.233333333333333,
+      "durationSeconds": 8.233333333333333,
+      "imageSha256": "3a3f6d513d9431006cb090658c069ece2178c6742405414e0e9505c898c0675f",
+      "audioDurationSeconds": 8.28
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Denizaltı araştırmaları ile ünlü Fransız bilim adamı Kaptan Jacques Cousteau denizlerdeki su engelleri ile ilgili yaptığı araştırmaların sonucunu şöyle anlatmaktadır:",
+      "chapter": "Kur'an ve Bilim: İki Deniz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Denizaltı araştırmaları ile ünlü Fransız bilim adamı Kaptan Jacques Cousteau denizlerdeki su engelleri ile ilgili yaptığı araştırmaların sonucunu şöyle anlatmaktadır:",
+          "startSeconds": 8.513,
+          "endSeconds": 18.719
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 247,
+      "endFrame": 570,
+      "startSeconds": 8.233333333333333,
+      "endSeconds": 19.0,
+      "durationSeconds": 10.766666666666667,
+      "imageSha256": "da83c66af30396a54538c65654fce5beb43f25eb5439723e0c5548c519d7f3ab",
+      "audioDurationSeconds": 10.8
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "“Bazı araştırmacıların farklı deniz kütlelerini birbirinden ayıran engellerin bulunduğuna dair ileri sürdükleri görüşleri inceliyorduk. Çalışmalar sonucunda gördük ki Akdeniz’in kendine has tuzluluğu ve yoğunluğu var.",
+      "chapter": "Kur'an ve Bilim: İki Deniz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "“Bazı araştırmacıların farklı deniz kütlelerini birbirinden ayıran engellerin bulunduğuna dair ileri sürdükleri görüşleri inceliyorduk. Çalışmalar sonucunda gördük ki Akdeniz’in kendine has tuzluluğu ve yoğunluğu var.",
+          "startSeconds": 19.269,
+          "endSeconds": 32.272
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 570,
+      "endFrame": 976,
+      "startSeconds": 19.0,
+      "endSeconds": 32.53333333333333,
+      "durationSeconds": 13.533333333333331,
+      "imageSha256": "c179b340335b5a9984e0c8e123b80b72bd21036ecb96f4580e8f2c9532da06e0",
+      "audioDurationSeconds": 13.56
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Aynı zamanda kendine has canlıları barındırıyor. Sonra Atlas Okyanusu’ndaki su kütlesini inceledik ve Akdeniz’den tamamen farklı olduğunu gördük.",
+      "chapter": "Kur'an ve Bilim: İki Deniz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Aynı zamanda kendine has canlıları barındırıyor. Sonra Atlas Okyanusu’ndaki su kütlesini inceledik ve Akdeniz’den tamamen farklı olduğunu gördük.",
+          "startSeconds": 32.822,
+          "endSeconds": 42.04
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 976,
+      "endFrame": 1269,
+      "startSeconds": 32.53333333333333,
+      "endSeconds": 42.3,
+      "durationSeconds": 9.766666666666666,
+      "imageSha256": "294e01b987819f47f63f98dcada1b71ab9f3636329489b69396b99caa89a9267",
+      "audioDurationSeconds": 9.792
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Halbuki Cebeli Tarık Boğazı’nda birleşen bu iki denizin tuzluluk, yoğunluk ve sahip olduğu hayatiyet açısından eşit veya eşite yakın olması gerekiyordu. Oysaki bu iki deniz, birbirine yakın kısımlarda bile ayrı yapılara sahiptiler.",
+      "chapter": "Kur'an ve Bilim: İki Deniz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Halbuki Cebeli Tarık Boğazı’nda birleşen bu iki denizin tuzluluk, yoğunluk ve sahip olduğu hayatiyet açısından eşit veya eşite yakın olması gerekiyordu. Oysaki bu iki deniz, birbirine yakın kısımlarda bile ayrı yapılara sahiptiler.",
+          "startSeconds": 42.59,
+          "endSeconds": 57.807
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 1269,
+      "endFrame": 1742,
+      "startSeconds": 42.3,
+      "endSeconds": 58.06666666666667,
+      "durationSeconds": 15.766666666666673,
+      "imageSha256": "84178c5615641b853f9dbffd2313157df37bd726bf99d9c3ac62654c56c70f78",
+      "audioDurationSeconds": 15.792
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Bunun üzerine yapmış olduğumuz araştırmalarda bizi şaşkına çeviren bir durumla karşılaştık. Çünkü bu iki denizin karışmasına birleşme noktasında bulunan harika bir su perdesi engel oluyordu.",
+      "chapter": "Kur'an ve Bilim: İki Deniz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bunun üzerine yapmış olduğumuz araştırmalarda bizi şaşkına çeviren bir durumla karşılaştık. Çünkü bu iki denizin karışmasına birleşme noktasında bulunan harika bir su perdesi engel oluyordu.",
+          "startSeconds": 58.357,
+          "endSeconds": 69.637
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1742,
+      "endFrame": 2097,
+      "startSeconds": 58.06666666666667,
+      "endSeconds": 69.9,
+      "durationSeconds": 11.833333333333336,
+      "imageSha256": "43817bf40e404bfefe4dc09262b9d79015adfad3b659997d60d861663045960a",
+      "audioDurationSeconds": 11.88
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Aynı türden bir su engeli 1962 yılında Alman bilim adamları tarafından Aden Körfezi ile Kızıldeniz’in birleştiği Mendep Boğazı’nda da bulunmuştu.",
+      "chapter": "Kur'an ve Bilim: İki Deniz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Aynı türden bir su engeli 1962 yılında Alman bilim adamları tarafından Aden Körfezi ile Kızıldeniz’in birleştiği Mendep Boğazı’nda da bulunmuştu.",
+          "startSeconds": 70.187,
+          "endSeconds": 80.169
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 2097,
+      "endFrame": 2413,
+      "startSeconds": 69.9,
+      "endSeconds": 80.43333333333334,
+      "durationSeconds": 10.533333333333331,
+      "imageSha256": "99d1a62354643ee3d47043c1713761838c3ea5da656095de1461d413f3ef4370",
+      "audioDurationSeconds": 10.56
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "Daha sonraki incelemelerimizde farklı yapıdaki bütün denizlerin birleşme noktalarında aynı engelin bulunduğuna tanıklık ettik.” Kaptan Cousteau’yu şaşırtan bu durum, denizlerin birleşmesine rağmen suların karışmaması, 14 asır önceden Kur’an’da şöyle ifade edilmektedir.",
+      "chapter": "Kur'an ve Bilim: İki Deniz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Daha sonraki incelemelerimizde farklı yapıdaki bütün denizlerin birleşme noktalarında aynı engelin bulunduğuna tanıklık ettik.” Kaptan Cousteau’yu şaşırtan bu durum, denizlerin birleşmesine rağmen suların karışmaması, 14 asır önceden Kur’an’da şöyle ifade edilmektedir.",
+          "startSeconds": 80.719,
+          "endSeconds": 97.95
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 2413,
+      "endFrame": 2947,
+      "startSeconds": 80.43333333333334,
+      "endSeconds": 98.23333333333333,
+      "durationSeconds": 17.799999999999997,
+      "imageSha256": "3f5d3de6a9dac095a6803553a8f69ac1ed3142f84bdb5ef6cb5889b8cfcb8ecd",
+      "audioDurationSeconds": 17.832
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "“O, birinin suyu lezzetli ve tatlı, diğerininki tuzlu ve acı olan iki denizi salıverip aralarına da görünmez bir perde ve karışmalarını önleyici bir engel koyandır.” Görüldüğü gibi hiçbir sıvının tahlilinin yapılamadığı bir dönemde Kur’an’ın 1400 yıl önce denizlerin birleşmesine rağmen suların karışmamasından bahsetmesi; Kur’an’ın Allah kelamı olduğunun ve Hz. Muhammed’in (s.a.v) Allah’ın peygamberi olduğunun delillerindendir.",
+      "chapter": "Kur'an ve Bilim: İki Deniz",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "“O, birinin suyu lezzetli ve tatlı, diğerininki tuzlu ve acı olan iki denizi salıverip aralarına da görünmez bir perde ve karışmalarını önleyici bir engel koyandır.” Görüldüğü gibi hiçbir sıvının tahlilinin yapılamadığı bir dönemde Kur’an’ın 1400 yıl önce denizlerin birleşmesine rağmen suların karışmamasından bahsetmesi; Kur’an’ın Allah kelamı olduğunun ve Hz. Muhammed’in (s.a.v) Allah’ın peygamberi olduğunun delillerindendir.",
+          "startSeconds": 98.5,
+          "endSeconds": 130.14
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 2947,
+      "endFrame": 3958,
+      "startSeconds": 98.23333333333333,
+      "endSeconds": 131.93333333333334,
+      "durationSeconds": 33.7,
+      "imageSha256": "887aaf2a09d0241353e6788c4bcffcdc1c34525d7df01dd053a5ee485c734187",
+      "audioDurationSeconds": 33.744
+    }
+  ]
+}

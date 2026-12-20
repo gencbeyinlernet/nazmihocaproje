@@ -1,0 +1,673 @@
+{
+  "id": "ibadetin-hikmetleri",
+  "title": "İbadetin Hikmetleri",
+  "order": 47,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; bölüm başlığı ilk sahnede okunur, ayet künyeleri okunmaz. Dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "fb606b3fcb06951c4e1d415b92ebb7fedbc3003b6530b7222a04f550cc9efe20",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "ibadetin-hikmetleri-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 12904,
+  "durationSeconds": 430.1333333333333,
+  "masterAudioSha256": "d0ed499f9e9a13ee1f4737940ef50220ab0c27dcc923f5616fee45eeb64345a5",
+  "videoSha256": "9b1040e1b4055216759c058c476623bfa723df3fe3530161234ba7420b771e24",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "İbadet verilen nimetlere karşı bir şükrün ifadesidir.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İbadet verilen nimetlere karşı bir şükrün ifadesidir.",
+          "startSeconds": 0.4,
+          "endSeconds": 4.058
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 130,
+      "startSeconds": 0.0,
+      "endSeconds": 4.333333333333333,
+      "durationSeconds": 4.333333333333333,
+      "imageSha256": "b002bbfea6d5eecc563e105168c215035f01e50cd7268530c216dec927ac8c33",
+      "audioDurationSeconds": 4.368
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Allah; Kâinat’ı insan için yaratmış, Güneş’i insanlar için yakmaktadır. Güneş’in ısı ve ışınları ile insanı yakmaması için:",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Allah; Kâinat’ı insan için yaratmış, Güneş’i insanlar için yakmaktadır. Güneş’in ısı ve ışınları ile insanı yakmaması için:",
+          "startSeconds": 4.608,
+          "endSeconds": 13.576
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 130,
+      "endFrame": 416,
+      "startSeconds": 4.333333333333333,
+      "endSeconds": 13.866666666666667,
+      "durationSeconds": 9.533333333333335,
+      "imageSha256": "a95440f1cb736d30d7fa45b951276360a0637f19bce3f9a689c37e12b6a36218",
+      "audioDurationSeconds": 9.576
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "“Dünyayı kendi ekseni etrafında 1665 km hızla döndüren, Dünya’yı Güneş etrafından tabancanın ucundan çıkan merminin (tabancanın ucundan çıkan merminin hızı 1800 km/saat) hızından 60 kat daha hızlı yani 108 000 km hızla döndüren, atmosferi dünyamızın etrafına koruyucu bir kalkan olarak saran yine O’dur.” Dünya kendi ekseni etrafında ve Güneş etrafında bu hızla giderken dünya üzerindekilerin uzay boşluğuna fırlamasını engelleyen, uzayda milyarlarca yıldız ve gezegeni birbirine çarptırmadan gezdiren, insanların yemesi için toprağı 300 bin bitki, meyve ve sebzeye dönüştüren, insanların istifade etmeleri için denizde balıkları, karada hayvanları yaratan O’dur.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "“Dünyayı kendi ekseni etrafında 1665 km hızla döndüren, Dünya’yı Güneş etrafından tabancanın ucundan çıkan merminin (tabancanın ucundan çıkan merminin hızı 1800 km/saat) hızından 60 kat daha hızlı yani 108 000 km hızla döndüren, atmosferi dünyamızın etrafına koruyucu bir kalkan olarak saran yine O’dur.” Dünya kendi ekseni etrafında ve Güneş etrafında bu hızla giderken dünya üzerindekilerin uzay boşluğuna fırlamasını engelleyen, uzayda milyarlarca yıldız ve gezegeni birbirine çarptırmadan gezdiren, insanların yemesi için toprağı 300 bin bitki, meyve ve sebzeye dönüştüren, insanların istifade etmeleri için denizde balıkları, karada hayvanları yaratan O’dur.",
+          "startSeconds": 14.126,
+          "endSeconds": 61.869
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 416,
+      "endFrame": 1864,
+      "startSeconds": 13.866666666666667,
+      "endSeconds": 62.13333333333333,
+      "durationSeconds": 48.266666666666666,
+      "imageSha256": "58737d54141d3d3328f5acb68878c00e6f42878c406d26f157123637eb81ab3a",
+      "audioDurationSeconds": 48.312
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "İşte bu kadar nimetler şükür ister. İbadet verilen nimetlere karşı bir şükrün ifadesidir. Bu durumda Allah’ın âhirette vermeyi vadettiği bu nimetler, tamamen O’nun hususî ihsânı, fazl ve ikrâmıdır.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İşte bu kadar nimetler şükür ister. İbadet verilen nimetlere karşı bir şükrün ifadesidir. Bu durumda Allah’ın âhirette vermeyi vadettiği bu nimetler, tamamen O’nun hususî ihsânı, fazl ve ikrâmıdır.",
+          "startSeconds": 62.419,
+          "endSeconds": 76.856
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 1864,
+      "endFrame": 2314,
+      "startSeconds": 62.13333333333333,
+      "endSeconds": 77.13333333333334,
+      "durationSeconds": 15.000000000000007,
+      "imageSha256": "f64d6c82cf65f6d943ca5f1a5bccf239f0cb29cf6082a4a61daf7a7a32981d7f",
+      "audioDurationSeconds": 15.024
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Yoksa bizim yaptığımız ibâdet ve şükürlerin karşılığı ve ücreti değildir. 1.4.2.2. İbadet aynı zamanda bir imtihan sorusudur. Allah’ın emirlerini yapmak, yasaklarından kaçınmak ibadettir.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Yoksa bizim yaptığımız ibâdet ve şükürlerin karşılığı ve ücreti değildir. 1.4.2.2. İbadet aynı zamanda bir imtihan sorusudur. Allah’ın emirlerini yapmak, yasaklarından kaçınmak ibadettir.",
+          "startSeconds": 77.406,
+          "endSeconds": 92.439
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 2314,
+      "endFrame": 2781,
+      "startSeconds": 77.13333333333334,
+      "endSeconds": 92.7,
+      "durationSeconds": 15.566666666666663,
+      "imageSha256": "744d7afe8991fc83739ec72ed9dde97a7ac5b976ca3838300a3b8622a2862fb0",
+      "audioDurationSeconds": 15.6
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "İmtihan için Dünya okulana gönderilen insanlar bu ibadetlerle imtihan olmaktadır.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İmtihan için Dünya okulana gönderilen insanlar bu ibadetlerle imtihan olmaktadır.",
+          "startSeconds": 92.989,
+          "endSeconds": 98.386
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 2781,
+      "endFrame": 2960,
+      "startSeconds": 92.7,
+      "endSeconds": 98.66666666666667,
+      "durationSeconds": 5.966666666666669,
+      "imageSha256": "4c2ba3fb62bf86855a2ba5895b492856b9e7e44ca6da6f6518031bb5cbece791",
+      "audioDurationSeconds": 6.0
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Ahirette de Allah’ın emirlerini yapıp yapmadığı, yasaklarından kaçınıp kaçınmadığı hesabı sorulacak, tabiri caizse meleklerin çektiği kamera kayıtları ile karşılaştırılacak ona göre cennete veya cehennemdeki mekanına gönderilecektir.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ahirette de Allah’ın emirlerini yapıp yapmadığı, yasaklarından kaçınıp kaçınmadığı hesabı sorulacak, tabiri caizse meleklerin çektiği kamera kayıtları ile karşılaştırılacak ona göre cennete veya cehennemdeki mekanına gönderilecektir.",
+          "startSeconds": 98.936,
+          "endSeconds": 114.035
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 2960,
+      "endFrame": 3429,
+      "startSeconds": 98.66666666666667,
+      "endSeconds": 114.3,
+      "durationSeconds": 15.633333333333326,
+      "imageSha256": "d9c803c118c054cf4c92bb33de6338998928a8cfa382475a6a3cd0e6ca777dfc",
+      "audioDurationSeconds": 15.672
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "1.4.2.3. İbadet, ruhun gıdasıdır. Bütün kâinat insan için yaratılmıştır. Ancak; satılmak üzere tezgâha tavuk eti ile insan eti konsa, hiç kimse insan etine müşteri olmaz. Hani bütün kâinat insan için yaratılmıştı?",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "1.4.2.3. İbadet, ruhun gıdasıdır. Bütün kâinat insan için yaratılmıştır. Ancak; satılmak üzere tezgâha tavuk eti ile insan eti konsa, hiç kimse insan etine müşteri olmaz. Hani bütün kâinat insan için yaratılmıştı?",
+          "startSeconds": 114.585,
+          "endSeconds": 133.36
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 3429,
+      "endFrame": 4009,
+      "startSeconds": 114.3,
+      "endSeconds": 133.63333333333333,
+      "durationSeconds": 19.33333333333333,
+      "imageSha256": "6d2f66790bdcb11553efe91f0cca2cc712669e743bb59cb30c5d98fe00222397",
+      "audioDurationSeconds": 19.368
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "Oysa cisim itibariyle insan eti, insanın nazarında tavuktan daha değersizdir... Demek ki bütün kâinat insanın tavuktan daha değersiz bir cismi için yaratılmamıştır. Bütün kâinat insanın cismi içindeki ruhu için yaratılmıştır.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Oysa cisim itibariyle insan eti, insanın nazarında tavuktan daha değersizdir... Demek ki bütün kâinat insanın tavuktan daha değersiz bir cismi için yaratılmamıştır. Bütün kâinat insanın cismi içindeki ruhu için yaratılmıştır.",
+          "startSeconds": 133.91,
+          "endSeconds": 149.858
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 4009,
+      "endFrame": 4504,
+      "startSeconds": 133.63333333333333,
+      "endSeconds": 150.13333333333333,
+      "durationSeconds": 16.5,
+      "imageSha256": "aa47dad5ea5d19683548c3bb28dc7851a7259499d02171dca158db79ac9387f5",
+      "audioDurationSeconds": 16.536
+    },
+    {
+      "number": 10,
+      "speaker": "Anlatıcı",
+      "text": "Tavuktan daha değersiz cismin birçok yiyeceği gıdası var da (elma, armut, yumurta, süt vs. gibi) ruhun yiyeceği gıdası olmaz mı? Elbette olur. İşte insanın ruhunun gıdası da ibadettir, taattır, kulluktur. 1.4.2.4. İbadet günah kirleri ile hastalanan ruhumuzun ilacıdır.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Tavuktan daha değersiz cismin birçok yiyeceği gıdası var da (elma, armut, yumurta, süt vs. gibi) ruhun yiyeceği gıdası olmaz mı? Elbette olur. İşte insanın ruhunun gıdası da ibadettir, taattır, kulluktur. 1.4.2.4. İbadet günah kirleri ile hastalanan ruhumuzun ilacıdır.",
+          "startSeconds": 150.408,
+          "endSeconds": 173.225
+        }
+      ],
+      "sourceImage": "10.jpg",
+      "imageFile": "gorseller/10-gorsel.jpg",
+      "image": "gorseller/10-gorsel.jpg",
+      "audioFile": "sesler/10-sahne.mp3",
+      "speechTextFile": "10-seslendirme.txt",
+      "startFrame": 4504,
+      "endFrame": 5205,
+      "startSeconds": 150.13333333333333,
+      "endSeconds": 173.5,
+      "durationSeconds": 23.366666666666674,
+      "imageSha256": "f8fbae1f82cd0ced05c5b331fae13befd3eb546f6da19f84cd7f299f9a557aa2",
+      "audioDurationSeconds": 23.4
+    },
+    {
+      "number": 11,
+      "speaker": "Anlatıcı",
+      "text": "Bir hasta, o hastalık hakkında şefkatli bir doktorun ona faydalı ilaçları içirmek hususunda ettiği ısrara karşılık, doktora dese: -Senin ne ihtiyacın var, bana böyle ısrar ediyorsun? Bu sorunun ne kadar manasız olduğunu anlarsın.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bir hasta, o hastalık hakkında şefkatli bir doktorun ona faydalı ilaçları içirmek hususunda ettiği ısrara karşılık, doktora dese: -Senin ne ihtiyacın var, bana böyle ısrar ediyorsun? Bu sorunun ne kadar manasız olduğunu anlarsın.",
+          "startSeconds": 173.775,
+          "endSeconds": 188.77
+        }
+      ],
+      "sourceImage": "11.jpg",
+      "imageFile": "gorseller/11-gorsel.jpg",
+      "image": "gorseller/11-gorsel.jpg",
+      "audioFile": "sesler/11-sahne.mp3",
+      "speechTextFile": "11-seslendirme.txt",
+      "startFrame": 5205,
+      "endFrame": 5671,
+      "startSeconds": 173.5,
+      "endSeconds": 189.03333333333333,
+      "durationSeconds": 15.533333333333331,
+      "imageSha256": "d4080b420251cd5b7796ba5dfcfa43e4755efee19e65dd03f58459c35ebabee2",
+      "audioDurationSeconds": 15.576
+    },
+    {
+      "number": 12,
+      "speaker": "Anlatıcı",
+      "text": "Allah’ın da kullarını ibadet, taat, kulluk emri kullarına şefkatinin gereğidir. Evet, Cenab-ı Hak bizim ibadetimize ve hiçbir şeye muhtaç değil.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Allah’ın da kullarını ibadet, taat, kulluk emri kullarına şefkatinin gereğidir. Evet, Cenab-ı Hak bizim ibadetimize ve hiçbir şeye muhtaç değil.",
+          "startSeconds": 189.32,
+          "endSeconds": 199.709
+        }
+      ],
+      "sourceImage": "12.jpg",
+      "imageFile": "gorseller/12-gorsel.jpg",
+      "image": "gorseller/12-gorsel.jpg",
+      "audioFile": "sesler/12-sahne.mp3",
+      "speechTextFile": "12-seslendirme.txt",
+      "startFrame": 5671,
+      "endFrame": 6000,
+      "startSeconds": 189.03333333333333,
+      "endSeconds": 200.0,
+      "durationSeconds": 10.966666666666669,
+      "imageSha256": "a47b9b08b36e7b74a1038852fbe9607c4ddcce26b5edd4dbf66c011ad9a91ce5",
+      "audioDurationSeconds": 10.992
+    },
+    {
+      "number": 13,
+      "speaker": "Anlatıcı",
+      "text": "Fakat biz ibadete muhtacız, emredileni yapmamak, yasaklardan kaçınmamakla oluşan günah kirlerinin oluşturduğu manevi hastalıkları en iyi tedavi eden ilaç ibadettir, kulluktur. 1.4.2.5. İbadet dünya ve ahiret mutluluğunu en iyi temin eden emirler ve yasaklardır.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Fakat biz ibadete muhtacız, emredileni yapmamak, yasaklardan kaçınmamakla oluşan günah kirlerinin oluşturduğu manevi hastalıkları en iyi tedavi eden ilaç ibadettir, kulluktur. 1.4.2.5. İbadet dünya ve ahiret mutluluğunu en iyi temin eden emirler ve yasaklardır.",
+          "startSeconds": 200.259,
+          "endSeconds": 220.928
+        }
+      ],
+      "sourceImage": "13.jpg",
+      "imageFile": "gorseller/13-gorsel.jpg",
+      "image": "gorseller/13-gorsel.jpg",
+      "audioFile": "sesler/13-sahne.mp3",
+      "speechTextFile": "13-seslendirme.txt",
+      "startFrame": 6000,
+      "endFrame": 6636,
+      "startSeconds": 200.0,
+      "endSeconds": 221.2,
+      "durationSeconds": 21.19999999999999,
+      "imageSha256": "d210875503432a1bbcfddf4a34a6e3f871650030b7acd7e0d197944367774a13",
+      "audioDurationSeconds": 21.24
+    },
+    {
+      "number": 14,
+      "speaker": "Anlatıcı",
+      "text": "Allah’ın insanların eğilip kalkmasına, emirlerini yapmasına, yasaklarından kaçınmasına ihtiyacı yoktur; bunların Allah’ın şahsına, zatına bir faydası yoktur. İbadetin faydası kullaradır.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Allah’ın insanların eğilip kalkmasına, emirlerini yapmasına, yasaklarından kaçınmasına ihtiyacı yoktur; bunların Allah’ın şahsına, zatına bir faydası yoktur. İbadetin faydası kullaradır.",
+          "startSeconds": 221.478,
+          "endSeconds": 234.335
+        }
+      ],
+      "sourceImage": "14.jpg",
+      "imageFile": "gorseller/14-gorsel.jpg",
+      "image": "gorseller/14-gorsel.jpg",
+      "audioFile": "sesler/14-sahne.mp3",
+      "speechTextFile": "14-seslendirme.txt",
+      "startFrame": 6636,
+      "endFrame": 7038,
+      "startSeconds": 221.2,
+      "endSeconds": 234.6,
+      "durationSeconds": 13.400000000000006,
+      "imageSha256": "e19070a910655f7a9c675060d0e79a78ce549b080083493e0742be51646b925a",
+      "audioDurationSeconds": 13.44
+    },
+    {
+      "number": 15,
+      "speaker": "Anlatıcı",
+      "text": "İbadet yapan insan yani tuttuğu emirleri, kaçındığı yasakları kimin emri ile yaptığını düşünerek bu emir ve yasakların dışına çıktığında yaratıcısına hesap verme kaygısı, sancısı ile kimseye kötülük düşündürmemeye, kötülük yapmamaya, hep insanlara yardımcı olmaya, iyilik yapmaya çalışır.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İbadet yapan insan yani tuttuğu emirleri, kaçındığı yasakları kimin emri ile yaptığını düşünerek bu emir ve yasakların dışına çıktığında yaratıcısına hesap verme kaygısı, sancısı ile kimseye kötülük düşündürmemeye, kötülük yapmamaya, hep insanlara yardımcı olmaya, iyilik yapmaya çalışır.",
+          "startSeconds": 234.885,
+          "endSeconds": 254.064
+        }
+      ],
+      "sourceImage": "15.jpg",
+      "imageFile": "gorseller/15-gorsel.jpg",
+      "image": "gorseller/15-gorsel.jpg",
+      "audioFile": "sesler/15-sahne.mp3",
+      "speechTextFile": "15-seslendirme.txt",
+      "startFrame": 7038,
+      "endFrame": 7630,
+      "startSeconds": 234.6,
+      "endSeconds": 254.33333333333334,
+      "durationSeconds": 19.73333333333335,
+      "imageSha256": "887aaf2a09d0241353e6788c4bcffcdc1c34525d7df01dd053a5ee485c734187",
+      "audioDurationSeconds": 19.776
+    },
+    {
+      "number": 16,
+      "speaker": "Anlatıcı",
+      "text": "Dosdoğru olmaya, kul hakkı yememeye, gıybet, iftira, dedikodu gibi hususlardan kaçınmaya çalışır.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Dosdoğru olmaya, kul hakkı yememeye, gıybet, iftira, dedikodu gibi hususlardan kaçınmaya çalışır.",
+          "startSeconds": 254.614,
+          "endSeconds": 261.914
+        }
+      ],
+      "sourceImage": "16.jpg",
+      "imageFile": "gorseller/16-gorsel.jpg",
+      "image": "gorseller/16-gorsel.jpg",
+      "audioFile": "sesler/16-sahne.mp3",
+      "speechTextFile": "16-seslendirme.txt",
+      "startFrame": 7630,
+      "endFrame": 7866,
+      "startSeconds": 254.33333333333334,
+      "endSeconds": 262.2,
+      "durationSeconds": 7.866666666666646,
+      "imageSha256": "5e140316c525caf189ae0a7c2f9d45a47048b40aedc4797a5391966e0950fa55",
+      "audioDurationSeconds": 7.896
+    },
+    {
+      "number": 17,
+      "speaker": "Anlatıcı",
+      "text": "Bütün insanlar Allah’ın emirlerini yapmaya yasaklarından kaçınma ibadetine bu hassasiyet içerisinde oldukları takdirde dünyada da ahiretde de huzurlu mutlu olurlar. 1.4.2.6. İbadet şahsi kemalata sebep olmaktadır.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bütün insanlar Allah’ın emirlerini yapmaya yasaklarından kaçınma ibadetine bu hassasiyet içerisinde oldukları takdirde dünyada da ahiretde de huzurlu mutlu olurlar. 1.4.2.6. İbadet şahsi kemalata sebep olmaktadır.",
+          "startSeconds": 262.464,
+          "endSeconds": 280.301
+        }
+      ],
+      "sourceImage": "17.jpg",
+      "imageFile": "gorseller/17-gorsel.jpg",
+      "image": "gorseller/17-gorsel.jpg",
+      "audioFile": "sesler/17-sahne.mp3",
+      "speechTextFile": "17-seslendirme.txt",
+      "startFrame": 7866,
+      "endFrame": 8417,
+      "startSeconds": 262.2,
+      "endSeconds": 280.56666666666666,
+      "durationSeconds": 18.366666666666674,
+      "imageSha256": "02aef21e887fbeeceac8fe3c64d3507d25f2b94c2bd0ac6fbf62b6b54ea63311",
+      "audioDurationSeconds": 18.408
+    },
+    {
+      "number": 18,
+      "speaker": "Anlatıcı",
+      "text": "Diyanet İşleri Başkanlığı Yayınları arasında yer alan Bediüzzaman Said Nursi Hazretleri İşarat-ül İ'caz isimli eserinde; ibadetin şahsî kemalâta sebeb olduğunu şöyle izah etmektedir: ”İnsan cismen küçük, zaîf ve âciz olmakla beraber, hayvanattan addedildiği hâlde, pek yüksek bir ruhu taşıyor ve pek büyük bir istidada (kabiliyete) mâliktir (sahiptir).",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Diyanet İşleri Başkanlığı Yayınları arasında yer alan Bediüzzaman Said Nursi Hazretleri İşarat-ül İ'caz isimli eserinde; ibadetin şahsî kemalâta sebeb olduğunu şöyle izah etmektedir: ”İnsan cismen küçük, zaîf ve âciz olmakla beraber, hayvanattan addedildiği hâlde, pek yüksek bir ruhu taşıyor ve pek büyük bir istidada (kabiliyete) mâliktir (sahiptir).",
+          "startSeconds": 280.851,
+          "endSeconds": 306.95
+        }
+      ],
+      "sourceImage": "18.jpg",
+      "imageFile": "gorseller/18-gorsel.jpg",
+      "image": "gorseller/18-gorsel.jpg",
+      "audioFile": "sesler/18-sahne.mp3",
+      "speechTextFile": "18-seslendirme.txt",
+      "startFrame": 8417,
+      "endFrame": 9217,
+      "startSeconds": 280.56666666666666,
+      "endSeconds": 307.23333333333335,
+      "durationSeconds": 26.666666666666686,
+      "imageSha256": "eb0de12c52abad65526e6925ef33ebe7751c595caec2c539340d1ccad59152f3",
+      "audioDurationSeconds": 26.712
+    },
+    {
+      "number": 19,
+      "speaker": "Anlatıcı",
+      "text": "Hasredilmeyecek (sınırlandırılamayacak) derecede meyilleri (arzuları) vardır. Gayr-ı mütenahî(nihayetsiz) emeller sahibidir.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hasredilmeyecek (sınırlandırılamayacak) derecede meyilleri (arzuları) vardır. Gayr-ı mütenahî(nihayetsiz) emeller sahibidir.",
+          "startSeconds": 307.5,
+          "endSeconds": 316.53
+        }
+      ],
+      "sourceImage": "19.jpg",
+      "imageFile": "gorseller/19-gorsel.jpg",
+      "image": "gorseller/19-gorsel.jpg",
+      "audioFile": "sesler/19-sahne.mp3",
+      "speechTextFile": "19-seslendirme.txt",
+      "startFrame": 9217,
+      "endFrame": 9504,
+      "startSeconds": 307.23333333333335,
+      "endSeconds": 316.8,
+      "durationSeconds": 9.566666666666663,
+      "imageSha256": "9c6b30c7c74f1ae6dd56df0e855897e3cce4103d1b06c903a2d0c4fec3be4cfa",
+      "audioDurationSeconds": 9.6
+    },
+    {
+      "number": 20,
+      "speaker": "Anlatıcı",
+      "text": "Addedilemez(sayılamaz) fikirleri vardır ve gayr-ı mahdud(sınırsız) şeheviye(şehvete ait) ve gadabiye(öfkeye ait) gibi kuvveleri(duyguları) vardır.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Addedilemez(sayılamaz) fikirleri vardır ve gayr-ı mahdud(sınırsız) şeheviye(şehvete ait) ve gadabiye(öfkeye ait) gibi kuvveleri(duyguları) vardır.",
+          "startSeconds": 317.08,
+          "endSeconds": 328.349
+        }
+      ],
+      "sourceImage": "20.jpg",
+      "imageFile": "gorseller/20-gorsel.jpg",
+      "image": "gorseller/20-gorsel.jpg",
+      "audioFile": "sesler/20-sahne.mp3",
+      "speechTextFile": "20-seslendirme.txt",
+      "startFrame": 9504,
+      "endFrame": 9859,
+      "startSeconds": 316.8,
+      "endSeconds": 328.6333333333333,
+      "durationSeconds": 11.833333333333314,
+      "imageSha256": "c1772972025d46010cc1e2f4a44720b6000ebc05e608ba0b17d7ffca11e3293d",
+      "audioDurationSeconds": 11.88
+    },
+    {
+      "number": 21,
+      "speaker": "Anlatıcı",
+      "text": "Öyle acaib bir yaratılışı vardır ki, sanki bütün enva(nevilere)' ve âlemlere fihriste(özet) olarak yaratılmıştır.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Öyle acaib bir yaratılışı vardır ki, sanki bütün enva(nevilere)' ve âlemlere fihriste(özet) olarak yaratılmıştır.",
+          "startSeconds": 328.899,
+          "endSeconds": 337.681
+        }
+      ],
+      "sourceImage": "21.jpg",
+      "imageFile": "gorseller/21-gorsel.jpg",
+      "image": "gorseller/21-gorsel.jpg",
+      "audioFile": "sesler/21-sahne.mp3",
+      "speechTextFile": "21-seslendirme.txt",
+      "startFrame": 9859,
+      "endFrame": 10139,
+      "startSeconds": 328.6333333333333,
+      "endSeconds": 337.96666666666664,
+      "durationSeconds": 9.333333333333314,
+      "imageSha256": "fb0399335f73659388c50342ae182f03dfc3bc9e231d32818a25f0f7ae2b4a74",
+      "audioDurationSeconds": 9.36
+    },
+    {
+      "number": 22,
+      "speaker": "Anlatıcı",
+      "text": "İşte böyle bir insanın o yüksek ruhunu; İnbisat(genişleten) ettiren, ibadettir; İstidadlarını (kabiliyetleri) inkişaf ettiren (ortaya çıkaran), ibadettir; Meyillerini(arzularını) temyiz(arındırıp) ve tenzih(temizleyen) ettiren, ibadettir; Emellerini tahakkuk(gerçekleştiren) ettiren ibadettir; Fikirlerini tevsi(genişletme, yayma) ve intizam(tertip, düzen) altına alan, ibadettir; Şeheviye(şehvete ait) ve gazabiye(öfkeye ait) kuvvelerini(duygularını) hadd altına alan(frenliyen, sınırlayan), ibadettir; Zahirî ve bâtınî uzuvlarını ve duygularını kirleten tabiat paslarını izale eden, ibadettir; İnsanı mukadder olan kemalâtına yetiştiren, ibadettir; Abd (kul) ile Mabud (Allah) arasında en yüksek ve en latif(güzel) olan nisbet(yakınlık), ancak ibadettir.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İşte böyle bir insanın o yüksek ruhunu; İnbisat(genişleten) ettiren, ibadettir; İstidadlarını (kabiliyetleri) inkişaf ettiren (ortaya çıkaran), ibadettir; Meyillerini(arzularını) temyiz(arındırıp) ve tenzih(temizleyen) ettiren, ibadettir; Emellerini tahakkuk(gerçekleştiren) ettiren ibadettir; Fikirlerini tevsi(genişletme, yayma) ve intizam(tertip, düzen) altına alan, ibadettir; Şeheviye(şehvete ait) ve gazabiye(öfkeye ait) kuvvelerini(duygularını) hadd altına alan(frenliyen, sınırlayan), ibadettir; Zahirî ve bâtınî uzuvlarını ve duygularını kirleten tabiat paslarını izale eden, ibadettir; İnsanı mukadder olan kemalâtına yetiştiren, ibadettir; Abd (kul) ile Mabud (Allah) arasında en yüksek ve en latif(güzel) olan nisbet(yakınlık), ancak ibadettir.",
+          "startSeconds": 338.231,
+          "endSeconds": 397.808
+        }
+      ],
+      "sourceImage": "22.jpg",
+      "imageFile": "gorseller/22-gorsel.jpg",
+      "image": "gorseller/22-gorsel.jpg",
+      "audioFile": "sesler/22-sahne.mp3",
+      "speechTextFile": "22-seslendirme.txt",
+      "startFrame": 10139,
+      "endFrame": 11943,
+      "startSeconds": 337.96666666666664,
+      "endSeconds": 398.1,
+      "durationSeconds": 60.13333333333338,
+      "imageSha256": "6c8d3102d688e06deeb4ab5e63ca13a6f397fc2ee2b283ac5508d6a8754dc4eb",
+      "audioDurationSeconds": 60.168
+    },
+    {
+      "number": 23,
+      "speaker": "Anlatıcı",
+      "text": "Evet, kemalât-ı beşeriyenin(insanlığın olgunluğunun) en yükseği, şu nisbet ve münasebettir. İhtar: İbadetin ruhu, ihlastır. İhlas ise, yapılan ibadetin yalnız emredildiği için yapılmasıdır.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Evet, kemalât-ı beşeriyenin(insanlığın olgunluğunun) en yükseği, şu nisbet ve münasebettir. İhtar: İbadetin ruhu, ihlastır. İhlas ise, yapılan ibadetin yalnız emredildiği için yapılmasıdır.",
+          "startSeconds": 398.358,
+          "endSeconds": 413.555
+        }
+      ],
+      "sourceImage": "23.jpg",
+      "imageFile": "gorseller/23-gorsel.jpg",
+      "image": "gorseller/23-gorsel.jpg",
+      "audioFile": "sesler/23-sahne.mp3",
+      "speechTextFile": "23-seslendirme.txt",
+      "startFrame": 11943,
+      "endFrame": 12415,
+      "startSeconds": 398.1,
+      "endSeconds": 413.8333333333333,
+      "durationSeconds": 15.733333333333292,
+      "imageSha256": "0b732430f0b09629a934527e2505df069720c9b2c9d628bd73847092113d64a8",
+      "audioDurationSeconds": 15.768
+    },
+    {
+      "number": 24,
+      "speaker": "Anlatıcı",
+      "text": "Eğer başka bir hikmet ve bir faide ibadete illet(sebep) gösterilse, o ibadet bâtıldır. Faideler, hikmetler yalnız müreccih(tercih sebebi) olabilirler, illet(esas maksat) olamazlar.",
+      "chapter": "İbadetin Hikmetleri",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Eğer başka bir hikmet ve bir faide ibadete illet(sebep) gösterilse, o ibadet bâtıldır. Faideler, hikmetler yalnız müreccih(tercih sebebi) olabilirler, illet(esas maksat) olamazlar.",
+          "startSeconds": 414.105,
+          "endSeconds": 428.321
+        }
+      ],
+      "sourceImage": "24.jpg",
+      "imageFile": "gorseller/24-gorsel.jpg",
+      "image": "gorseller/24-gorsel.jpg",
+      "audioFile": "sesler/24-sahne.mp3",
+      "speechTextFile": "24-seslendirme.txt",
+      "startFrame": 12415,
+      "endFrame": 12904,
+      "startSeconds": 413.8333333333333,
+      "endSeconds": 430.1333333333333,
+      "durationSeconds": 16.30000000000001,
+      "imageSha256": "8ce4f860362340ae61094369d81e8f9dbd00670645ee4abe87316aefb703f3fa",
+      "audioDurationSeconds": 16.32
+    }
+  ]
+}

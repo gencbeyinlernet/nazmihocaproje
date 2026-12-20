@@ -1,0 +1,511 @@
+{
+  "id": "isi-egim",
+  "title": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+  "order": 41,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; bölüm başlığı ilk sahnede okunur, ayet künyeleri okunmaz. Dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "b56c8194367e1a0acb445d8d7cbd8c9b34a9a8d8f7024591c58d1003523eb3bc",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "isi-egim-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 6277,
+  "durationSeconds": 209.23333333333332,
+  "masterAudioSha256": "2ed40dd5a7587def594dd8c0780eb45d2bd69142cbc7b796e00b009e501dfd1c",
+  "videoSha256": "b97f0a192fbabe2d67b9fa5c083363de67dd6d8254d81faba9d73ae4f2c50a4b",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Hayatımızın devamı için; yeryüzünün ısı aralığının ve Dünya’nın 23 derece 27 dakikalık eğiminin bozulmamasına ihtiyacımız vardır.",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hayatımızın devamı için; yeryüzünün ısı aralığının ve Dünya’nın 23 derece 27 dakikalık eğiminin bozulmamasına ihtiyacımız vardır.",
+          "startSeconds": 0.4,
+          "endSeconds": 9.588
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 296,
+      "startSeconds": 0.0,
+      "endSeconds": 9.866666666666667,
+      "durationSeconds": 9.866666666666667,
+      "imageSha256": "58737d54141d3d3328f5acb68878c00e6f42878c406d26f157123637eb81ab3a",
+      "audioDurationSeconds": 9.912
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Amerikalı jeologlar Frank Pres ve Raymond Siever’in belirttiklerine göre, \"Yaşam sadece çok sınırlı bir ısı aralığında mümkündür.” Bu ısı aralığının korunmasına katkı sağlayan birçok faktörler vardır:",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Amerikalı jeologlar Frank Pres ve Raymond Siever’in belirttiklerine göre, \"Yaşam sadece çok sınırlı bir ısı aralığında mümkündür.” Bu ısı aralığının korunmasına katkı sağlayan birçok faktörler vardır:",
+          "startSeconds": 10.138,
+          "endSeconds": 23.147
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 296,
+      "endFrame": 703,
+      "startSeconds": 9.866666666666667,
+      "endSeconds": 23.433333333333334,
+      "durationSeconds": 13.566666666666666,
+      "imageSha256": "84178c5615641b853f9dbffd2313157df37bd726bf99d9c3ac62654c56c70f78",
+      "audioDurationSeconds": 13.608
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Hesaplamalara göre Dünya'ya ulaşan Güneş enerjisindeki %10'luk bir azalma yeryüzünün metrelerce kalınlıkta bir buzul tabakası ile örtülmesiyle sonuçlanacaktır.",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hesaplamalara göre Dünya'ya ulaşan Güneş enerjisindeki %10'luk bir azalma yeryüzünün metrelerce kalınlıkta bir buzul tabakası ile örtülmesiyle sonuçlanacaktır.",
+          "startSeconds": 23.697,
+          "endSeconds": 34.173
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 703,
+      "endFrame": 1033,
+      "startSeconds": 23.433333333333334,
+      "endSeconds": 34.43333333333333,
+      "durationSeconds": 10.999999999999996,
+      "imageSha256": "3f5d3de6a9dac095a6803553a8f69ac1ed3142f84bdb5ef6cb5889b8cfcb8ecd",
+      "audioDurationSeconds": 11.04
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Enerjinin biraz artması hâlinde ise tüm canlılar kavrularak öleceklerdir.",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Enerjinin biraz artması hâlinde ise tüm canlılar kavrularak öleceklerdir.",
+          "startSeconds": 34.723,
+          "endSeconds": 39.689
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 1033,
+      "endFrame": 1199,
+      "startSeconds": 34.43333333333333,
+      "endSeconds": 39.96666666666667,
+      "durationSeconds": 5.5333333333333385,
+      "imageSha256": "298cabef7e7290fbd171cf5d87cd92a331b234e584f46198c459a65a527ae466",
+      "audioDurationSeconds": 5.568
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Dünya'nın ekseninin 23 derece 27 dakikalık eğimi olmasaydı, kutup bölgeleriyle ekvator arasındaki sıcaklık farkı çok daha artacak ve yaşanabilir bir atmosferin var olması mümkün olmayacaktı.",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Dünya'nın ekseninin 23 derece 27 dakikalık eğimi olmasaydı, kutup bölgeleriyle ekvator arasındaki sıcaklık farkı çok daha artacak ve yaşanabilir bir atmosferin var olması mümkün olmayacaktı.",
+          "startSeconds": 40.239,
+          "endSeconds": 52.668
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 1199,
+      "endFrame": 1588,
+      "startSeconds": 39.96666666666667,
+      "endSeconds": 52.93333333333333,
+      "durationSeconds": 12.966666666666661,
+      "imageSha256": "38670fba9ab4772b9b44b9928aa5978e9172c99db4aa4e7c283223ae0a44cd5b",
+      "audioDurationSeconds": 13.008
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Dünya'nın kendi etrafındaki yüksek dönüş hızı da ısının dengeli dağılımına yardımcı olur. Dünya sadece 24 saatlik bir süre içinde kendi etrafını dolaşır ve bu sayede geceler ve gündüzler kısa sürer.",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Dünya'nın kendi etrafındaki yüksek dönüş hızı da ısının dengeli dağılımına yardımcı olur. Dünya sadece 24 saatlik bir süre içinde kendi etrafını dolaşır ve bu sayede geceler ve gündüzler kısa sürer.",
+          "startSeconds": 53.218,
+          "endSeconds": 66.296
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1588,
+      "endFrame": 1997,
+      "startSeconds": 52.93333333333333,
+      "endSeconds": 66.56666666666666,
+      "durationSeconds": 13.633333333333333,
+      "imageSha256": "99d1a62354643ee3d47043c1713761838c3ea5da656095de1461d413f3ef4370",
+      "audioDurationSeconds": 13.68
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Kısa sürdükleri için de gece ile gündüz arasındaki ısı farkı çok azdır.",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kısa sürdükleri için de gece ile gündüz arasındaki ısı farkı çok azdır.",
+          "startSeconds": 66.846,
+          "endSeconds": 71.471
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1997,
+      "endFrame": 2152,
+      "startSeconds": 66.56666666666666,
+      "endSeconds": 71.73333333333333,
+      "durationSeconds": 5.166666666666671,
+      "imageSha256": "68b27ea708bfd4f840512155cf2da2da24f0b5ab537af3c19333c9fc052e7b26",
+      "audioDurationSeconds": 5.208
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "Bu dengenin önemi, bir günü bir yılından daha uzun süren (yani kendi etrafındaki dönüşü, Güneş etrafındaki dönüşünden daha uzun süren) ve bu yüzden gece-gündüz arasındaki ısı farkı dereceyi bulan Merkür ile karşılaştırıldığında görülebilir.",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu dengenin önemi, bir günü bir yılından daha uzun süren (yani kendi etrafındaki dönüşü, Güneş etrafındaki dönüşünden daha uzun süren) ve bu yüzden gece-gündüz arasındaki ısı farkı dereceyi bulan Merkür ile karşılaştırıldığında görülebilir.",
+          "startSeconds": 72.021,
+          "endSeconds": 87.914
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 2152,
+      "endFrame": 2646,
+      "startSeconds": 71.73333333333333,
+      "endSeconds": 88.2,
+      "durationSeconds": 16.46666666666667,
+      "imageSha256": "09a9c85d42982813dc1557aa201189e01ec6cbf095a9e87e0f0fc029ede83076",
+      "audioDurationSeconds": 16.512
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "Yeryüzünün şekilleri de ısının dengeli dağılımına uygun şekilde yapılmıştır. Dünya'nın ekvatoru ile kutupları arasında yaklaşık 100 derecelik bir ısı farkı vardır.",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Yeryüzünün şekilleri de ısının dengeli dağılımına uygun şekilde yapılmıştır. Dünya'nın ekvatoru ile kutupları arasında yaklaşık 100 derecelik bir ısı farkı vardır.",
+          "startSeconds": 88.464,
+          "endSeconds": 98.597
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 2646,
+      "endFrame": 2966,
+      "startSeconds": 88.2,
+      "endSeconds": 98.86666666666666,
+      "durationSeconds": 10.666666666666657,
+      "imageSha256": "c179b340335b5a9984e0c8e123b80b72bd21036ecb96f4580e8f2c9532da06e0",
+      "audioDurationSeconds": 10.704
+    },
+    {
+      "number": 10,
+      "speaker": "Anlatıcı",
+      "text": "Eğer böyle bir ısı farkı fazla engebesi olmayan bir yüzeyde gerçekleşmiş olsaydı, hızı saatte 1000 km'ye varan fırtınalar Dünya'yı allak bullak ederdi.",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Eğer böyle bir ısı farkı fazla engebesi olmayan bir yüzeyde gerçekleşmiş olsaydı, hızı saatte 1000 km'ye varan fırtınalar Dünya'yı allak bullak ederdi.",
+          "startSeconds": 99.147,
+          "endSeconds": 109.083
+        }
+      ],
+      "sourceImage": "10.jpg",
+      "imageFile": "gorseller/10-gorsel.jpg",
+      "image": "gorseller/10-gorsel.jpg",
+      "audioFile": "sesler/10-sahne.mp3",
+      "speechTextFile": "10-seslendirme.txt",
+      "startFrame": 2966,
+      "endFrame": 3281,
+      "startSeconds": 98.86666666666666,
+      "endSeconds": 109.36666666666666,
+      "durationSeconds": 10.5,
+      "imageSha256": "294e01b987819f47f63f98dcada1b71ab9f3636329489b69396b99caa89a9267",
+      "audioDurationSeconds": 10.536
+    },
+    {
+      "number": 11,
+      "speaker": "Anlatıcı",
+      "text": "Oysaki yeryüzü, ısı farkından dolayı ortaya çıkması muhtemel kuvvetli hava akımlarını bloke edecek engebelerle donatılmıştır.",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Oysaki yeryüzü, ısı farkından dolayı ortaya çıkması muhtemel kuvvetli hava akımlarını bloke edecek engebelerle donatılmıştır.",
+          "startSeconds": 109.633,
+          "endSeconds": 117.564
+        }
+      ],
+      "sourceImage": "11.jpg",
+      "imageFile": "gorseller/11-gorsel.jpg",
+      "image": "gorseller/11-gorsel.jpg",
+      "audioFile": "sesler/11-sahne.mp3",
+      "speechTextFile": "11-seslendirme.txt",
+      "startFrame": 3281,
+      "endFrame": 3535,
+      "startSeconds": 109.36666666666666,
+      "endSeconds": 117.83333333333333,
+      "durationSeconds": 8.466666666666669,
+      "imageSha256": "8cdb8c2c932a4d4ce8793361195ad741bf3dd22c8fb69c4d701c9e08b2072572",
+      "audioDurationSeconds": 8.496
+    },
+    {
+      "number": 12,
+      "speaker": "Anlatıcı",
+      "text": "Bu engebeler, yani sıradağlar, Çin'de Himalayalarla başlar, Anadolu'da Toroslarla devam eder ve Avrupa'da Alpler’e kadar sıradağlar hâlinde uzanarak batıda Atlas Okyanusu, doğuda Büyük Okyanus'la birleşir.",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu engebeler, yani sıradağlar, Çin'de Himalayalarla başlar, Anadolu'da Toroslarla devam eder ve Avrupa'da Alpler’e kadar sıradağlar hâlinde uzanarak batıda Atlas Okyanusu, doğuda Büyük Okyanus'la birleşir.",
+          "startSeconds": 118.114,
+          "endSeconds": 132.409
+        }
+      ],
+      "sourceImage": "12.jpg",
+      "imageFile": "gorseller/12-gorsel.jpg",
+      "image": "gorseller/12-gorsel.jpg",
+      "audioFile": "sesler/12-sahne.mp3",
+      "speechTextFile": "12-seslendirme.txt",
+      "startFrame": 3535,
+      "endFrame": 3981,
+      "startSeconds": 117.83333333333333,
+      "endSeconds": 132.7,
+      "durationSeconds": 14.86666666666666,
+      "imageSha256": "d8d902d7520a1a22d324240a7f97ac9d2f32ed9be1a607ebac0e17695b41b6f2",
+      "audioDurationSeconds": 14.904
+    },
+    {
+      "number": 13,
+      "speaker": "Anlatıcı",
+      "text": "Okyanuslarda ise ekvatorda oluşan fazla ısı, sıvıların ısı farkını dereceli bir şekilde dengelemesi sayesinde kuzeye ve güneye doğru aktarılır.",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Okyanuslarda ise ekvatorda oluşan fazla ısı, sıvıların ısı farkını dereceli bir şekilde dengelemesi sayesinde kuzeye ve güneye doğru aktarılır.",
+          "startSeconds": 132.959,
+          "endSeconds": 142.298
+        }
+      ],
+      "sourceImage": "13.jpg",
+      "imageFile": "gorseller/13-gorsel.jpg",
+      "image": "gorseller/13-gorsel.jpg",
+      "audioFile": "sesler/13-sahne.mp3",
+      "speechTextFile": "13-seslendirme.txt",
+      "startFrame": 3981,
+      "endFrame": 4277,
+      "startSeconds": 132.7,
+      "endSeconds": 142.56666666666666,
+      "durationSeconds": 9.866666666666674,
+      "imageSha256": "3a3f6d513d9431006cb090658c069ece2178c6742405414e0e9505c898c0675f",
+      "audioDurationSeconds": 9.912
+    },
+    {
+      "number": 14,
+      "speaker": "Anlatıcı",
+      "text": "Bu arada Dünya'nın atmosferinde ısıyı sürekli dengeleyen birtakım otomatik sistemler de var edilmiştir. Örneğin bir bölge çok fazla ısındığında su buharlaşması artar ve bulutlar çoğalır.",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu arada Dünya'nın atmosferinde ısıyı sürekli dengeleyen birtakım otomatik sistemler de var edilmiştir. Örneğin bir bölge çok fazla ısındığında su buharlaşması artar ve bulutlar çoğalır.",
+          "startSeconds": 142.848,
+          "endSeconds": 155.21
+        }
+      ],
+      "sourceImage": "14.jpg",
+      "imageFile": "gorseller/14-gorsel.jpg",
+      "image": "gorseller/14-gorsel.jpg",
+      "audioFile": "sesler/14-sahne.mp3",
+      "speechTextFile": "14-seslendirme.txt",
+      "startFrame": 4277,
+      "endFrame": 4665,
+      "startSeconds": 142.56666666666666,
+      "endSeconds": 155.5,
+      "durationSeconds": 12.933333333333337,
+      "imageSha256": "f0be2d98638e8a44c952589ccbd250673c8b030e1f8ba22504965f1377330251",
+      "audioDurationSeconds": 12.96
+    },
+    {
+      "number": 15,
+      "speaker": "Anlatıcı",
+      "text": "Bu bulutlar ise Güneş'ten gelen ışınların bir kısmını geri yansıtarak aşağıdaki havanın ve yüzeyin daha fazla ısınmasını engeller.",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu bulutlar ise Güneş'ten gelen ışınların bir kısmını geri yansıtarak aşağıdaki havanın ve yüzeyin daha fazla ısınmasını engeller.",
+          "startSeconds": 155.76,
+          "endSeconds": 163.822
+        }
+      ],
+      "sourceImage": "15.jpg",
+      "imageFile": "gorseller/15-gorsel.jpg",
+      "image": "gorseller/15-gorsel.jpg",
+      "audioFile": "sesler/15-sahne.mp3",
+      "speechTextFile": "15-seslendirme.txt",
+      "startFrame": 4665,
+      "endFrame": 4923,
+      "startSeconds": 155.5,
+      "endSeconds": 164.1,
+      "durationSeconds": 8.599999999999994,
+      "imageSha256": "c7268cc7e3c8febe340dd354fb0b2bc58334cfa4fd7855784e0fb1fb9cbe40bd",
+      "audioDurationSeconds": 8.64
+    },
+    {
+      "number": 16,
+      "speaker": "Anlatıcı",
+      "text": "Özet olarak; Dünya’nın Güneş'e olan uzaklığı, kendi etrafındaki dönüş hızı, ekseninin eğimi, yeryüzü şekilleri gibi birbirinden bağımsız pek çok etken, gezegenin yaşama uygun bir biçimde ısınmasını ve ısının gezegene dengeli bir biçimde yayılmasını sağlar.",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Özet olarak; Dünya’nın Güneş'e olan uzaklığı, kendi etrafındaki dönüş hızı, ekseninin eğimi, yeryüzü şekilleri gibi birbirinden bağımsız pek çok etken, gezegenin yaşama uygun bir biçimde ısınmasını ve ısının gezegene dengeli bir biçimde yayılmasını sağlar.",
+          "startSeconds": 164.372,
+          "endSeconds": 181.689
+        }
+      ],
+      "sourceImage": "16.jpg",
+      "imageFile": "gorseller/16-gorsel.jpg",
+      "image": "gorseller/16-gorsel.jpg",
+      "audioFile": "sesler/16-sahne.mp3",
+      "speechTextFile": "16-seslendirme.txt",
+      "startFrame": 4923,
+      "endFrame": 5459,
+      "startSeconds": 164.1,
+      "endSeconds": 181.96666666666667,
+      "durationSeconds": 17.866666666666674,
+      "imageSha256": "b1d9b9a2134c6af1545cc3ff9181c352d43c873eee452610d6c40311878b2766",
+      "audioDurationSeconds": 17.904
+    },
+    {
+      "number": 17,
+      "speaker": "Anlatıcı",
+      "text": "İşte bütün bunları akılsız, şuursuz, cansız tabiatın yaptığını, tesadüfen kendi kendine meydana gelen olaylar olduğuna inanabilmemiz için aklımızı kaybetmemiz gerekmez mi?",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İşte bütün bunları akılsız, şuursuz, cansız tabiatın yaptığını, tesadüfen kendi kendine meydana gelen olaylar olduğuna inanabilmemiz için aklımızı kaybetmemiz gerekmez mi?",
+          "startSeconds": 182.239,
+          "endSeconds": 193.648
+        }
+      ],
+      "sourceImage": "17.jpg",
+      "imageFile": "gorseller/17-gorsel.jpg",
+      "image": "gorseller/17-gorsel.jpg",
+      "audioFile": "sesler/17-sahne.mp3",
+      "speechTextFile": "17-seslendirme.txt",
+      "startFrame": 5459,
+      "endFrame": 5818,
+      "startSeconds": 181.96666666666667,
+      "endSeconds": 193.93333333333334,
+      "durationSeconds": 11.966666666666669,
+      "imageSha256": "6d2f66790bdcb11553efe91f0cca2cc712669e743bb59cb30c5d98fe00222397",
+      "audioDurationSeconds": 12.0
+    },
+    {
+      "number": 18,
+      "speaker": "Anlatıcı",
+      "text": "Hayatımızın devamı, dünyamız ve evrende bu mükemmel denge ve düzenin devam etmesine bağlı olduğuna göre, böyle mükemmel düzen ve denge onu kuran ve devam ettiren bir yaratıcının varlığına işaret etmez mi…?",
+      "chapter": "Isı Aralığı ve 23 Derece 27 Dakikalık Eğim",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hayatımızın devamı, dünyamız ve evrende bu mükemmel denge ve düzenin devam etmesine bağlı olduğuna göre, böyle mükemmel düzen ve denge onu kuran ve devam ettiren bir yaratıcının varlığına işaret etmez mi…?",
+          "startSeconds": 194.198,
+          "endSeconds": 207.439
+        }
+      ],
+      "sourceImage": "18.jpg",
+      "imageFile": "gorseller/18-gorsel.jpg",
+      "image": "gorseller/18-gorsel.jpg",
+      "audioFile": "sesler/18-sahne.mp3",
+      "speechTextFile": "18-seslendirme.txt",
+      "startFrame": 5818,
+      "endFrame": 6277,
+      "startSeconds": 193.93333333333334,
+      "endSeconds": 209.23333333333332,
+      "durationSeconds": 15.299999999999983,
+      "imageSha256": "e1628e2cc3d86db0fa195489ef620e308e99c117f6d5488c48bd853daf3e2237",
+      "audioDurationSeconds": 15.336
+    }
+  ]
+}

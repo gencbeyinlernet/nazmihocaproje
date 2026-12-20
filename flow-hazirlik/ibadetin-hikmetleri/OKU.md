@@ -8,3 +8,16 @@
 ## Geçici görseller
 
 Bu videodaki görseller, sitedeki mevcut gerçekçi fotoğraf havuzundan sahneye en yakın olanlar seçilerek konmuştur. Görsel üretim kredisi yenilenince sahneye özel görsellerle değiştirilecektir. Metin ve seslendirme değişmez.
+
+## Fotoğraf künyeleri
+
+Hareketli videodaki gerçek fotoğraflar Open Images veri kümesinden alınmıştır (Flickr, CC BY 2.0). Diğer görseller geçici olarak yapay zekâ ile üretilmiştir.
+
+- Antífama · https://creativecommons.org/licenses/by/2.0/ · https://www.flickr.com/photos/loqueveelojo/4184129433
+- Beau B · https://creativecommons.org/licenses/by/2.0/ · https://www.flickr.com/photos/beaub/3630601359
+- gajtalbot · https://creativecommons.org/licenses/by/2.0/ · https://www.flickr.com/photos/gajtalbot/534459866
+- James Cridland · https://creativecommons.org/licenses/by/2.0/ · https://www.flickr.com/photos/jamescridland/8530151333
+- Jesús Alenda · https://creativecommons.org/licenses/by/2.0/ · https://www.flickr.com/photos/susoalenda/19453402339
+- Manuel J. Prieto · https://creativecommons.org/licenses/by/2.0/ · https://www.flickr.com/photos/vitike/2955200449/
+- Samu · https://creativecommons.org/licenses/by/2.0/ · https://www.flickr.com/photos/samualpedrete/5382490777
+- The Paessel Family · https://creativecommons.org/licenses/by/2.0/ · https://www.flickr.com/photos/knowuh/7129919895

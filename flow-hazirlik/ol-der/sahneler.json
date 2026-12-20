@@ -1,0 +1,214 @@
+{
+  "id": "ol-der",
+  "title": "Ol Der, Oluverir",
+  "order": 42,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; bölüm başlığı ilk sahnede okunur, ayet künyeleri okunmaz. Dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "f3f85e235772443a6221d08f78e39c2046f0f99f38ac65eaaaa235d3b8cb71d9",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "ol-der-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 2083,
+  "durationSeconds": 69.43333333333334,
+  "masterAudioSha256": "95a8872f644ca91d22f0c55a6bbb8fdca51b8d808a3fea185063301e198fb280",
+  "videoSha256": "319175b0367f8471e6d736b3af3c73eeb89150006f12abf2d49b1f15e67f6232",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Allah Kainatı ve içindekileri nasıl yaratmıştır?",
+      "chapter": "Ol Der, Oluverir",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Allah Kainatı ve içindekileri nasıl yaratmıştır?",
+          "startSeconds": 0.4,
+          "endSeconds": 3.676
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 119,
+      "startSeconds": 0.0,
+      "endSeconds": 3.966666666666667,
+      "durationSeconds": 3.966666666666667,
+      "imageSha256": "fb0399335f73659388c50342ae182f03dfc3bc9e231d32818a25f0f7ae2b4a74",
+      "audioDurationSeconds": 4.008
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Allah bir şeye karar verdiğinde, ona sadece “ol” der, o da oluverir.",
+      "chapter": "Ol Der, Oluverir",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Allah bir şeye karar verdiğinde, ona sadece “ol” der, o da oluverir.",
+          "startSeconds": 4.226,
+          "endSeconds": 9.506
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 119,
+      "endFrame": 293,
+      "startSeconds": 3.966666666666667,
+      "endSeconds": 9.766666666666667,
+      "durationSeconds": 5.800000000000001,
+      "imageSha256": "1ba526a2d810f0e2832a75094e8bd14926d5792f8b4c60095ad1243450c0b6d9",
+      "audioDurationSeconds": 5.832
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Nasıl ki insanlar Allah’ın yarattığı elementlerden, oluşturduğu madenlerden ve doğaya koyduğu kanunlardan yararlanarak, robotlar yapmakta ve o robotun yapacağı işlerle ilgili programı o robota yüklemektedir.",
+      "chapter": "Ol Der, Oluverir",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Nasıl ki insanlar Allah’ın yarattığı elementlerden, oluşturduğu madenlerden ve doğaya koyduğu kanunlardan yararlanarak, robotlar yapmakta ve o robotun yapacağı işlerle ilgili programı o robota yüklemektedir.",
+          "startSeconds": 10.056,
+          "endSeconds": 23.754
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 293,
+      "endFrame": 721,
+      "startSeconds": 9.766666666666667,
+      "endSeconds": 24.033333333333335,
+      "durationSeconds": 14.266666666666667,
+      "imageSha256": "3958be01119018128c38366c4fdfeb9d582c66d9a647f047f82ba5803c615288",
+      "audioDurationSeconds": 14.304
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Robotlar kendilerine yüklenen programlar çerçevesinde verilen emirleri yerine getirirler.",
+      "chapter": "Ol Der, Oluverir",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Robotlar kendilerine yüklenen programlar çerçevesinde verilen emirleri yerine getirirler.",
+          "startSeconds": 24.304,
+          "endSeconds": 29.598
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 721,
+      "endFrame": 896,
+      "startSeconds": 24.033333333333335,
+      "endSeconds": 29.866666666666667,
+      "durationSeconds": 5.833333333333332,
+      "imageSha256": "c10d4a0ff8504ba2aeefa07dce13172721bb4357e15ca1aca2708a3030b375e8",
+      "audioDurationSeconds": 5.88
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Örneğin insan suretinde yapılan bir robotun programına -gel- komutu yüklendiğinde, o robota gel dediğimizde o robot emre itaat edip hemen gelecektir.",
+      "chapter": "Ol Der, Oluverir",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Örneğin insan suretinde yapılan bir robotun programına -gel- komutu yüklendiğinde, o robota gel dediğimizde o robot emre itaat edip hemen gelecektir.",
+          "startSeconds": 30.148,
+          "endSeconds": 40.242
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 896,
+      "endFrame": 1216,
+      "startSeconds": 29.866666666666667,
+      "endSeconds": 40.53333333333333,
+      "durationSeconds": 10.666666666666664,
+      "imageSha256": "dc54d16cff8298017c46267f0870f804eae4160b057a10c519f6eaf61b221751",
+      "audioDurationSeconds": 10.704
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Aynen öylede; Allah’ta yarattığı elementlere, atomlara, elektronlara yüklediği programlarla -Ol- dediğinde; o atomlar, elementler emre itaat edip, hücre olur, insan olur, hayvan olur, bitki olur, Güneş olur, Dünya olur, Kainat olur, ne emredilmişse o, oluverir.",
+      "chapter": "Ol Der, Oluverir",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Aynen öylede; Allah’ta yarattığı elementlere, atomlara, elektronlara yüklediği programlarla -Ol- dediğinde; o atomlar, elementler emre itaat edip, hücre olur, insan olur, hayvan olur, bitki olur, Güneş olur, Dünya olur, Kainat olur, ne emredilmişse o, oluverir.",
+          "startSeconds": 40.792,
+          "endSeconds": 61.28
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1216,
+      "endFrame": 1847,
+      "startSeconds": 40.53333333333333,
+      "endSeconds": 61.56666666666667,
+      "durationSeconds": 21.03333333333334,
+      "imageSha256": "56f5b28f32f002b6e43e9a3a01c555adbcc4c99ef4e5bdd5aea04533141fe2e7",
+      "audioDurationSeconds": 21.072
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Hem böyle bir Allah olmazsa ne kâinat olur, ne içindekiler olur, ne de biz oluruz.",
+      "chapter": "Ol Der, Oluverir",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hem böyle bir Allah olmazsa ne kâinat olur, ne içindekiler olur, ne de biz oluruz.",
+          "startSeconds": 61.83,
+          "endSeconds": 67.647
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1847,
+      "endFrame": 2083,
+      "startSeconds": 61.56666666666667,
+      "endSeconds": 69.43333333333334,
+      "durationSeconds": 7.866666666666667,
+      "imageSha256": "c1772972025d46010cc1e2f4a44720b6000ebc05e608ba0b17d7ffca11e3293d",
+      "audioDurationSeconds": 7.896
+    }
+  ]
+}
