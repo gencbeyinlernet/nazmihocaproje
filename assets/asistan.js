@@ -22,7 +22,7 @@
 
   // ---- Site hakkında hazır cevaplar --------------------------------------------------------
   const FAQ = [
-    { k: 'merak bahcesi nedir site amac ne ise yarar platform hakkinda', a: () => `Dijital İçerikler; din kültürü ve değerler konularını <b>kısa, görselli ve tek anlatıcılı videolarla</b> anlatan ücretsiz bir eğitim sitesidir. Her video bir soruyla başlar; izle, düşün, sınıfta paylaş. 🌱<br>${link('#k=nedir', 'Dijital İçerikler Nedir?')}` },
+    { k: 'merak bahcesi nedir site amac ne ise yarar platform hakkinda', a: () => `Dijital İçerikler; tüm derslerin konularını <b>kısa, görselli ve tek anlatıcılı videolarla</b> anlatan ücretsiz bir eğitim sitesidir. Her video bir soruyla başlar; izle, düşün, sınıfta paylaş. 🌱<br>${link('#k=nedir', 'Dijital İçerikler Nedir?')}` },
     { k: 'ucretsiz para ucret odeme uyelik kayit', a: () => `Dijital İçerikler <b>tamamen ücretsizdir</b>. Üyelik ya da kayıt gerekmez; öğretmen ve öğrenciler derste ve evde serbestçe kullanabilir. 💚` },
     { k: 'ders dersler dersim sinif sinifim sec hangi icerik uniteler', a: () => `Videolar <b>derslere göre</b> ayrılmıştır. Ana sayfadaki <b>“Dersini Seç”</b> bölümünden dersine dokun. 🎒<br>${link('#k=dersler', 'Dersler')}` },
     { k: 'indir indirilir indirme kaydet telefona bilgisayara mp4', a: () => `Her video kartında sarı <b>⬇ İndir</b> düğmesi var. Dokununca video (mp4) cihazına kaydedilir. Video sayfalarında da indirme düğmesi bulunur.` },
