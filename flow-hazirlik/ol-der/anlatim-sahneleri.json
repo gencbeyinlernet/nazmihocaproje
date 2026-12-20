@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "id": "ol-der",
+  "title": "Ol Der, Oluverir",
+  "fullTitle": "1.18. Allah Kainatı ve içindekileri nasıl yaratmıştır?",
+  "order": 42,
+  "videoFile": "ol-der-tek-anlatici.mp4",
+  "message": "",
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; bölüm başlığı ilk sahnede okunur, ayet künyeleri okunmaz. Dışarıdan cümle eklenmemiştir.",
+  "kaynak": "Ateizm-Deizm kitabı (Nazmi Bozoğlan), s. 88 (1.18) — okunmayan künyeler: Mu`min Suresinin 68. Ayeti",
+  "planNo": "K13",
+  "voices": {
+   "anlatici": "Anlatıcı"
+  },
+  "roles": {
+   "anlatici": "george"
+  }
+ },
+ "segments": [
+  {
+   "chapter": "Ol Der, Oluverir",
+   "image": "01.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Allah Kainatı ve içindekileri nasıl yaratmıştır?"
+    }
+   ]
+  },
+  {
+   "chapter": "Ol Der, Oluverir",
+   "image": "02.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Allah bir şeye karar verdiğinde, ona sadece “ol” der, o da oluverir."
+    }
+   ]
+  },
+  {
+   "chapter": "Ol Der, Oluverir",
+   "image": "03.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Nasıl ki insanlar Allah’ın yarattığı elementlerden, oluşturduğu madenlerden ve doğaya koyduğu kanunlardan yararlanarak, robotlar yapmakta ve o robotun yapacağı işlerle ilgili programı o robota yüklemektedir."
+    }
+   ]
+  },
+  {
+   "chapter": "Ol Der, Oluverir",
+   "image": "04.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Robotlar kendilerine yüklenen programlar çerçevesinde verilen emirleri yerine getirirler."
+    }
+   ]
+  },
+  {
+   "chapter": "Ol Der, Oluverir",
+   "image": "05.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Örneğin insan suretinde yapılan bir robotun programına -gel- komutu yüklendiğinde, o robota gel dediğimizde o robot emre itaat edip hemen gelecektir."
+    }
+   ]
+  },
+  {
+   "chapter": "Ol Der, Oluverir",
+   "image": "06.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Aynen öylede; Allah’ta yarattığı elementlere, atomlara, elektronlara yüklediği programlarla -Ol- dediğinde; o atomlar, elementler emre itaat edip, hücre olur, insan olur, hayvan olur, bitki olur, Güneş olur, Dünya olur, Kainat olur, ne emredilmişse o, oluverir."
+    }
+   ]
+  },
+  {
+   "chapter": "Ol Der, Oluverir",
+   "image": "07.jpg",
+   "lines": [
+    {
+     "speaker": "anlatici",
+     "text": "Hem böyle bir Allah olmazsa ne kâinat olur, ne içindekiler olur, ne de biz oluruz."
+    }
+   ]
+  }
+ ]
+}

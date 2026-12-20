@@ -5,3 +5,7 @@
 - **Ses (ElevenLabs):** Anlatıcı George.
 - **Görseller:** 27 sahne, gerçek fotoğraf tarzı, yazısız.
 - **Üretim:** `python3 scripts/build-dialog-video.py --site flow-hazirlik/organlar --images <görseller> --out <çıktı>/organlar`
+
+## Geçici görseller
+
+Bu videodaki görseller, sitedeki mevcut gerçekçi fotoğraf havuzundan sahneye en yakın olanlar seçilerek konmuştur. Görsel üretim kredisi yenilenince sahneye özel görsellerle değiştirilecektir. Metin ve seslendirme değişmez.

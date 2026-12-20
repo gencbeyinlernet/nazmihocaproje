@@ -66,6 +66,18 @@
    "neden": "kısaltma 've benzeri' okunmalı",
    "desen": "\\bvb\\.",
    "yerine": "ve benzeri"
+  },
+  {
+   "kelime": "(s.a.v), (s.a.v.)",
+   "neden": "Kısaltma harf harf okunuyordu",
+   "desen": "\\(s\\.a\\.v\\.?\\)",
+   "yerine": "sallallahu aleyhi vesellem"
+  },
+  {
+   "kelime": "Hz.",
+   "neden": "Kısaltma okunuşu",
+   "desen": "\\bHz\\.\\s",
+   "yerine": "Hazreti "
   }
  ]
 }

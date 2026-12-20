@@ -7,3 +7,7 @@
 - **Sesler (ElevenLabs):** Anlatıcı: george, Fısıltı: charlie, Aldanan insan: will, Öğrenci: liam, Öğretmen: daniel, Sığınan kişi: will.
 - **Görseller:** 27 sahne, gerçekçi fotoğraf tarzı, yazısız.
 - **Üretim:** `python3 scripts/build-dialog-video.py --site flow-hazirlik/sinav-hakki --images <görseller> --out <çıktı>/sinav-hakki`
+
+## Geçici görseller
+
+Bu videodaki görseller, sitedeki mevcut gerçekçi fotoğraf havuzundan sahneye en yakın olanlar seçilerek konmuştur. Görsel üretim kredisi yenilenince sahneye özel görsellerle değiştirilecektir. Metin ve seslendirme değişmez.
