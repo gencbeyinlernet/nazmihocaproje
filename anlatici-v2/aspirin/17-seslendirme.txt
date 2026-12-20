@@ -1,1 +1,0 @@
-Her adım ölçülür ve kaydedilir; deney tekrarlandığında aynı sonuç alınmalıdır.
