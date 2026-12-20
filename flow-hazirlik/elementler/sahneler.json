@@ -1,0 +1,268 @@
+{
+  "id": "elementler",
+  "title": "Her Şey 118 Elementten",
+  "order": 23,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "815605242b298283a0a0bb7c6a0045f12b86e99cfa6a214deeed0766a630e094",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "elementler-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 3014,
+  "durationSeconds": 100.46666666666667,
+  "masterAudioSha256": "121b4e655252668a026bc600419fb9a972eb6b549279bff530d7fc694697f581",
+  "videoSha256": "4502d456394120c50d9fab000a3eaa28614e2a2220eff2d89d3b2e68c3ad73be",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Dünyamız, evren, canlı ve cansız bütün varlıklar 118 elementten yapılmıştır.",
+      "chapter": "Her Şey 118 Elementten",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Dünyamız, evren, canlı ve cansız bütün varlıklar 118 elementten yapılmıştır.",
+          "startSeconds": 0.4,
+          "endSeconds": 6.298
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 197,
+      "startSeconds": 0.0,
+      "endSeconds": 6.566666666666666,
+      "durationSeconds": 6.566666666666666,
+      "imageSha256": "b1d9b9a2134c6af1545cc3ff9181c352d43c873eee452610d6c40311878b2766",
+      "audioDurationSeconds": 6.6
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Element: Aynı cins atomlardan oluşan, fiziksel ya da kimyasal yollarla kendinden daha basit ve farklı maddelere ayrılamayan saf maddelere element denir.",
+      "chapter": "Her Şey 118 Elementten",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Element: Aynı cins atomlardan oluşan, fiziksel ya da kimyasal yollarla kendinden daha basit ve farklı maddelere ayrılamayan saf maddelere element denir.",
+          "startSeconds": 6.848,
+          "endSeconds": 17.157
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 197,
+      "endFrame": 523,
+      "startSeconds": 6.566666666666666,
+      "endSeconds": 17.433333333333334,
+      "durationSeconds": 10.866666666666667,
+      "imageSha256": "df72118d0911c460316bb771b4607bbd4975b1355eadce9241a9df5241f31234",
+      "audioDurationSeconds": 10.896
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Su bir element değildir. Ancak hidrojen ve oksijen ismindeki iki elementin birleşmesinden meydana gelir.",
+      "chapter": "Her Şey 118 Elementten",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Su bir element değildir. Ancak hidrojen ve oksijen ismindeki iki elementin birleşmesinden meydana gelir.",
+          "startSeconds": 17.707,
+          "endSeconds": 24.66
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 523,
+      "endFrame": 748,
+      "startSeconds": 17.433333333333334,
+      "endSeconds": 24.933333333333334,
+      "durationSeconds": 7.5,
+      "imageSha256": "da661d164d74d03c0ef158dc28e1578a7476030a5fe3b6d42e7932eaffcc9e61",
+      "audioDurationSeconds": 7.536
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Suyun elektrolizinden(ayrıştırılmasından) hidrojen ve oksijen elementleri elde edilir.",
+      "chapter": "Her Şey 118 Elementten",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Suyun elektrolizinden(ayrıştırılmasından) hidrojen ve oksijen elementleri elde edilir.",
+          "startSeconds": 25.21,
+          "endSeconds": 31.015
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 748,
+      "endFrame": 939,
+      "startSeconds": 24.933333333333334,
+      "endSeconds": 31.3,
+      "durationSeconds": 6.366666666666667,
+      "imageSha256": "0325e8ba006454d003f9e6084ad3dc5266a600a9727a7c15dfe4124ebd80f328",
+      "audioDurationSeconds": 6.408
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Demir, altın, gümüş birer elementtir.",
+      "chapter": "Her Şey 118 Elementten",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Demir, altın, gümüş birer elementtir.",
+          "startSeconds": 31.565,
+          "endSeconds": 34.826
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 939,
+      "endFrame": 1053,
+      "startSeconds": 31.3,
+      "endSeconds": 35.1,
+      "durationSeconds": 3.8000000000000007,
+      "imageSha256": "7c730392ba93255d67dd3f9e68332fefc2123da05ce559939a31dc55e41a2ce5",
+      "audioDurationSeconds": 3.84
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Dünyamız ve evrende canlı, cansız (Güneş, Ay, yıldızlar, gezegenler, insanlar, hayvanlar, bitkiler, dağlar, denizler) bütün varlıklar bilim adamlarının tespitine göre aşağıda tabloda gösterilen 118 elementten yapılmıştır.",
+      "chapter": "Her Şey 118 Elementten",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Dünyamız ve evrende canlı, cansız (Güneş, Ay, yıldızlar, gezegenler, insanlar, hayvanlar, bitkiler, dağlar, denizler) bütün varlıklar bilim adamlarının tespitine göre aşağıda tabloda gösterilen 118 elementten yapılmıştır.",
+          "startSeconds": 35.376,
+          "endSeconds": 53.052
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1053,
+      "endFrame": 1600,
+      "startSeconds": 35.1,
+      "endSeconds": 53.333333333333336,
+      "durationSeconds": 18.233333333333334,
+      "imageSha256": "bf32fa576cbd2e68ce8a143c731f3148fde4fc525128bbf1f24ba28573fe7af0",
+      "audioDurationSeconds": 18.264
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Akılsız, şuursuz, cansız bu elementlerin tesadüfen bir araya gelip akıl, şuur, can sahibi insanı; ayrıca Güneş’i, Ay’ı, yıldızları, gezegenleri, insanları, hayvanları, bitkileri, dağları, denizleri yaptığına inanmamız için aklımızı kaybetmemiz gerekir.",
+      "chapter": "Her Şey 118 Elementten",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Akılsız, şuursuz, cansız bu elementlerin tesadüfen bir araya gelip akıl, şuur, can sahibi insanı; ayrıca Güneş’i, Ay’ı, yıldızları, gezegenleri, insanları, hayvanları, bitkileri, dağları, denizleri yaptığına inanmamız için aklımızı kaybetmemiz gerekir.",
+          "startSeconds": 53.602,
+          "endSeconds": 73.952
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1600,
+      "endFrame": 2227,
+      "startSeconds": 53.333333333333336,
+      "endSeconds": 74.23333333333333,
+      "durationSeconds": 20.9,
+      "imageSha256": "e717fe94d260f62908fdae4ca5b2078a3454aa836bbcb10f2521a7e228cc01ba",
+      "audioDurationSeconds": 20.928
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "Akılsız, şuursuz, cansız 118 elementi yoktan var edip sonra bu elementlerden; akıl, şuur, can sahibi insanları; Güneş’in, Ay’ın, yıldızların, gezegenlerin, hayvanların, bitkilerin, dağların, denizlerin yapılması",
+      "chapter": "Her Şey 118 Elementten",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Akılsız, şuursuz, cansız 118 elementi yoktan var edip sonra bu elementlerden; akıl, şuur, can sahibi insanları; Güneş’in, Ay’ın, yıldızların, gezegenlerin, hayvanların, bitkilerin, dağların, denizlerin yapılması",
+          "startSeconds": 74.502,
+          "endSeconds": 91.373
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 2227,
+      "endFrame": 2749,
+      "startSeconds": 74.23333333333333,
+      "endSeconds": 91.63333333333334,
+      "durationSeconds": 17.400000000000006,
+      "imageSha256": "294e01b987819f47f63f98dcada1b71ab9f3636329489b69396b99caa89a9267",
+      "audioDurationSeconds": 17.424
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "Allah’ın ne büyük bir sanatkâr, ne büyük güç, kuvvet, kudret sahibi, olduğuna işaret etmez mi?",
+      "chapter": "Her Şey 118 Elementten",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Allah’ın ne büyük bir sanatkâr, ne büyük güç, kuvvet, kudret sahibi, olduğuna işaret etmez mi?",
+          "startSeconds": 91.923,
+          "endSeconds": 98.653
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 2749,
+      "endFrame": 3014,
+      "startSeconds": 91.63333333333334,
+      "endSeconds": 100.46666666666667,
+      "durationSeconds": 8.833333333333329,
+      "imageSha256": "1ba526a2d810f0e2832a75094e8bd14926d5792f8b4c60095ad1243450c0b6d9",
+      "audioDurationSeconds": 8.856
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "id": "genisleyen-evren",
+  "title": "Kur'an ve Bilim: Genişleyen Evren",
+  "order": 48,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; bölüm başlığı ilk sahnede okunur, ayet künyeleri okunmaz. Dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "cb7177c2d6cf540616db2ce261ad1653913a2492a00ff7e4d35574fe0f64f7df",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "genisleyen-evren-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 3696,
+  "durationSeconds": 123.2,
+  "masterAudioSha256": "2dc9aa1c373e72d08f9bb79a1a0382d039e8c3013ae827f56edf02fd3e29afa9",
+  "videoSha256": "229f20ae438e8b930b855c3fdf8d1b9f13c891be1b870edc28d84bc904ce76b6",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Kur'an’ın evrenin genişlemesinden bahsetmesi, Kur’an’ın Allah kelamı olduğunun delillerindendir.",
+      "chapter": "Kur'an ve Bilim: Genişleyen Evren",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kur'an’ın evrenin genişlemesinden bahsetmesi, Kur’an’ın Allah kelamı olduğunun delillerindendir.",
+          "startSeconds": 0.4,
+          "endSeconds": 6.667
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 208,
+      "startSeconds": 0.0,
+      "endSeconds": 6.933333333333334,
+      "durationSeconds": 6.933333333333334,
+      "imageSha256": "57e16fafeff29819c275340acb811718a1c22cf9ce35718a6a009defdedd3bf1",
+      "audioDurationSeconds": 6.96
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "1608 yılında, gözlükçülük yapan Hollandalı Jansen ve Lippershey, bir müşterinin gözlük camlarıyla uğraşırken ilk modern teleskobu buldu.",
+      "chapter": "Kur'an ve Bilim: Genişleyen Evren",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "1608 yılında, gözlükçülük yapan Hollandalı Jansen ve Lippershey, bir müşterinin gözlük camlarıyla uğraşırken ilk modern teleskobu buldu.",
+          "startSeconds": 7.217,
+          "endSeconds": 16.591
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 208,
+      "endFrame": 506,
+      "startSeconds": 6.933333333333334,
+      "endSeconds": 16.866666666666667,
+      "durationSeconds": 9.933333333333334,
+      "imageSha256": "7f57e15c0635f0f2a444ba64cf39fe6d61f710a7136306d56883527c5022e8d9",
+      "audioDurationSeconds": 9.96
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "1610 yılında bu fikri, İtalyan bilim adamı olan Galilei Galileo, gezegenleri gözlemlemek ve astronomik ölçümler yapmak için kullandı. Galileo'nun teleskobu opera gözlüklerine benziyordu ve nesneleri 30 kez büyütme gücüne sahipti.",
+      "chapter": "Kur'an ve Bilim: Genişleyen Evren",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "1610 yılında bu fikri, İtalyan bilim adamı olan Galilei Galileo, gezegenleri gözlemlemek ve astronomik ölçümler yapmak için kullandı. Galileo'nun teleskobu opera gözlüklerine benziyordu ve nesneleri 30 kez büyütme gücüne sahipti.",
+          "startSeconds": 17.141,
+          "endSeconds": 33.039
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 506,
+      "endFrame": 999,
+      "startSeconds": 16.866666666666667,
+      "endSeconds": 33.3,
+      "durationSeconds": 16.43333333333333,
+      "imageSha256": "8325fccf23db07a866806f374960403a2918f00a4c4aaffa8d1cfce9cd6a96b9",
+      "audioDurationSeconds": 16.464
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Teleskobun bu gelişimi, dürbünün icadı için zemin hazırladı. J. P. Lemiere, iki teleskobu aynı yapı içine yerleştirerek 1825 yılında ilk dürbünü icat etmiş oldu.",
+      "chapter": "Kur'an ve Bilim: Genişleyen Evren",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Teleskobun bu gelişimi, dürbünün icadı için zemin hazırladı. J. P. Lemiere, iki teleskobu aynı yapı içine yerleştirerek 1825 yılında ilk dürbünü icat etmiş oldu.",
+          "startSeconds": 33.589,
+          "endSeconds": 45.827
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 999,
+      "endFrame": 1383,
+      "startSeconds": 33.3,
+      "endSeconds": 46.1,
+      "durationSeconds": 12.800000000000004,
+      "imageSha256": "a55075a0de13541a3f164a5725ee6591c91bd88406e24bdedaf1308e0fb2b764",
+      "audioDurationSeconds": 12.84
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Evrenin genişlediği fikri henüz yokken 1920’li yıllarda, Georges Lemaître ve Alexander Friedmann gibi bilim insanları bu teoriyi ilk kez ortaya atmışlardı.",
+      "chapter": "Kur'an ve Bilim: Genişleyen Evren",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Evrenin genişlediği fikri henüz yokken 1920’li yıllarda, Georges Lemaître ve Alexander Friedmann gibi bilim insanları bu teoriyi ilk kez ortaya atmışlardı.",
+          "startSeconds": 46.377,
+          "endSeconds": 56.843
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 1383,
+      "endFrame": 1714,
+      "startSeconds": 46.1,
+      "endSeconds": 57.13333333333333,
+      "durationSeconds": 11.033333333333331,
+      "imageSha256": "1ba526a2d810f0e2832a75094e8bd14926d5792f8b4c60095ad1243450c0b6d9",
+      "audioDurationSeconds": 11.064
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Ardından Edwin Hubble, kırmızıya kaymayı gözlemsel olarak ortaya koyunca evrenin genişlemesinin her zaman geçerli olduğu düşüncesiyle, genişleme geriye, geçmiş zamana doğru sarılarak; “madem genişliyor, çok eskiden tüm evren tek bir noktada yoğunlaşmış olmalı” denilerek big-bang teorisi bilim çevrelerinde yaygınlaşmaya başlamıştır.",
+      "chapter": "Kur'an ve Bilim: Genişleyen Evren",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ardından Edwin Hubble, kırmızıya kaymayı gözlemsel olarak ortaya koyunca evrenin genişlemesinin her zaman geçerli olduğu düşüncesiyle, genişleme geriye, geçmiş zamana doğru sarılarak; “madem genişliyor, çok eskiden tüm evren tek bir noktada yoğunlaşmış olmalı” denilerek big-bang teorisi bilim çevrelerinde yaygınlaşmaya başlamıştır.",
+          "startSeconds": 57.393,
+          "endSeconds": 78.468
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1714,
+      "endFrame": 2362,
+      "startSeconds": 57.13333333333333,
+      "endSeconds": 78.73333333333333,
+      "durationSeconds": 21.6,
+      "imageSha256": "c1fc92706b9f11693210d144ebc93dfa8a97397dab5de429f32e6087c9ad4568",
+      "audioDurationSeconds": 21.624
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Teleskopun icadı dahi 1608, dürbünün icadı 1825 iken, evrenin genişlediği fikri ilk 1920’li yıllarda ortaya atılmışken Kur’an’ın 1400 yıl önce; \"Semâyı biz kendi elimizle kurduk ve sürekli genişletmekteyiz.\", \"İnkâr edenler, gökler ve yer bitişik bir durumdayken onları birbirinden ayırdığımızı, sonra da bütün canlıları sudan yarattığımızı görüp düşünmüyorlar mı?",
+      "chapter": "Kur'an ve Bilim: Genişleyen Evren",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Teleskopun icadı dahi 1608, dürbünün icadı 1825 iken, evrenin genişlediği fikri ilk 1920’li yıllarda ortaya atılmışken Kur’an’ın 1400 yıl önce; \"Semâyı biz kendi elimizle kurduk ve sürekli genişletmekteyiz.\", \"İnkâr edenler, gökler ve yer bitişik bir durumdayken onları birbirinden ayırdığımızı, sonra da bütün canlıları sudan yarattığımızı görüp düşünmüyorlar mı?",
+          "startSeconds": 79.018,
+          "endSeconds": 106.703
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 2362,
+      "endFrame": 3209,
+      "startSeconds": 78.73333333333333,
+      "endSeconds": 106.96666666666667,
+      "durationSeconds": 28.233333333333334,
+      "imageSha256": "c8322b57863c6fed23cfd1a8132797ee3f0988937d56391849e3112e6cbf1544",
+      "audioDurationSeconds": 28.272
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "Halâ iman etmeyecekler mi?\" Ayetleri ile evrenin genişletildiğinden bahsetmesi, Kur’an’ın Allah kelamı olduğunun ve Hz. Muhammed’in (s.a.v) Allah’ın peygamberi olduğunun delillerindendir.",
+      "chapter": "Kur'an ve Bilim: Genişleyen Evren",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Halâ iman etmeyecekler mi?\" Ayetleri ile evrenin genişletildiğinden bahsetmesi, Kur’an’ın Allah kelamı olduğunun ve Hz. Muhammed’in (s.a.v) Allah’ın peygamberi olduğunun delillerindendir.",
+          "startSeconds": 107.253,
+          "endSeconds": 121.392
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 3209,
+      "endFrame": 3696,
+      "startSeconds": 106.96666666666667,
+      "endSeconds": 123.2,
+      "durationSeconds": 16.233333333333334,
+      "imageSha256": "887aaf2a09d0241353e6788c4bcffcdc1c34525d7df01dd053a5ee485c734187",
+      "audioDurationSeconds": 16.272
+    }
+  ]
+}

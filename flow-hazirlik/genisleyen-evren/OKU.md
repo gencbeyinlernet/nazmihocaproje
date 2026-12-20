@@ -8,3 +8,11 @@
 ## Geçici görseller
 
 Bu videodaki görseller, sitedeki mevcut gerçekçi fotoğraf havuzundan sahneye en yakın olanlar seçilerek konmuştur. Görsel üretim kredisi yenilenince sahneye özel görsellerle değiştirilecektir. Metin ve seslendirme değişmez.
+
+## Fotoğraf künyeleri
+
+Hareketli videodaki gerçek fotoğraflar Open Images veri kümesinden alınmıştır (Flickr, CC BY 2.0). Diğer görseller geçici olarak yapay zekâ ile üretilmiştir.
+
+- Ian Brown · https://creativecommons.org/licenses/by/2.0/ · https://www.flickr.com/photos/igb/3733855263
+- Jeremy Weate · https://creativecommons.org/licenses/by/2.0/ · https://www.flickr.com/photos/73542590@N00/14018561748
+- Soham Banerjee · https://creativecommons.org/licenses/by/2.0/ · https://www.flickr.com/photos/soham_pablo/813942878

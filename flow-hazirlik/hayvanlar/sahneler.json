@@ -1,0 +1,403 @@
+{
+  "id": "hayvanlar",
+  "title": "Et, Süt, Yumurta Fabrikası Hayvanlar",
+  "order": 27,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "e0265bd4c3318026acb4d64a4b47974073f154242d4b9a1a4e2ed95ac95a2641",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "hayvanlar-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 3512,
+  "durationSeconds": 117.06666666666666,
+  "masterAudioSha256": "6f1f9ef66d2238390d638e2290b13b95d8527287ed4c9c08ea2080f67f6d9b0d",
+  "videoSha256": "cfb56412a073ffa1e308db6216725d73482e5edb53aa3c04d802c54c8d95bebf",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Hayatımızın devamı için et, süt, yumurta, peynir, tereyağı, deri fabrikası olan hayvanlara ihtiyacımız vardır.",
+      "chapter": "Et, Süt, Yumurta Fabrikası Hayvanlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hayatımızın devamı için et, süt, yumurta, peynir, tereyağı, deri fabrikası olan hayvanlara ihtiyacımız vardır.",
+          "startSeconds": 0.4,
+          "endSeconds": 8.5
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 263,
+      "startSeconds": 0.0,
+      "endSeconds": 8.766666666666667,
+      "durationSeconds": 8.766666666666667,
+      "imageSha256": "f64d6c82cf65f6d943ca5f1a5bccf239f0cb29cf6082a4a61daf7a7a32981d7f",
+      "audioDurationSeconds": 8.808
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "İnsanların temel besin kaynaklarından birisi de hayvanlardır.",
+      "chapter": "Et, Süt, Yumurta Fabrikası Hayvanlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İnsanların temel besin kaynaklarından birisi de hayvanlardır.",
+          "startSeconds": 9.05,
+          "endSeconds": 12.825
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 263,
+      "endFrame": 393,
+      "startSeconds": 8.766666666666667,
+      "endSeconds": 13.1,
+      "durationSeconds": 4.333333333333332,
+      "imageSha256": "8cdb8c2c932a4d4ce8793361195ad741bf3dd22c8fb69c4d701c9e08b2072572",
+      "audioDurationSeconds": 4.368
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Akılsız ve cansız toprak, hava, su, güneş bir araya gelip akıl ve can sahibi hayvanları yapmamıştır. Yapması da elbette mümkün değildir.",
+      "chapter": "Et, Süt, Yumurta Fabrikası Hayvanlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Akılsız ve cansız toprak, hava, su, güneş bir araya gelip akıl ve can sahibi hayvanları yapmamıştır. Yapması da elbette mümkün değildir.",
+          "startSeconds": 13.375,
+          "endSeconds": 23.333
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 393,
+      "endFrame": 708,
+      "startSeconds": 13.1,
+      "endSeconds": 23.6,
+      "durationSeconds": 10.500000000000002,
+      "imageSha256": "13af3e2b862ad2b361848573383d0f02dc20b89c216a0c99b06180ed2741ed2d",
+      "audioDurationSeconds": 10.536
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Çevremize baktığımızda bütün varlıkların insana hizmet ettiğini görürüz. Bu hususu iki yönden ele almak mümkündür.",
+      "chapter": "Et, Süt, Yumurta Fabrikası Hayvanlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Çevremize baktığımızda bütün varlıkların insana hizmet ettiğini görürüz. Bu hususu iki yönden ele almak mümkündür.",
+          "startSeconds": 23.883,
+          "endSeconds": 31.441
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 708,
+      "endFrame": 951,
+      "startSeconds": 23.6,
+      "endSeconds": 31.7,
+      "durationSeconds": 8.099999999999998,
+      "imageSha256": "cd57fc935364c9b30ca81ad5c2d7b5bfcd72a3f86801b2132f10dcf7080eac87",
+      "audioDurationSeconds": 8.136
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Ya demek lazımdır ki insan dışındaki varlıklar insanı tanıyorlar, onun ihtiyaçlarını biliyorlar, ona şefkat edip acıyorlar.",
+      "chapter": "Et, Süt, Yumurta Fabrikası Hayvanlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Ya demek lazımdır ki insan dışındaki varlıklar insanı tanıyorlar, onun ihtiyaçlarını biliyorlar, ona şefkat edip acıyorlar.",
+          "startSeconds": 31.991,
+          "endSeconds": 40.574
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 951,
+      "endFrame": 1225,
+      "startSeconds": 31.7,
+      "endSeconds": 40.833333333333336,
+      "durationSeconds": 9.133333333333336,
+      "imageSha256": "0a097c2a4de99f775c13e80d3a38318d5efa9658b2f884acfa1f138aa834c61a",
+      "audioDurationSeconds": 9.168
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Bunun için de mesela, meyve ağaçları insanın vitamin ihtiyacını gidermek için ona meyve veriyor,",
+      "chapter": "Et, Süt, Yumurta Fabrikası Hayvanlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bunun için de mesela, meyve ağaçları insanın vitamin ihtiyacını gidermek için ona meyve veriyor,",
+          "startSeconds": 41.124,
+          "endSeconds": 47.478
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1225,
+      "endFrame": 1433,
+      "startSeconds": 40.833333333333336,
+      "endSeconds": 47.766666666666666,
+      "durationSeconds": 6.93333333333333,
+      "imageSha256": "f8fbae1f82cd0ced05c5b331fae13befd3eb546f6da19f84cd7f299f9a557aa2",
+      "audioDurationSeconds": 6.96
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "hayvanlar protein ihtiyacını karşılamak için et, süt, yumurta gibi gıdaları insana takdim ediyorlar…",
+      "chapter": "Et, Süt, Yumurta Fabrikası Hayvanlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "hayvanlar protein ihtiyacını karşılamak için et, süt, yumurta gibi gıdaları insana takdim ediyorlar…",
+          "startSeconds": 48.028,
+          "endSeconds": 54.726
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 1433,
+      "endFrame": 1650,
+      "startSeconds": 47.766666666666666,
+      "endSeconds": 55.0,
+      "durationSeconds": 7.233333333333334,
+      "imageSha256": "99dfc33ade066a089472004994509470e9e623caa439cf3bb32c669a84c0cc1a",
+      "audioDurationSeconds": 7.272
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "Veya insan, bütün bunları kendi gücü, kuvveti ve kudreti ile yapıyor…",
+      "chapter": "Et, Süt, Yumurta Fabrikası Hayvanlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Veya insan, bütün bunları kendi gücü, kuvveti ve kudreti ile yapıyor…",
+          "startSeconds": 55.276,
+          "endSeconds": 60.465
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 1650,
+      "endFrame": 1822,
+      "startSeconds": 55.0,
+      "endSeconds": 60.733333333333334,
+      "durationSeconds": 5.733333333333334,
+      "imageSha256": "09d757e00756b26f56855004fb4306b595bd71304afdbb393f4d43b9c5d0efe4",
+      "audioDurationSeconds": 5.76
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "Hâlbuki baktığımızda bu ağaçlar insanı değil, kendi kendilerini dahi tanımazlar. İnsanoğlu bir ağacın yaprağını yapacak ilim, güç kuvvet kudret sahibi değildir.",
+      "chapter": "Et, Süt, Yumurta Fabrikası Hayvanlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Hâlbuki baktığımızda bu ağaçlar insanı değil, kendi kendilerini dahi tanımazlar. İnsanoğlu bir ağacın yaprağını yapacak ilim, güç kuvvet kudret sahibi değildir.",
+          "startSeconds": 61.015,
+          "endSeconds": 72.481
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 1822,
+      "endFrame": 2183,
+      "startSeconds": 60.733333333333334,
+      "endSeconds": 72.76666666666667,
+      "durationSeconds": 12.033333333333331,
+      "imageSha256": "51c1d8fb542bebbb62dddd61a31a6c5bfd1aa9ed9a166231c6cde83569b167a7",
+      "audioDurationSeconds": 12.072
+    },
+    {
+      "number": 10,
+      "speaker": "Anlatıcı",
+      "text": "İnsan, hayatını devam ettirebilmek için gerekli olan ihtiyaçları topraktan, havadan, sudan, ateşten kendi güç ve kuvvetiyle temin edemeyeceği için,",
+      "chapter": "Et, Süt, Yumurta Fabrikası Hayvanlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İnsan, hayatını devam ettirebilmek için gerekli olan ihtiyaçları topraktan, havadan, sudan, ateşten kendi güç ve kuvvetiyle temin edemeyeceği için,",
+          "startSeconds": 73.031,
+          "endSeconds": 83.038
+        }
+      ],
+      "sourceImage": "10.jpg",
+      "imageFile": "gorseller/10-gorsel.jpg",
+      "image": "gorseller/10-gorsel.jpg",
+      "audioFile": "sesler/10-sahne.mp3",
+      "speechTextFile": "10-seslendirme.txt",
+      "startFrame": 2183,
+      "endFrame": 2499,
+      "startSeconds": 72.76666666666667,
+      "endSeconds": 83.3,
+      "durationSeconds": 10.533333333333331,
+      "imageSha256": "9c6b30c7c74f1ae6dd56df0e855897e3cce4103d1b06c903a2d0c4fec3be4cfa",
+      "audioDurationSeconds": 10.56
+    },
+    {
+      "number": 11,
+      "speaker": "Anlatıcı",
+      "text": "İlâhî rahmet ve kudret; “Elmayı ağacın, yumurtayı tavuğun, sütü koyunun eliyle insana ihsan ediyor.",
+      "chapter": "Et, Süt, Yumurta Fabrikası Hayvanlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İlâhî rahmet ve kudret; “Elmayı ağacın, yumurtayı tavuğun, sütü koyunun eliyle insana ihsan ediyor.",
+          "startSeconds": 83.588,
+          "endSeconds": 91.232
+        }
+      ],
+      "sourceImage": "11.jpg",
+      "imageFile": "gorseller/11-gorsel.jpg",
+      "image": "gorseller/11-gorsel.jpg",
+      "audioFile": "sesler/11-sahne.mp3",
+      "speechTextFile": "11-seslendirme.txt",
+      "startFrame": 2499,
+      "endFrame": 2745,
+      "startSeconds": 83.3,
+      "endSeconds": 91.5,
+      "durationSeconds": 8.200000000000003,
+      "imageSha256": "e3454e96f11ede5d38141e27625b3e5e652c8abe70c93ee7e63f5f23a73a9eb1",
+      "audioDurationSeconds": 8.232
+    },
+    {
+      "number": 12,
+      "speaker": "Anlatıcı",
+      "text": "Güneş’teki zararlı ışınları da atmosfer vasıtasıyla yine insan için süzüyor.”",
+      "chapter": "Et, Süt, Yumurta Fabrikası Hayvanlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Güneş’teki zararlı ışınları da atmosfer vasıtasıyla yine insan için süzüyor.”",
+          "startSeconds": 91.782,
+          "endSeconds": 96.818
+        }
+      ],
+      "sourceImage": "12.jpg",
+      "imageFile": "gorseller/12-gorsel.jpg",
+      "image": "gorseller/12-gorsel.jpg",
+      "audioFile": "sesler/12-sahne.mp3",
+      "speechTextFile": "12-seslendirme.txt",
+      "startFrame": 2745,
+      "endFrame": 2913,
+      "startSeconds": 91.5,
+      "endSeconds": 97.1,
+      "durationSeconds": 5.599999999999994,
+      "imageSha256": "c7268cc7e3c8febe340dd354fb0b2bc58334cfa4fd7855784e0fb1fb9cbe40bd",
+      "audioDurationSeconds": 5.64
+    },
+    {
+      "number": 13,
+      "speaker": "Anlatıcı",
+      "text": "İnsanlar için Dünya’yı, Güneş’i, denizleri, okyanusları, bitkileri yapan güç, kuvvet, kudret;",
+      "chapter": "Et, Süt, Yumurta Fabrikası Hayvanlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "İnsanlar için Dünya’yı, Güneş’i, denizleri, okyanusları, bitkileri yapan güç, kuvvet, kudret;",
+          "startSeconds": 97.368,
+          "endSeconds": 104.766
+        }
+      ],
+      "sourceImage": "13.jpg",
+      "imageFile": "gorseller/13-gorsel.jpg",
+      "image": "gorseller/13-gorsel.jpg",
+      "audioFile": "sesler/13-sahne.mp3",
+      "speechTextFile": "13-seslendirme.txt",
+      "startFrame": 2913,
+      "endFrame": 3151,
+      "startSeconds": 97.1,
+      "endSeconds": 105.03333333333333,
+      "durationSeconds": 7.933333333333337,
+      "imageSha256": "99d1a62354643ee3d47043c1713761838c3ea5da656095de1461d413f3ef4370",
+      "audioDurationSeconds": 7.968
+    },
+    {
+      "number": 14,
+      "speaker": "Anlatıcı",
+      "text": "koyunları, keçileri, inekleri, tavukları, ördekleri, kuşları, arıları kısacası bütün hayvanları da O yapmıştır… O yaratmıştır.",
+      "chapter": "Et, Süt, Yumurta Fabrikası Hayvanlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "koyunları, keçileri, inekleri, tavukları, ördekleri, kuşları, arıları kısacası bütün hayvanları da O yapmıştır… O yaratmıştır.",
+          "startSeconds": 105.316,
+          "endSeconds": 115.254
+        }
+      ],
+      "sourceImage": "14.jpg",
+      "imageFile": "gorseller/14-gorsel.jpg",
+      "image": "gorseller/14-gorsel.jpg",
+      "audioFile": "sesler/14-sahne.mp3",
+      "speechTextFile": "14-seslendirme.txt",
+      "startFrame": 3151,
+      "endFrame": 3512,
+      "startSeconds": 105.03333333333333,
+      "endSeconds": 117.06666666666666,
+      "durationSeconds": 12.033333333333331,
+      "imageSha256": "78b6ee8c489e83c000e4b0f9b3384f7d376b51162833e8fbe25608a0a0132ccf",
+      "audioDurationSeconds": 12.048
+    }
+  ]
+}

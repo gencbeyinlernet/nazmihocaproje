@@ -8,3 +8,11 @@
 ## Geçici görseller
 
 Bu videodaki görseller, sitedeki mevcut gerçekçi fotoğraf havuzundan sahneye en yakın olanlar seçilerek konmuştur. Görsel üretim kredisi yenilenince sahneye özel görsellerle değiştirilecektir. Metin ve seslendirme değişmez.
+
+## Fotoğraf künyeleri
+
+Hareketli videodaki gerçek fotoğraflar Open Images veri kümesinden alınmıştır (Flickr, CC BY 2.0). Diğer görseller geçici olarak yapay zekâ ile üretilmiştir.
+
+- Gutifoll · https://creativecommons.org/licenses/by/2.0/ · https://www.flickr.com/photos/gutifoll/17649153199
+- Justin Baeder · https://creativecommons.org/licenses/by/2.0/ · https://www.flickr.com/photos/justinbaeder/6457896937
+- Phillip Capper · https://creativecommons.org/licenses/by/2.0/ · https://www.flickr.com/photos/flissphil/2424837496

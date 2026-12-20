@@ -1,0 +1,349 @@
+{
+  "id": "dunya-cennet",
+  "title": "Dünya ile Cennet Arasındaki Fark",
+  "order": 46,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; bölüm başlığı ilk sahnede okunur, ayet künyeleri okunmaz. Dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "f59c30d7c3c945cc139f735da592da306c97af16410182f6cc844fafa659d726",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "dunya-cennet-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 4567,
+  "durationSeconds": 152.23333333333332,
+  "masterAudioSha256": "bfaf5197c3cfa7410753e1da3e12b70fb8245ba08e6f59fb1458830800443945",
+  "videoSha256": "9532f559fe2c6942b72a82f6b71e765f83660d87434e8efaececa471e36e8b3f",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Dünya ile cennet arasında fark nedir?",
+      "chapter": "Dünya ile Cennet Arasındaki Fark",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Dünya ile cennet arasında fark nedir?",
+          "startSeconds": 0.4,
+          "endSeconds": 2.738
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSeconds": 0.0,
+      "endSeconds": 3.0,
+      "durationSeconds": 3.0,
+      "imageSha256": "0a097c2a4de99f775c13e80d3a38318d5efa9658b2f884acfa1f138aa834c61a",
+      "audioDurationSeconds": 3.024
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Bir şeker fabrikasında bir taraftan hammadde olarak şeker pancarı veriliyor, diğer taraftan ürün olarak şeker çıkıyor. Ham madde ile ürün arasında benzerlik var ikisi de tatlıdır.",
+      "chapter": "Dünya ile Cennet Arasındaki Fark",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bir şeker fabrikasında bir taraftan hammadde olarak şeker pancarı veriliyor, diğer taraftan ürün olarak şeker çıkıyor. Ham madde ile ürün arasında benzerlik var ikisi de tatlıdır.",
+          "startSeconds": 3.288,
+          "endSeconds": 14.91
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 90,
+      "endFrame": 456,
+      "startSeconds": 3.0,
+      "endSeconds": 15.2,
+      "durationSeconds": 12.2,
+      "imageSha256": "4be413452e419cad3bd89ccf0c0c1cb620b0563835ba54263058b5ae3b173305",
+      "audioDurationSeconds": 12.24
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Oysa hammaddesi toprak olan gül ile toprak arasında hiçbir benzerlik olmadığı gibi hammaddeleri toprak olan; kavun, karpuz, acı biber, tatlı biber, ekşi nar, tatlı nar gibi 300 bin bitki alemi ile toprak arasında da yine hiçbir benzerlik yoktur.",
+      "chapter": "Dünya ile Cennet Arasındaki Fark",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Oysa hammaddesi toprak olan gül ile toprak arasında hiçbir benzerlik olmadığı gibi hammaddeleri toprak olan; kavun, karpuz, acı biber, tatlı biber, ekşi nar, tatlı nar gibi 300 bin bitki alemi ile toprak arasında da yine hiçbir benzerlik yoktur.",
+          "startSeconds": 15.46,
+          "endSeconds": 32.9
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 456,
+      "endFrame": 995,
+      "startSeconds": 15.2,
+      "endSeconds": 33.166666666666664,
+      "durationSeconds": 17.966666666666665,
+      "imageSha256": "38a68076e9208ead878024b8e4de05b1a67c8f4b3ab912ea23b62cf412997152",
+      "audioDurationSeconds": 18.0
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "Toprak hammaddesinin, karpuza, kavuna, acı bibere, tatlı bibere, ekşi nara, tatlı nara 300 bin bitki âlemine dönüştürülmesi elbette Allah’ın birer mucizesidir. Peygamberimizin gelip mucize göstermesine gerek yoktur.",
+      "chapter": "Dünya ile Cennet Arasındaki Fark",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Toprak hammaddesinin, karpuza, kavuna, acı bibere, tatlı bibere, ekşi nara, tatlı nara 300 bin bitki âlemine dönüştürülmesi elbette Allah’ın birer mucizesidir. Peygamberimizin gelip mucize göstermesine gerek yoktur.",
+          "startSeconds": 33.45,
+          "endSeconds": 48.961
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 995,
+      "endFrame": 1477,
+      "startSeconds": 33.166666666666664,
+      "endSeconds": 49.233333333333334,
+      "durationSeconds": 16.06666666666667,
+      "imageSha256": "e3454e96f11ede5d38141e27625b3e5e652c8abe70c93ee7e63f5f23a73a9eb1",
+      "audioDurationSeconds": 16.104
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Maddesinde veya hammaddesinde mucize olmayan varlık yoktur. Allah iki tane ateşi yani hidrojen ile oksijeni bir araya getirip su yapıyor. Suyu, buz yapıyor. Yakan bir maddeyi donduran bir maddeye dönüştürüyor.",
+      "chapter": "Dünya ile Cennet Arasındaki Fark",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Maddesinde veya hammaddesinde mucize olmayan varlık yoktur. Allah iki tane ateşi yani hidrojen ile oksijeni bir araya getirip su yapıyor. Suyu, buz yapıyor. Yakan bir maddeyi donduran bir maddeye dönüştürüyor.",
+          "startSeconds": 49.511,
+          "endSeconds": 64.644
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 1477,
+      "endFrame": 1948,
+      "startSeconds": 49.233333333333334,
+      "endSeconds": 64.93333333333334,
+      "durationSeconds": 15.700000000000003,
+      "imageSha256": "0325e8ba006454d003f9e6084ad3dc5266a600a9727a7c15dfe4124ebd80f328",
+      "audioDurationSeconds": 15.744
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Evimizdeki mobilyaların hammaddesi ağaç; toprağın ağaca dönüştürülmesi mucizesidir. Üstümüze giydiğimiz giysiler, toprağın pamuğa dönüştürülmesi mucizesiyle yola çıkıp üzerime giysi olmaktadır.",
+      "chapter": "Dünya ile Cennet Arasındaki Fark",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Evimizdeki mobilyaların hammaddesi ağaç; toprağın ağaca dönüştürülmesi mucizesidir. Üstümüze giydiğimiz giysiler, toprağın pamuğa dönüştürülmesi mucizesiyle yola çıkıp üzerime giysi olmaktadır.",
+          "startSeconds": 65.194,
+          "endSeconds": 77.747
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1948,
+      "endFrame": 2341,
+      "startSeconds": 64.93333333333334,
+      "endSeconds": 78.03333333333333,
+      "durationSeconds": 13.099999999999994,
+      "imageSha256": "e404142329a25cd87d2e4c5839ffba49eb4e523d667c681ba915e96cef7bd2b3",
+      "audioDurationSeconds": 13.128
+    },
+    {
+      "number": 7,
+      "speaker": "Anlatıcı",
+      "text": "Televizyon, buzdolabı, araba veya uçak; hammaddeleri mucize olduğu gibi Allah’ın, Dünya’ya ve uzaya koyduğu kanunlar sayesince işlemekte, çalışmaktadır.",
+      "chapter": "Dünya ile Cennet Arasındaki Fark",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Televizyon, buzdolabı, araba veya uçak; hammaddeleri mucize olduğu gibi Allah’ın, Dünya’ya ve uzaya koyduğu kanunlar sayesince işlemekte, çalışmaktadır.",
+          "startSeconds": 78.297,
+          "endSeconds": 89.348
+        }
+      ],
+      "sourceImage": "07.jpg",
+      "imageFile": "gorseller/07-gorsel.jpg",
+      "image": "gorseller/07-gorsel.jpg",
+      "audioFile": "sesler/07-sahne.mp3",
+      "speechTextFile": "07-seslendirme.txt",
+      "startFrame": 2341,
+      "endFrame": 2689,
+      "startSeconds": 78.03333333333333,
+      "endSeconds": 89.63333333333334,
+      "durationSeconds": 11.600000000000009,
+      "imageSha256": "e972599387c22fb3bbc06cdb28193f3b319e2b5fe7e0a597db10ce74e7f338cd",
+      "audioDurationSeconds": 11.64
+    },
+    {
+      "number": 8,
+      "speaker": "Anlatıcı",
+      "text": "Dünyadaki yaratılanlar ile cennetteki yaratılanlar arasında da yaratılış itibariyle fark yoktur, iki tarafta da yaratılanlar mucize olarak yaratılmaktadır. Aradaki fark sadece ve sadece kalite farkıdır.",
+      "chapter": "Dünya ile Cennet Arasındaki Fark",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Dünyadaki yaratılanlar ile cennetteki yaratılanlar arasında da yaratılış itibariyle fark yoktur, iki tarafta da yaratılanlar mucize olarak yaratılmaktadır. Aradaki fark sadece ve sadece kalite farkıdır.",
+          "startSeconds": 89.898,
+          "endSeconds": 103.486
+        }
+      ],
+      "sourceImage": "08.jpg",
+      "imageFile": "gorseller/08-gorsel.jpg",
+      "image": "gorseller/08-gorsel.jpg",
+      "audioFile": "sesler/08-sahne.mp3",
+      "speechTextFile": "08-seslendirme.txt",
+      "startFrame": 2689,
+      "endFrame": 3113,
+      "startSeconds": 89.63333333333334,
+      "endSeconds": 103.76666666666667,
+      "durationSeconds": 14.133333333333326,
+      "imageSha256": "d8d902d7520a1a22d324240a7f97ac9d2f32ed9be1a607ebac0e17695b41b6f2",
+      "audioDurationSeconds": 14.16
+    },
+    {
+      "number": 9,
+      "speaker": "Anlatıcı",
+      "text": "Örneğin dünyadaki bir ağaçtaki bütün elmaların lezzeti cennette bir elmaya dercedilmiştir (içine konmuştur). Cehennemde bir iğne battığında bir yılan sokmuş gibi acı duyulacaktır.",
+      "chapter": "Dünya ile Cennet Arasındaki Fark",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Örneğin dünyadaki bir ağaçtaki bütün elmaların lezzeti cennette bir elmaya dercedilmiştir (içine konmuştur). Cehennemde bir iğne battığında bir yılan sokmuş gibi acı duyulacaktır.",
+          "startSeconds": 104.036,
+          "endSeconds": 116.449
+        }
+      ],
+      "sourceImage": "09.jpg",
+      "imageFile": "gorseller/09-gorsel.jpg",
+      "image": "gorseller/09-gorsel.jpg",
+      "audioFile": "sesler/09-sahne.mp3",
+      "speechTextFile": "09-seslendirme.txt",
+      "startFrame": 3113,
+      "endFrame": 3502,
+      "startSeconds": 103.76666666666667,
+      "endSeconds": 116.73333333333333,
+      "durationSeconds": 12.966666666666669,
+      "imageSha256": "f8fbae1f82cd0ced05c5b331fae13befd3eb546f6da19f84cd7f299f9a557aa2",
+      "audioDurationSeconds": 13.008
+    },
+    {
+      "number": 10,
+      "speaker": "Anlatıcı",
+      "text": "Yani lezzet duyguları da elem duyguları da artacaktır. İşte dünyada bu kadar mucizeleri görerek inkâra sapan nankörlük yapan insan dünyaya gönderilmeden direk cennete konsaydı orada da aynı nankörlüğü yapacaktı.",
+      "chapter": "Dünya ile Cennet Arasındaki Fark",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Yani lezzet duyguları da elem duyguları da artacaktır. İşte dünyada bu kadar mucizeleri görerek inkâra sapan nankörlük yapan insan dünyaya gönderilmeden direk cennete konsaydı orada da aynı nankörlüğü yapacaktı.",
+          "startSeconds": 116.999,
+          "endSeconds": 131.112
+        }
+      ],
+      "sourceImage": "10.jpg",
+      "imageFile": "gorseller/10-gorsel.jpg",
+      "image": "gorseller/10-gorsel.jpg",
+      "audioFile": "sesler/10-sahne.mp3",
+      "speechTextFile": "10-seslendirme.txt",
+      "startFrame": 3502,
+      "endFrame": 3942,
+      "startSeconds": 116.73333333333333,
+      "endSeconds": 131.4,
+      "durationSeconds": 14.666666666666671,
+      "imageSha256": "cd57fc935364c9b30ca81ad5c2d7b5bfcd72a3f86801b2132f10dcf7080eac87",
+      "audioDurationSeconds": 14.712
+    },
+    {
+      "number": 11,
+      "speaker": "Anlatıcı",
+      "text": "Oradan da çıkartılıp cehenneme atmak haktı ve adaletti. Nitekim Azazil ismindeki meleklere imamlık yapan aslı cin olan İblis (Şeytan) cennetteydi.",
+      "chapter": "Dünya ile Cennet Arasındaki Fark",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Oradan da çıkartılıp cehenneme atmak haktı ve adaletti. Nitekim Azazil ismindeki meleklere imamlık yapan aslı cin olan İblis (Şeytan) cennetteydi.",
+          "startSeconds": 131.662,
+          "endSeconds": 142.596
+        }
+      ],
+      "sourceImage": "11.jpg",
+      "imageFile": "gorseller/11-gorsel.jpg",
+      "image": "gorseller/11-gorsel.jpg",
+      "audioFile": "sesler/11-sahne.mp3",
+      "speechTextFile": "11-seslendirme.txt",
+      "startFrame": 3942,
+      "endFrame": 4286,
+      "startSeconds": 131.4,
+      "endSeconds": 142.86666666666667,
+      "durationSeconds": 11.466666666666669,
+      "imageSha256": "e1628e2cc3d86db0fa195489ef620e308e99c117f6d5488c48bd853daf3e2237",
+      "audioDurationSeconds": 11.496
+    },
+    {
+      "number": 12,
+      "speaker": "Anlatıcı",
+      "text": "Cennetteki o kadar mucizeleri göre göre bilinen nankörlüğü yaptı cennetten çıkarıldı, cehenneme namzet oldu.",
+      "chapter": "Dünya ile Cennet Arasındaki Fark",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Cennetteki o kadar mucizeleri göre göre bilinen nankörlüğü yaptı cennetten çıkarıldı, cehenneme namzet oldu.",
+          "startSeconds": 143.146,
+          "endSeconds": 150.443
+        }
+      ],
+      "sourceImage": "12.jpg",
+      "imageFile": "gorseller/12-gorsel.jpg",
+      "image": "gorseller/12-gorsel.jpg",
+      "audioFile": "sesler/12-sahne.mp3",
+      "speechTextFile": "12-seslendirme.txt",
+      "startFrame": 4286,
+      "endFrame": 4567,
+      "startSeconds": 142.86666666666667,
+      "endSeconds": 152.23333333333332,
+      "durationSeconds": 9.366666666666646,
+      "imageSha256": "09bd15d8b05094ad30a59d760435901fc42fff2b0d3f143cbe7268481e589abb",
+      "audioDurationSeconds": 9.408
+    }
+  ]
+}

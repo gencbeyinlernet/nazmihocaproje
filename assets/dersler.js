@@ -41,6 +41,11 @@ window.MERAK_DERSLER = {
     { id: 'lise-matematik', kademe: 'lise', ad: 'Matematik', renk: '#1c7ed6', ikon: '➗' }
   ],
   kaynakVideolar: {
+    'hayvanlar': ['hayat-bilgisi', 'fen', 'biyoloji'],
+    'asilayici-ruzgarlar': ['din-lise', 'biyoloji'],
+    'genisleyen-evren': ['din-lise', 'fizik'],
+    'dunya-cennet': ['din-ortaokul', 'din-lise'],
+    'elementler': ['fen', 'kimya'],
     'sefkatli-sultan': ['din-ilkokul', 'din-ortaokul'],
     'deizm-nedir': ['din-lise', 'felsefe'],
     'atmosfer': ['fen', 'cografya'],

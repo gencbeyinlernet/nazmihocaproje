@@ -1,0 +1,187 @@
+{
+  "id": "asilayici-ruzgarlar",
+  "title": "Kur'an ve Bilim: Aşılayıcı Rüzgârlar",
+  "order": 53,
+  "adaptation": "Metin kaynaktan kelimesi kelimesine alınmıştır; bölüm başlığı ilk sahnede okunur, ayet künyeleri okunmaz. Dışarıdan cümle eklenmemiştir.",
+  "message": "",
+  "sourceSha256": "b0c022232cce773e5725a94cd2c66f86035ad6999583d6e3476e3fa65b1f9b09",
+  "model": "eleven_v4_turbo",
+  "format": "dialogue",
+  "audioMode": "multi-voice",
+  "voices": {
+    "Anlatıcı": [
+      "George"
+    ]
+  },
+  "fullAudioFile": "anlatim.mp3",
+  "videoFile": "asilayici-ruzgarlar-tek-anlatici.mp4",
+  "fps": 30,
+  "frameCount": 2599,
+  "durationSeconds": 86.63333333333334,
+  "masterAudioSha256": "af0383d1573f1c48ff30b60f1d7c03432a3f6ed57b76da7c007bec63fc9d71d9",
+  "videoSha256": "fd1bc4379e02c988b33cb533aa884ea77bb533d61dcd86216ce8e5fa381afe6b",
+  "scenes": [
+    {
+      "number": 1,
+      "speaker": "Anlatıcı",
+      "text": "Kur'an’ın rüzgârları aşılayıcı olarak gönderildiğinden bahsetmesi; Kur’an’ın Allah kelamı olduğunun delillerindendir.",
+      "chapter": "Kur'an ve Bilim: Aşılayıcı Rüzgârlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kur'an’ın rüzgârları aşılayıcı olarak gönderildiğinden bahsetmesi; Kur’an’ın Allah kelamı olduğunun delillerindendir.",
+          "startSeconds": 0.4,
+          "endSeconds": 7.847
+        }
+      ],
+      "sourceImage": "01.jpg",
+      "imageFile": "gorseller/01-gorsel.jpg",
+      "image": "gorseller/01-gorsel.jpg",
+      "audioFile": "sesler/01-sahne.mp3",
+      "speechTextFile": "01-seslendirme.txt",
+      "startFrame": 0,
+      "endFrame": 244,
+      "startSeconds": 0.0,
+      "endSeconds": 8.133333333333333,
+      "durationSeconds": 8.133333333333333,
+      "imageSha256": "51c1d8fb542bebbb62dddd61a31a6c5bfd1aa9ed9a166231c6cde83569b167a7",
+      "audioDurationSeconds": 8.16
+    },
+    {
+      "number": 2,
+      "speaker": "Anlatıcı",
+      "text": "Kur’an ana vak'a ve asıl tema üzerinde durur; teferruata ait diğer meselelerin izah ve isimlendirilmelerini zamanın tefsirine bırakır.",
+      "chapter": "Kur'an ve Bilim: Aşılayıcı Rüzgârlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kur’an ana vak'a ve asıl tema üzerinde durur; teferruata ait diğer meselelerin izah ve isimlendirilmelerini zamanın tefsirine bırakır.",
+          "startSeconds": 8.397,
+          "endSeconds": 17.882
+        }
+      ],
+      "sourceImage": "02.jpg",
+      "imageFile": "gorseller/02-gorsel.jpg",
+      "image": "gorseller/02-gorsel.jpg",
+      "audioFile": "sesler/02-sahne.mp3",
+      "speechTextFile": "02-seslendirme.txt",
+      "startFrame": 244,
+      "endFrame": 545,
+      "startSeconds": 8.133333333333333,
+      "endSeconds": 18.166666666666668,
+      "durationSeconds": 10.033333333333335,
+      "imageSha256": "eb0de12c52abad65526e6925ef33ebe7751c595caec2c539340d1ccad59152f3",
+      "audioDurationSeconds": 10.08
+    },
+    {
+      "number": 3,
+      "speaker": "Anlatıcı",
+      "text": "Kur’an’ın Hicr suresindeki, \" Biz, rüzgârları aşılayıcı olarak gönderdik ve gökten bir su indirdik de onunla su ihtiyacınızı karşıladık.",
+      "chapter": "Kur'an ve Bilim: Aşılayıcı Rüzgârlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Kur’an’ın Hicr suresindeki, \" Biz, rüzgârları aşılayıcı olarak gönderdik ve gökten bir su indirdik de onunla su ihtiyacınızı karşıladık.",
+          "startSeconds": 18.432,
+          "endSeconds": 28.024
+        }
+      ],
+      "sourceImage": "03.jpg",
+      "imageFile": "gorseller/03-gorsel.jpg",
+      "image": "gorseller/03-gorsel.jpg",
+      "audioFile": "sesler/03-sahne.mp3",
+      "speechTextFile": "03-seslendirme.txt",
+      "startFrame": 545,
+      "endFrame": 849,
+      "startSeconds": 18.166666666666668,
+      "endSeconds": 28.3,
+      "durationSeconds": 10.133333333333333,
+      "imageSha256": "78b6ee8c489e83c000e4b0f9b3384f7d376b51162833e8fbe25608a0a0132ccf",
+      "audioDurationSeconds": 10.176
+    },
+    {
+      "number": 4,
+      "speaker": "Anlatıcı",
+      "text": "(Biz bunları yapmasaydık) siz onu (yeterli) suyu depolayamazdınız.\" ayeti; ağaçların ve çiçeklerin aşılanmasında rüzgârların fonksiyonuna dikkati çektiği gibi onların bilhassa, bulutları aşılama vazifesini de ihtar etmektedir.",
+      "chapter": "Kur'an ve Bilim: Aşılayıcı Rüzgârlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "(Biz bunları yapmasaydık) siz onu (yeterli) suyu depolayamazdınız.\" ayeti; ağaçların ve çiçeklerin aşılanmasında rüzgârların fonksiyonuna dikkati çektiği gibi onların bilhassa, bulutları aşılama vazifesini de ihtar etmektedir.",
+          "startSeconds": 28.574,
+          "endSeconds": 43.873
+        }
+      ],
+      "sourceImage": "04.jpg",
+      "imageFile": "gorseller/04-gorsel.jpg",
+      "image": "gorseller/04-gorsel.jpg",
+      "audioFile": "sesler/04-sahne.mp3",
+      "speechTextFile": "04-seslendirme.txt",
+      "startFrame": 849,
+      "endFrame": 1324,
+      "startSeconds": 28.3,
+      "endSeconds": 44.13333333333333,
+      "durationSeconds": 15.833333333333332,
+      "imageSha256": "bbf66e3c30123e13079c1c08af58c4854186d6f299c79c594746833ac076b914",
+      "audioDurationSeconds": 15.864
+    },
+    {
+      "number": 5,
+      "speaker": "Anlatıcı",
+      "text": "Oysaki Kur’an nâzil olduğu zaman, ne otun, ağacın, çiçeğin ne de bulutların aşılanma ihtiyaçları bilinmediği gibi, rüzgârların bu önemli vazifeyi gördüklerinden de hiç kimse haberdar değildi(...) Rüzgârların aşılayıcı özelliğe sahip olduğu gerçeği 20. yüzyılda ancak keşfedilmiştir.",
+      "chapter": "Kur'an ve Bilim: Aşılayıcı Rüzgârlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Oysaki Kur’an nâzil olduğu zaman, ne otun, ağacın, çiçeğin ne de bulutların aşılanma ihtiyaçları bilinmediği gibi, rüzgârların bu önemli vazifeyi gördüklerinden de hiç kimse haberdar değildi(...) Rüzgârların aşılayıcı özelliğe sahip olduğu gerçeği 20. yüzyılda ancak keşfedilmiştir.",
+          "startSeconds": 44.423,
+          "endSeconds": 63.34
+        }
+      ],
+      "sourceImage": "05.jpg",
+      "imageFile": "gorseller/05-gorsel.jpg",
+      "image": "gorseller/05-gorsel.jpg",
+      "audioFile": "sesler/05-sahne.mp3",
+      "speechTextFile": "05-seslendirme.txt",
+      "startFrame": 1324,
+      "endFrame": 1908,
+      "startSeconds": 44.13333333333333,
+      "endSeconds": 63.6,
+      "durationSeconds": 19.46666666666667,
+      "imageSha256": "0a097c2a4de99f775c13e80d3a38318d5efa9658b2f884acfa1f138aa834c61a",
+      "audioDurationSeconds": 19.512
+    },
+    {
+      "number": 6,
+      "speaker": "Anlatıcı",
+      "text": "Bu gerçeğin 1400 sene evvel okuma yazma bilmeyen bir beşer tarafından keşfi mümkün müdür? Dolayısıyla Kur’an’ın 1400 yıl önce rüzgârları aşılayıcı olarak gönderildiğinden bahsetmesi; Kur’an’ın Allah kelamı olduğunun ve Hz. Muhammed’in (s.a.v) Allah’ın peygamberi olduğunun delillerindendir.",
+      "chapter": "Kur'an ve Bilim: Aşılayıcı Rüzgârlar",
+      "lines": [
+        {
+          "speaker": "Anlatıcı",
+          "role": "anlatici",
+          "text": "Bu gerçeğin 1400 sene evvel okuma yazma bilmeyen bir beşer tarafından keşfi mümkün müdür? Dolayısıyla Kur’an’ın 1400 yıl önce rüzgârları aşılayıcı olarak gönderildiğinden bahsetmesi; Kur’an’ın Allah kelamı olduğunun ve Hz. Muhammed’in (s.a.v) Allah’ın peygamberi olduğunun delillerindendir.",
+          "startSeconds": 63.89,
+          "endSeconds": 84.849
+        }
+      ],
+      "sourceImage": "06.jpg",
+      "imageFile": "gorseller/06-gorsel.jpg",
+      "image": "gorseller/06-gorsel.jpg",
+      "audioFile": "sesler/06-sahne.mp3",
+      "speechTextFile": "06-seslendirme.txt",
+      "startFrame": 1908,
+      "endFrame": 2599,
+      "startSeconds": 63.6,
+      "endSeconds": 86.63333333333334,
+      "durationSeconds": 23.03333333333334,
+      "imageSha256": "09bd15d8b05094ad30a59d760435901fc42fff2b0d3f143cbe7268481e589abb",
+      "audioDurationSeconds": 23.064
+    }
+  ]
+}
